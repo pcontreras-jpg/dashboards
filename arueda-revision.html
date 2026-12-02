@@ -79,6 +79,7 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
   <h2><span class="n">2</span>Precios con coma: $2,590,000</h2>
   <div class="row"><div class="lbl">Pasa</div><div>Toda la tienda muestra los precios con coma (formato gringo). En Chile se usa punto: $2.590.000. En algunas fichas de celular el precio cambia a punto al cargar, así que conviven los dos formatos.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Un ajuste en Configuración → Tienda → Moneda → Cambiar formato: <b>${{amount_no_decimals_with_comma_separator}}</b>. Corrige la tienda y los correos de una vez.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Pendiente.</b> Shopify no permite cambiarlo por API; se hace desde el admin.</div></div>
 </section>
 
 <section class="card">
@@ -86,6 +87,7 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
   <div class="row"><div class="lbl">Pasa</div><div>115 categorías ordenan de mayor a menor precio y los agotados quedan entremedio. En Ciclismo, <span class="big">6 de los primeros 20</span> están agotados.</div></div>
   <div class="row"><div class="lbl">Cuántos</div><div>392 de 1.805 productos publicados están sin stock.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Mandar los agotados al final de cada categoría. Shopify no lo hace solo: necesita una app de orden de colecciones. Te traigo 2 opciones con su precio antes de instalar nada.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic), sin apps.</b> 199 categorías: disponibles primero, en su mismo orden, y agotados al final. Se mantiene hasta que cambie el stock.</div></div>
   <figure><img src="arueda-revision/orden.jpg" alt="Categoría Ciclismo con varios productos agotados en las primeras filas"><figcaption>Ciclismo, computador</figcaption></figure>
 </section>
 
@@ -93,6 +95,7 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
   <h2><span class="n">4</span>Categorías en celular: un producto por pantalla</h2>
   <div class="row"><div class="lbl">Pasa</div><div>En celular las categorías muestran 1 producto por fila (la portada muestra 2). En Zapatos, el texto, el video y la foto ocupan la primera pantalla entera antes del primer zapato.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Plantilla de categoría en 2 columnas en celular (es un ajuste del tema). En las categorías con video, el video va debajo de los productos.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> 2 columnas en celular en todas las categorías; en las 34 con video, el video quedó debajo de los productos.</div></div>
   <figure class="tall"><img src="arueda-revision/zapatos-movil.jpg" alt="Categoría Zapatos en celular: la primera pantalla es solo texto, video y foto"><figcaption>Zapatos de ciclismo, celular</figcaption></figure>
 </section>
 
@@ -100,6 +103,7 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
   <h2><span class="n">5</span>Fichas con viñetas desarmadas y estrellas repetidas</h2>
   <div class="row"><div class="lbl">Pasa</div><div>En 232 fichas pegadas desde ChatGPT, el punto de cada viñeta queda en una línea y el texto en otra (DMT KR0, por ejemplo). Además, las estrellas de reseñas salen dos veces, una grande y otra chica.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Limpiar el formato de esas 232 descripciones por API sin cambiar ni una letra del texto. Dejar un solo bloque de estrellas en la plantilla de ficha.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> 232 fichas activas corregidas sin cambiar el texto (borradores sin tocar). Un solo bloque de estrellas en la ficha.</div></div>
   <figure class="tall"><img src="arueda-revision/ficha-zapato.jpg" alt="Ficha DMT KR0 en celular con estrellas duplicadas y viñetas separadas del texto"><figcaption>DMT KR0, celular</figcaption></figure>
 </section>
 
@@ -129,6 +133,7 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
   <h2><span class="n">8</span>Bike Fit sin botón para reservar</h2>
   <div class="row"><div class="lbl">Pasa</div><div>Para reservar, la página manda a buscar "el WhatsApp abajo a la derecha", Instagram o un mail. El precio ($120.000) aparece recién a media página.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Un botón "Reservar por WhatsApp" que abra el chat con un mensaje ya escrito, arriba y al final de la página, con el precio al lado.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> Botón arriba y al final de la página, con los dos precios debajo.</div></div>
   <figure><img src="arueda-revision/bikefit.jpg" alt="Página Bike Fit: las reservas se hacen buscando el WhatsApp, Instagram o mail"><figcaption>Bike Fit, computador</figcaption></figure>
 </section>
 
