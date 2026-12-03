@@ -55,67 +55,28 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
 <div class="wrap">
 
 <header>
-  <div class="tag">A Rueda · revisión del sitio · 2-dic-2026</div>
-  <h1>arueda.cl recorrida como cliente</h1>
-  <p>Portada, categorías, fichas (bici, zapato, gel) y Bike Fit, en computador y celular. Más el catálogo completo de productos publicados.</p>
-  <div class="kpis">
-    <div class="kpi"><b>31</b><span>productos con precio tachado engañoso</span></div>
-    <div class="kpi"><b>392</b><span>publicados sin stock (22%)</span></div>
-    <div class="kpi"><b>232</b><span>fichas con viñetas desarmadas</span></div>
-    <div class="kpi"><b>188</b><span>categorías en el menú</span></div>
-  </div>
+  <div class="tag">A Rueda · revisión del sitio · pendientes al 3-dic-2026</div>
+  <h1>Lo que falta de la revisión</h1>
+  <p>Lo ya corregido en la tienda (precio tachado, agotados, celular, viñetas y estrellas, Bike Fit) se sacó de esta lista.</p>
 </header>
 
 <section class="card">
-  <h2><span class="n">1</span>Precio tachado que parece 97% de descuento</h2>
-  <div class="row"><div class="lbl">Pasa</div><div>En la tarjeta del producto sale tachado el precio de la <b>caja</b> y al lado el precio de la <b>unidad</b>. Santa Madre: <span class="bad">$150.000 → a partir de $4.990</span>. La caja de verdad está a $145.990: el descuento real es 3%.</div></div>
-  <div class="row"><div class="lbl">Cuántos</div><div><span class="big">31 productos</span>, todos de nutrición con formato unidad/caja: 226ERS, Santa Madre, Skratch, Sponser, RaceClean. En Sponser el tachado viene de un formato agotado.</div></div>
-  <div class="row"><div class="lbl">Solución</div><div class="sol">Ajustar la tarjeta del tema para que el precio tachado salga solo cuando el precio "a partir de" tiene descuento. Lo hago en una copia del tema y la publicas tú.</div></div>
-  <div class="row"><div class="lbl">Estado</div><div><b>Corregido en la tienda</b> (2-dic). Verificado en Geles: 13 tarjetas dejan de mostrar tachado y "Oferta", las 13 con descuento real lo siguen mostrando, y dentro de la ficha la caja mantiene su precio tachado.</div></div>
-  <figure><img src="arueda-revision/precios.jpg" alt="Tarjetas de la portada con precios tachados de caja junto a precios por unidad"><figcaption>Portada, "Lo que prefiere nuestra comunidad"</figcaption></figure>
-</section>
-
-<section class="card">
-  <h2><span class="n">2</span>Precios con coma: $2,590,000</h2>
+  <h2><span class="n">1</span>Precios con coma: $2,590,000</h2>
   <div class="row"><div class="lbl">Pasa</div><div>Toda la tienda muestra los precios con coma (formato gringo). En Chile se usa punto: $2.590.000. En algunas fichas de celular el precio cambia a punto al cargar, así que conviven los dos formatos.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Un ajuste en Configuración → Tienda → Moneda → Cambiar formato: <b>${{amount_no_decimals_with_comma_separator}}</b>. Corrige la tienda y los correos de una vez.</div></div>
   <div class="row"><div class="lbl">Estado</div><div><b>Pendiente.</b> Shopify no permite cambiarlo por API; se hace desde el admin.</div></div>
 </section>
 
 <section class="card">
-  <h2><span class="n">3</span>Agotados mezclados arriba en las categorías</h2>
-  <div class="row"><div class="lbl">Pasa</div><div>115 categorías ordenan de mayor a menor precio y los agotados quedan entremedio. En Ciclismo, <span class="big">6 de los primeros 20</span> están agotados.</div></div>
-  <div class="row"><div class="lbl">Cuántos</div><div>392 de 1.805 productos publicados están sin stock.</div></div>
-  <div class="row"><div class="lbl">Solución</div><div class="sol">Mandar los agotados al final de cada categoría. Shopify no lo hace solo: necesita una app de orden de colecciones. Te traigo 2 opciones con su precio antes de instalar nada.</div></div>
-  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic), sin apps.</b> 199 categorías: disponibles primero, en su mismo orden, y agotados al final. Se mantiene hasta que cambie el stock.</div></div>
-  <figure><img src="arueda-revision/orden.jpg" alt="Categoría Ciclismo con varios productos agotados en las primeras filas"><figcaption>Ciclismo, computador</figcaption></figure>
-</section>
-
-<section class="card">
-  <h2><span class="n">4</span>Categorías en celular: un producto por pantalla</h2>
-  <div class="row"><div class="lbl">Pasa</div><div>En celular las categorías muestran 1 producto por fila (la portada muestra 2). En Zapatos, el texto, el video y la foto ocupan la primera pantalla entera antes del primer zapato.</div></div>
-  <div class="row"><div class="lbl">Solución</div><div class="sol">Plantilla de categoría en 2 columnas en celular (es un ajuste del tema). En las categorías con video, el video va debajo de los productos.</div></div>
-  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> 2 columnas en celular en todas las categorías; en las 34 con video, el video quedó debajo de los productos.</div></div>
-  <figure class="tall"><img src="arueda-revision/zapatos-movil.jpg" alt="Categoría Zapatos en celular: la primera pantalla es solo texto, video y foto"><figcaption>Zapatos de ciclismo, celular</figcaption></figure>
-</section>
-
-<section class="card">
-  <h2><span class="n">5</span>Fichas con viñetas desarmadas y estrellas repetidas</h2>
-  <div class="row"><div class="lbl">Pasa</div><div>En 232 fichas pegadas desde ChatGPT, el punto de cada viñeta queda en una línea y el texto en otra (DMT KR0, por ejemplo). Además, las estrellas de reseñas salen dos veces, una grande y otra chica.</div></div>
-  <div class="row"><div class="lbl">Solución</div><div class="sol">Limpiar el formato de esas 232 descripciones por API sin cambiar ni una letra del texto. Dejar un solo bloque de estrellas en la plantilla de ficha.</div></div>
-  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> 232 fichas activas corregidas sin cambiar el texto (borradores sin tocar). Un solo bloque de estrellas en la ficha.</div></div>
-  <figure class="tall"><img src="arueda-revision/ficha-zapato.jpg" alt="Ficha DMT KR0 en celular con estrellas duplicadas y viñetas separadas del texto"><figcaption>DMT KR0, celular</figcaption></figure>
-</section>
-
-<section class="card">
-  <h2><span class="n">6</span>Junto al botón de compra no hay nada que dé confianza</h2>
+  <h2><span class="n">2</span>Junto al botón de compra no hay nada que dé confianza</h2>
   <div class="row"><div class="lbl">Pasa</div><div>En una bici de $2.590.000, bajo "Comprar ahora" no aparece despacho, garantía, asesoría ni ayuda con la talla. Lo que diferencia a A Rueda está solo en la barra de arriba o no aparece.</div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Un bloque fijo bajo el botón, en todas las fichas, con 3 líneas: despacho/retiro, garantía y "¿Dudas con la talla? Escríbenos". En bicis, además, un link "Guía de tallas" junto al selector. Los textos te los propongo antes de ponerlos.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Pendiente.</b> Por conversar.</div></div>
   <figure><img src="arueda-revision/ficha-bici.jpg" alt="Ficha Polygon Strattos: bajo el botón de compra no hay información de despacho ni garantía"><figcaption>Polygon Strattos 7 Di2, computador</figcaption></figure>
 </section>
 
 <section class="card">
-  <h2><span class="n">7</span>Menú: muy largo y con categorías vacías</h2>
+  <h2><span class="n">3</span>Menú: muy largo y con categorías vacías</h2>
   <div class="row"><div class="lbl">Pasa</div><div>
     <ul>
       <li>12 secciones y 188 categorías. En computador no cabe en una línea: "Comunidad" queda sola abajo.</li>
@@ -126,18 +87,20 @@ figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;text-align:center}
     </ul>
   </div></div>
   <div class="row"><div class="lbl">Solución</div><div class="sol">Sacar las 2 vacías y el duplicado, juntar las de natación con 1 a 3 productos, corregir los nombres y pasar "Comunidad" al pie de página para que el menú quede en una línea.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Pendiente.</b> Por conversar.</div></div>
   <figure><img src="arueda-revision/menu.jpg" alt="Menú principal en computador ocupando dos líneas"><figcaption>Menú, computador</figcaption></figure>
 </section>
 
 <section class="card">
-  <h2><span class="n">8</span>Bike Fit sin botón para reservar</h2>
-  <div class="row"><div class="lbl">Pasa</div><div>Para reservar, la página manda a buscar "el WhatsApp abajo a la derecha", Instagram o un mail. El precio ($120.000) aparece recién a media página.</div></div>
-  <div class="row"><div class="lbl">Solución</div><div class="sol">Un botón "Reservar por WhatsApp" que abra el chat con un mensaje ya escrito, arriba y al final de la página, con el precio al lado.</div></div>
-  <div class="row"><div class="lbl">Estado</div><div><b>Hecho (2-dic).</b> Botón arriba y al final de la página, con los dos precios debajo.</div></div>
-  <figure><img src="arueda-revision/bikefit.jpg" alt="Página Bike Fit: las reservas se hacen buscando el WhatsApp, Instagram o mail"><figcaption>Bike Fit, computador</figcaption></figure>
+  <h2><span class="n">4</span>Agotados: el orden se desarma con el stock</h2>
+  <div class="row"><div class="lbl">Pasa</div><div>Los agotados se mandaron al final de 199 categorías el 2-dic. Ese orden no se actualiza solo: lo que se agota después queda arriba y lo que vuelve a tener stock queda abajo.</div></div>
+  <div class="row"><div class="lbl">Solución</div><div class="sol">Un proceso automático que cada noche vuelva a mandar los agotados al final. Sin apps y sin costo.</div></div>
+  <div class="row"><div class="lbl">Estado</div><div><b>Pendiente.</b> Espera tu ok.</div></div>
 </section>
 
-<p class="foot">Revisión hecha con un navegador aparte (no el tuyo) y lectura del catálogo por API, sin modificar nada. No incluye velocidad: la medición de Google estaba sin cupo hoy.</p>
+
+
+
 
 </div>
 </body>
