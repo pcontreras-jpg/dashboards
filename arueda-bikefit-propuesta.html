@@ -52,11 +52,11 @@ section{padding:64px 0}
 .noinc ul{margin:0;padding-left:20px}
 .noinc li{margin:4px 0}
 /* 4 protocolo */
-.steps{display:grid;grid-template-columns:1fr;gap:28px;margin-top:28px;max-width:860px}
-.step{border-top:3px solid var(--blue);padding-top:14px;display:grid;grid-template-columns:34px 1fr;column-gap:16px;align-items:start}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:28px;counter-reset:s}
+.step{border-top:3px solid var(--blue);padding-top:14px;display:flex;flex-direction:column;gap:8px}
 .step img.ic{width:34px;height:34px}
 .step h3{font-size:1.35rem}
-.step p{margin:8px 0 0;font-size:.95rem;color:var(--muted)}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
 .gallery img{border-radius:12px;aspect-ratio:4/5;object-fit:cover;width:100%}
 /* 5 fitter */
@@ -84,7 +84,7 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
  .hero h1{font-size:2.9rem}
  .hero .in{padding:72px 16px 56px}
  .two,.cards,.fitter{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
  .gallery{grid-template-columns:1fr 1fr}
  .gallery img:last-child{display:none}
  section{padding:48px 0}
@@ -176,11 +176,11 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
     <div class="eyebrow">¿Cuál es nuestro protocolo?</div>
     <h2 style="margin-top:8px">Así es tu Bike Fit</h2>
     <div class="steps">
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/person_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586741" alt=""><div><h3>1. Evaluación personal</h3><p>Buscamos entender cuál es tu experiencia como ciclista, tus metas, molestias o preocupaciones, entre otras cosas.</p></div></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_run_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586938" alt=""><div><h3>2. Evaluación física</h3><p>Este punto es muy relevante, ya que todos los y las ciclistas somos diferentes. Todos tenemos distinta flexibilidad, fuerza, resistencia e historial médico. Por eso realizamos esta evaluación para entender mejor tu cuerpo y cómo se comportará sobre la bicicleta.</p></div></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><div><h3>3. Evaluación dinámica</h3><p>Te observamos y grabaremos pedaleando en tu bicicleta sobre un rodillo, esto nos entrega una imagen de tu situación actual sobre la bici. Nos apoyamos de tecnología multimedia en 2D para entender los rangos biomecánicos de tu posición actual.</p><p>Revisamos las oportunidades de mejora y realizamos ajustes en tu bicicleta (altura, ángulo y retroceso de sillín, ángulo y altura de manubrio, entre otras), además podemos entregar consejos de cómo lograr una mejor postura. En ocasiones te podríamos recomendar algún cambio de pieza.</p><p>Es importante tener en cuenta que en ocasiones hay limitantes de fuerza, flexibilidad, piezas de la bicicleta o modelo de bici que nos invitan a hacer ajustes más conservadores.</p></div></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><div><h3>4. Evaluación dinámica - Segunda parte</h3><p>Una vez realizados los ajustes hacemos una nueva filmación para corroborar las mejoras y rangos que te entrega la posición.</p><p>En caso que no logremos una mejor postura, buscamos nuevos ajustes y repetimos este paso.</p><p>Al encontrar la posición más adecuada te aconsejamos algunos ejercicios para ayudarte con la nueva posición y luego te enviamos un informe con lo realizado.</p><p>Con el tiempo el cuerpo cambia para mejor o para peor por lo que se recomienda volver a ajustar en 6 meses o un año.</p></div></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/footprint_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1703010178" alt=""><div><h3>5. Ajuste de calas</h3><p>Este punto es relevante y por eso lo incluimos en el Bike Fit. En algunas ocasiones puedes tener una buena postura, pero calas antiguas o mal ajustadas pueden cambiar toda tu experiencia sobre la bicicleta.</p></div></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/person_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586741" alt=""><h3>1. Evaluación personal</h3><p>Tu experiencia como ciclista, tus metas, molestias o preocupaciones.</p></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_run_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586938" alt=""><h3>2. Evaluación física</h3><p>Flexibilidad, fuerza, resistencia e historial médico: cómo se comportará tu cuerpo sobre la bici.</p></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><h3>3. Evaluación dinámica</h3><p>Te grabamos pedaleando sobre un rodillo con análisis 2D y ajustamos sillín, manubrio y más.</p></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><h3>4. Segunda filmación</h3><p>Corroboramos las mejoras, te damos ejercicios y te enviamos un informe.</p></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/footprint_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1703010178" alt=""><h3>5. Ajuste de calas</h3><p>Calas antiguas o mal ajustadas pueden cambiar toda tu experiencia sobre la bici.</p></div>
     </div>
     <div class="gallery">
       <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/IMG_0490.jpg?v=1709038741" alt="Bike Fit en A Rueda">
