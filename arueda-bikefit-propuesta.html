@@ -48,13 +48,15 @@ section{padding:64px 0}
 .tag{align-self:flex-start;background:var(--blue);color:#fff;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .card .btn{margin-top:auto;align-self:flex-start}
 .noinc{margin-top:24px;border-left:3px solid var(--blue);padding-left:16px;color:var(--fg)}
-.noinc p{margin:0 0 8px}
+.noinc p{margin:0 0 6px}
+.noinc ul{margin:0;padding-left:20px}
+.noinc li{margin:4px 0}
 /* 4 protocolo */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:28px;counter-reset:s}
-.step{border-top:3px solid var(--blue);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.steps{display:grid;grid-template-columns:1fr;gap:28px;margin-top:28px;max-width:860px}
+.step{border-top:3px solid var(--blue);padding-top:14px;display:grid;grid-template-columns:34px 1fr;column-gap:16px;align-items:start}
 .step img.ic{width:34px;height:34px}
 .step h3{font-size:1.35rem}
-.step p{margin:0;font-size:.92rem;color:var(--muted)}
+.step p{margin:8px 0 0;font-size:.95rem;color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
 .gallery img{border-radius:12px;aspect-ratio:4/5;object-fit:cover;width:100%}
 /* 5 fitter */
@@ -82,7 +84,7 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
  .hero h1{font-size:2.9rem}
  .hero .in{padding:72px 16px 56px}
  .two,.cards,.fitter{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr}
  .gallery{grid-template-columns:1fr 1fr}
  .gallery img:last-child{display:none}
  section{padding:48px 0}
@@ -117,10 +119,13 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
     <div>
       <div class="eyebrow">¿Qué es el Bike Fit o Fitting?</div>
       <h2 style="margin:8px 0 16px">Explicado en palabras sencillas</h2>
-      <p class="lead">Es un servicio donde analizamos tu posición sobre la bicicleta buscando la mejor postura en base a tus necesidades fisiológicas y objetivos.</p>
+      <p class="lead">Es un servicio donde analizamos tu posición sobre la bicicleta buscando la mejor postura en base a tus necesidades fisiológicas y objetivos, ya sean pedalear con mayor comodidad, evitar molestias físicas o buscar mayor rapidez.</p>
       <p>Nuestro objetivo es que encuentres mayor comodidad en la bici, al final del día… Más comodidad es Más Rapidez.</p>
     </div>
+    <div>
+    <div class="eyebrow" style="margin-bottom:10px">Conoce más en el siguiente video</div>
     <div class="video"><iframe src="https://www.youtube.com/embed/u-XB_QrImlk" title="Bike Fit A Rueda" loading="lazy" allowfullscreen></iframe></div>
+    </div>
   </div>
 </section>
 
@@ -144,18 +149,23 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
         <span class="tag">Ideal post lesión</span>
         <h3>Bike Fitting + Evaluación Física Full</h3>
         <div class="price">$150.000</div>
+        <p style="margin:0;color:var(--muted)">Consiste en una evaluación Kinésica más detallada donde se evalúa en mayor profundidad al ciclista. Luego se complementa con consejos y pauta de ejercicios para mejorar los puntos identificados.</p>
         <ul>
-          <li>Evaluación kinésica más detallada, realizada por un profesional del equipo de Medpro.</li>
-          <li>Consejos y pauta de ejercicios para mejorar los puntos identificados.</li>
-          <li>Para quienes han tenido lesiones, ciclistas nuevos o quienes tienen alguna debilidad física identificada.</li>
+          <li>¿Para quién? Para todo tipo de ciclistas, pero es ideal para quienes han tenido lesiones o necesiten reintegrar al deporte luego de una lesión. Para ciclistas nuevos que su cuerpo está adaptándose al deporte, para quienes tienen alguna debilidad física identificada o necesitan identificarla y mejorar.</li>
+          <li>La evaluación física es realizada por un profesional del equipo de Medpro.</li>
           <li>Reembolsable en tu isapre.</li>
         </ul>
         <a class="btn" href="https://wa.me/15559571903?text=Hola%2C%20quiero%20reservar%20un%20Bike%20Fit"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/1384023_480x480.png?v=1702588549" alt="">Reservar</a>
       </div>
     </div>
     <div class="noinc">
-      <p><b>El Bike Fit no incluye:</b> mantención mecánica de ningún tipo, corte de piezas como manubrios o sillines, ni piezas originales de la bicicleta como espaciadores (recomendamos asistir con todas las piezas que tengas disponibles).</p>
-      <p>Si tienes aero barras debes llevarlas instaladas y en el bike fit las ajustamos, de lo contrario la instalación de aero barras tiene un costo extra de $15.000</p>
+      <p><b>El Bike Fit no incluye:</b></p>
+      <ul>
+        <li>Mantención mecánica de ningún tipo.</li>
+        <li>Corte de piezas como manubrios o sillines.</li>
+        <li>Piezas originales de la bicicleta como espaciadores (recomendamos asistir con todas las piezas que tengas disponibles).</li>
+        <li>Si tienes aero barras debes llevarlas instaladas y en el bike fit las ajustamos, de lo contrario la instalación de aero barras tiene un costo extra de $15.000.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -166,11 +176,11 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
     <div class="eyebrow">¿Cuál es nuestro protocolo?</div>
     <h2 style="margin-top:8px">Así es tu Bike Fit</h2>
     <div class="steps">
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/person_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586741" alt=""><h3>1. Evaluación personal</h3><p>Tu experiencia como ciclista, tus metas, molestias o preocupaciones.</p></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_run_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586938" alt=""><h3>2. Evaluación física</h3><p>Flexibilidad, fuerza, resistencia e historial médico: cómo se comportará tu cuerpo sobre la bici.</p></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><h3>3. Evaluación dinámica</h3><p>Te grabamos pedaleando sobre un rodillo con análisis 2D y ajustamos sillín, manubrio y más.</p></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><h3>4. Segunda filmación</h3><p>Corroboramos las mejoras, te damos ejercicios y te enviamos un informe.</p></div>
-      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/footprint_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1703010178" alt=""><h3>5. Ajuste de calas</h3><p>Calas antiguas o mal ajustadas pueden cambiar toda tu experiencia sobre la bici.</p></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/person_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586741" alt=""><div><h3>1. Evaluación personal</h3><p>Buscamos entender cuál es tu experiencia como ciclista, tus metas, molestias o preocupaciones, entre otras cosas.</p></div></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_run_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702586938" alt=""><div><h3>2. Evaluación física</h3><p>Este punto es muy relevante, ya que todos los y las ciclistas somos diferentes. Todos tenemos distinta flexibilidad, fuerza, resistencia e historial médico. Por eso realizamos esta evaluación para entender mejor tu cuerpo y cómo se comportará sobre la bicicleta.</p></div></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><div><h3>3. Evaluación dinámica</h3><p>Te observamos y grabaremos pedaleando en tu bicicleta sobre un rodillo, esto nos entrega una imagen de tu situación actual sobre la bici. Nos apoyamos de tecnología multimedia en 2D para entender los rangos biomecánicos de tu posición actual.</p><p>Revisamos las oportunidades de mejora y realizamos ajustes en tu bicicleta (altura, ángulo y retroceso de sillín, ángulo y altura de manubrio, entre otras), además podemos entregar consejos de cómo lograr una mejor postura. En ocasiones te podríamos recomendar algún cambio de pieza.</p><p>Es importante tener en cuenta que en ocasiones hay limitantes de fuerza, flexibilidad, piezas de la bicicleta o modelo de bici que nos invitan a hacer ajustes más conservadores.</p></div></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1702587115" alt=""><div><h3>4. Evaluación dinámica - Segunda parte</h3><p>Una vez realizados los ajustes hacemos una nueva filmación para corroborar las mejoras y rangos que te entrega la posición.</p><p>En caso que no logremos una mejor postura, buscamos nuevos ajustes y repetimos este paso.</p><p>Al encontrar la posición más adecuada te aconsejamos algunos ejercicios para ayudarte con la nueva posición y luego te enviamos un informe con lo realizado.</p><p>Con el tiempo el cuerpo cambia para mejor o para peor por lo que se recomienda volver a ajustar en 6 meses o un año.</p></div></div>
+      <div class="step"><img class="ic" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/footprint_FILL0_wght400_GRAD0_opsz24_480x480.png?v=1703010178" alt=""><div><h3>5. Ajuste de calas</h3><p>Este punto es relevante y por eso lo incluimos en el Bike Fit. En algunas ocasiones puedes tener una buena postura, pero calas antiguas o mal ajustadas pueden cambiar toda tu experiencia sobre la bicicleta.</p></div></div>
     </div>
     <div class="gallery">
       <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/IMG_0490.jpg?v=1709038741" alt="Bike Fit en A Rueda">
@@ -187,8 +197,13 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
     <div>
       <div class="eyebrow">Nuestro fitter</div>
       <h2 style="margin:8px 0 16px">Pablo Contreras M.</h2>
-      <p>Enfocado en el Triatlón desde 2018, con más de 15 Ironman 70.3 en Chile y el extranjero. Trabajó en Asics Inglaterra haciendo estudios de pisada, y luego en Marketing y áreas comerciales de Specialized y Trek, donde conoció de cerca tecnologías de Bike Fit como Retül y Precision Fit.</p>
-      <p class="quote">“En 2023 decidí profundizar aún más esta pasión por el ciclismo y completé un curso de Biomecánica y Bike Fitting de la escuela española Cyclist Lab”</p>
+      <p>Pablo Contreras M. ha practicado diferentes deportes a lo largo de su vida, como el ciclismo de Ruta y MTB, enfocado principalmente en el Triatlón desde el año 2018, con casi 20 Ironman 70.3 en Chile y el extranjero y 1 Ironman Full.</p>
+      <p>Pablo también realizó estudios en Londres, Inglaterra, relacionados al Marketing deportivo y luego trabajó en marcas como Asics Inglaterra en 2015.</p>
+      <p class="quote">“Acá fue donde me comenzó a llamar la atención la biomecánica, ya que una de mis funciones era realizar estudios de pisada para recomendar la zapatilla de running adecuada, yo como en ese tiempo era corredor lograba entender de buena forma las necesidades de esos corredores”</p>
+      <p>Luego trabajó en áreas de Marketing y Comerciales de marcas como Specialized y Trek donde profundizó su conocimiento en bicicletas, sus partes y tecnologías. A su vez recibió algunos cursos y conoció de cerca la tecnología usada por las marcas en Bike Fit como Retül y Precision Fit.</p>
+      <p class="quote">“En 2023 decidí profundizar aún más esta pasión por el ciclismo y completé un curso de Biomecánica y Bike Fitting de la escuela Española Cyclist Lab”</p>
+      <p>Luego de practicar con diferentes ciclistas de ruta y triatlón, nace el servicio de Bike Fit de A Rueda.</p>
+      <p>Conoce más en sus redes sociales: <a href="https://www.instagram.com/pablo.contri/">@pablo.contri</a></p>
     </div>
   </div>
 </section>
@@ -198,16 +213,13 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
   <div class="wrap" style="max-width:820px">
     <div class="eyebrow">Preguntas frecuentes</div>
     <details open><summary>¿Dónde y cuándo?</summary>
-      <div class="where"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Logo_medpro_sin_fondo_480x480.png?v=1703010696" alt="Medpro"><p style="margin:0">MEDPRO Clínica, 4to piso del Hotel Regal Pacific. Av. Apoquindo #5680, Las Condes, Santiago. Miércoles y viernes de 10:00 a 16:30.</p></div>
+      <div class="where"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Logo_medpro_sin_fondo_480x480.png?v=1703010696" alt="Medpro"><p style="margin:0">MEDPRO Clínica, ubicada en el 4to piso del Hotel Regal Pacific. Av. Apoquindo #5680, Las Condes, Santiago. Miércoles y Viernes de 10:00 a 16:30. Con opción de reembolso con Isapre.</p></div>
     </details>
     <details><summary>¿Qué debo llevar?</summary>
       <ul><li>Tu bicicleta</li><li>Zapatos de ciclismo o los que uses en tu bici</li><li>Ropa de ciclista</li><li>Todas las piezas que tengas de tu bicicleta (espaciadores, anguladores, etc.)</li></ul>
     </details>
     <details><summary>¿Es reembolsable con Isapre y/o seguro?</summary>
       <p>Sí, solo en Medpro Clínica. Debes tener una orden médica que indique sesiones de Kinesiología integral; en Medpro te entregan la boleta y ambas cosas las presentas en tu isapre.</p>
-    </details>
-    <details><summary>¿Cada cuánto debo volver a ajustar?</summary>
-      <p>Con el tiempo el cuerpo cambia para mejor o para peor, por lo que se recomienda volver a ajustar en 6 meses o un año.</p>
     </details>
   </div>
 </section>
