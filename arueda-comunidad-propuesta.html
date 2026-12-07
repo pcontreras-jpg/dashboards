@@ -6,117 +6,112 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Comunidad A Rueda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#FFFFFF;--soft:#F4F6F8;--fg:#141414;--muted:#5C6168;--line:#E3E6EA;--blue:#1F76A1;--gold:#D9A81E;--dark:#0F1418;
---display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+:root{--gold:#D9A711;--ink:#000;--paper:#fff;--soft:#F6F6F6;--grey:#6B6B6B;--line:#E6E6E6;
+--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65}
 img{max-width:100%;display:block}
 .note{background:#FFF7D6;color:#5A4A00;font-size:.85rem;text-align:center;padding:8px 16px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
-.eyebrow{font-family:var(--display);font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
-section{padding:64px 0}
-/* 1 portada */
-.hero{background:#000;color:#fff;padding:72px 0}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.hero .big{font-family:var(--display);font-weight:700;font-size:2.9rem;line-height:1.05;text-transform:uppercase;margin:12px 0 18px}
-.hero p{margin:0;color:#E6ECF0;font-size:1.05rem}
-.video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#111}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* 1 portada: corta y sobria */
+.hero{background:var(--ink);color:#fff;text-align:center;padding:72px 0 64px}
+.hero .line{width:40px;height:2px;background:var(--gold);margin:0 auto 22px}
+.hero h1{margin:0;font-weight:600;font-size:2.5rem;letter-spacing:-.01em;line-height:1.15}
+.hero p{margin:14px auto 0;max-width:52ch;color:#BDBDBD;font-size:1.05rem}
+/* 2 qué es + video */
+.que{padding:72px 0}
+.que .in{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.video{position:relative;padding-top:56.25%;overflow:hidden;background:#000;border-radius:10px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-/* 2 blogs */
-.intro{text-align:center;max-width:640px;margin:0 auto 36px;font-size:1.08rem;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
-.card .cover{background:#000;height:170px;display:flex;align-items:center;justify-content:center}
-.card .badge{width:130px;height:130px;border-radius:50%}
-.card .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:1.6rem;text-transform:uppercase}
-.card p{margin:0;color:var(--muted)}
-.card .ult{font-size:.88rem;color:var(--fg);border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
-.card .ult b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:600}
-.card .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--blue)}
-.nuevo{outline:2px dashed #E0B000;outline-offset:3px}
+.que p{margin:0;font-size:1.05rem;color:#333}
+/* 3 blogs */
+.blogs{background:var(--soft);padding:72px 0}
+.intro{text-align:center;color:var(--grey);margin:0 auto 32px;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.card .top{display:flex;align-items:center;gap:14px}
+.card .badge{width:64px;height:64px;border-radius:50%;flex:none}
+.card h3{margin:0;font-size:1.1rem;font-weight:600}
+.card p{margin:0;color:var(--grey);font-size:.95rem}
+.card .ult{font-size:.88rem;line-height:1.45;border-top:1px solid var(--line);padding-top:12px;margin-top:2px}
+.card .ult b{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:2px}
+.card .go{margin-top:auto;padding-top:4px;font-weight:600;font-size:.92rem;align-self:flex-start;border-bottom:2px solid var(--gold)}
+.nuevo{outline:2px dashed #E0B000;outline-offset:4px;border-radius:2px}
 @media (max-width:820px){
- .hero{padding:40px 0 48px}
- .hero .in{grid-template-columns:1fr;gap:28px}
- .hero .big{font-size:2.2rem}
- .grid{grid-template-columns:1fr}
- section{padding:48px 0}
+ .hero{padding:48px 0 44px}
+ .hero h1{font-size:1.75rem}
+ .hero p{font-size:.98rem}
+ .que{padding:44px 0}
+ .que .in{grid-template-columns:1fr;gap:22px}
+ .blogs{padding:44px 0}
+ .grid{grid-template-columns:1fr;gap:12px}
+ .card{padding:16px}
+ .card .badge{width:52px;height:52px}
 }
 </style>
 </head>
 <body>
-<div class="note">Propuesta de diseño para arueda.cl/pages/comunidad-a-rueda · mismos textos · lo marcado con línea amarilla punteada es nuevo (se actualiza solo con cada artículo que publiques)</div>
+<div class="note">Propuesta Comunidad A Rueda · solo negro, dorado y blanco · mismos textos · lo marcado con línea punteada es nuevo (se actualiza solo con cada artículo)</div>
 
 <!-- 1 PORTADA -->
 <header class="hero">
-  <div class="wrap in">
-    <div>
-      <div class="eyebrow">Comunidad A Rueda</div>
-      <div class="big">Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</div>
-      <p>Nuestra sección Comunidad es un servicio para deportistas que buscan Consejos, Reviews de productos, historias inspiracionales y lugares donde practicar deportes como Ciclismo, Running, Natación y Triatlón entre otros.</p>
-    </div>
-    <div class="video"><iframe src="https://www.youtube.com/embed/N6tRAycyGDg" title="Comunidad A Rueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  <div class="wrap">
+    <div class="line"></div>
+    <h1>Comunidad A Rueda</h1>
+    <p>Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</p>
   </div>
 </header>
 
-<!-- 2 BLOGS -->
-<section class="soft" style="background:var(--soft)">
+<!-- 2 QUÉ ES + VIDEO -->
+<section class="que">
+  <div class="wrap in">
+    <div class="video"><iframe src="https://www.youtube.com/embed/N6tRAycyGDg" title="Comunidad A Rueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <p>Nuestra sección Comunidad es un servicio para deportistas que buscan Consejos, Reviews de productos, historias inspiracionales y lugares donde practicar deportes como Ciclismo, Running, Natación y Triatlón entre otros.</p>
+  </div>
+</section>
+
+<!-- 3 BLOGS -->
+<section class="blogs">
   <div class="wrap">
     <p class="intro">Conoce cada uno de nuestros blogs con diferente contenido. Pincha sobre cada uno para acceder.</p>
     <div class="grid">
 
       <a class="card" href="https://www.arueda.cl/blogs/review_producto">
-        <div class="cover"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/1.png?v=1687902210&width=200" alt="Review de producto"></div>
-        <div class="body">
-          <h3>Reviews de Producto</h3>
-          <p>Reviews y consejos sobre productos.</p>
-          <div class="ult nuevo"><b>Último</b>Review Bicicleta de Triatlón Trek Speed Concept</div>
-          <span class="go">Lee más acá →</span>
-        </div>
+        <div class="top"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/1.png?v=1687902210&width=160" alt="Review de producto">
+          <div><h3>Reviews de Producto</h3><p>Reviews y consejos sobre productos.</p></div></div>
+        <div class="ult nuevo"><b>Último</b>Review Bicicleta de Triatlón Trek Speed Concept</div>
+        <span class="go">Lee más acá</span>
       </a>
 
       <a class="card" href="https://www.arueda.cl/blogs/consejos">
-        <div class="cover"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Copia_de_LOGOS_BLOG_1.png?v=1689367618&width=200" alt="Consejos y datos"></div>
-        <div class="body">
-          <h3>Consejos y Datos</h3>
-          <p>Consejos y Datos para la práctica de tu deporte.</p>
-          <div class="ult nuevo"><b>Último</b>3 Consejos sobre las Calzas de ciclismo Y como podrían arruinar tu Bike Fit</div>
-          <span class="go">Más acá →</span>
-        </div>
+        <div class="top"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Copia_de_LOGOS_BLOG_1.png?v=1689367618&width=160" alt="Consejos y datos">
+          <div><h3>Consejos y Datos</h3><p>Consejos y Datos para la práctica de tu deporte.</p></div></div>
+        <div class="ult nuevo"><b>Último</b>3 Consejos sobre las Calzas de ciclismo Y como podrían arruinar tu Bike Fit</div>
+        <span class="go">Más acá</span>
       </a>
 
       <a class="card" href="https://www.arueda.cl/blogs/lugares-a-rueda">
-        <div class="cover"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/2.png?v=1687902203&width=200" alt="Lugares A Rueda"></div>
-        <div class="body">
-          <h3>Lugares A Rueda</h3>
-          <p>¿Dónde practicar tu deporte favorito?</p>
-          <div class="ult nuevo"><b>Último</b>Ruta del Cóndor Chile - Desafío en bicicleta de MTB</div>
-          <span class="go">Lee más acá →</span>
-        </div>
+        <div class="top"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/2.png?v=1687902203&width=160" alt="Lugares A Rueda">
+          <div><h3>Lugares A Rueda</h3><p>¿Dónde practicar tu deporte favorito?</p></div></div>
+        <div class="ult nuevo"><b>Último</b>Ruta del Cóndor Chile - Desafío en bicicleta de MTB</div>
+        <span class="go">Lee más acá</span>
       </a>
 
       <a class="card" href="https://www.arueda.cl/blogs/amig-s-a-rueda">
-        <div class="cover"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3.png?v=1687902194&width=200" alt="Amig@s A Rueda"></div>
-        <div class="body">
-          <h3>Amig@s A Rueda</h3>
-          <p>Historias de deportistas que inspiran.</p>
-          <div class="ult nuevo"><b>Último</b>Capitulo 2: A Rueda de Seba Campos / Running talks</div>
-          <span class="go">Mira más acá →</span>
-        </div>
+        <div class="top"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3.png?v=1687902194&width=160" alt="Amig@s A Rueda">
+          <div><h3>Amig@s A Rueda</h3><p>Historias de deportistas que inspiran.</p></div></div>
+        <div class="ult nuevo"><b>Último</b>Capitulo 2: A Rueda de Seba Campos / Running talks</div>
+        <span class="go">Mira más acá</span>
       </a>
 
       <a class="card" href="https://www.arueda.cl/blogs/eventos">
-        <div class="cover"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/LOGOS_BLOG.png?v=1687986977&width=200" alt="Eventos"></div>
-        <div class="body">
-          <h3>Eventos</h3>
-          <p>Algunos eventos donde hemos estado.</p>
-          <div class="ult nuevo"><b>Último</b>Ya llegó BMC a Arueda.cl y lo celebramos pedaleando!</div>
-          <span class="go">Ver acá →</span>
-        </div>
+        <div class="top"><img class="badge" src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/LOGOS_BLOG.png?v=1687986977&width=160" alt="Eventos">
+          <div><h3>Eventos</h3><p>Algunos eventos donde hemos estado.</p></div></div>
+        <div class="ult nuevo"><b>Último</b>Ya llegó BMC a Arueda.cl y lo celebramos pedaleando!</div>
+        <span class="go">Ver acá</span>
       </a>
 
     </div>
