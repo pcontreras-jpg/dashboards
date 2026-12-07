@@ -16,7 +16,12 @@ img{max-width:100%;display:block}
 .note{background:#FFF7D6;color:#5A4A00;font-size:.85rem;text-align:center;padding:8px 16px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 /* 1 portada: corta y sobria */
-.hero{background:var(--ink);color:#fff;text-align:center;padding:72px 0 64px}
+.hero{position:relative;background:var(--ink);color:#fff;text-align:center;min-height:640px}
+.hero .bg{position:absolute;inset:0;background:url("img/comunidad-hero-pc.jpg") center bottom/cover}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.3) 32%,rgba(0,0,0,0) 52%)}
+.hero .txt{position:relative;padding-top:64px}
+.hero h1,.hero p{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.hero p{color:#F0F0F0 !important}
 .hero .line{width:40px;height:2px;background:var(--gold);margin:0 auto 22px}
 .hero h1{margin:0;font-weight:600;font-size:2.5rem;letter-spacing:-.01em;line-height:1.15}
 .hero p{margin:14px auto 0;max-width:52ch;color:#BDBDBD;font-size:1.05rem}
@@ -41,7 +46,11 @@ img{max-width:100%;display:block}
 .card .go{margin-top:auto;padding-top:4px;font-weight:600;font-size:.92rem;align-self:flex-start;border-bottom:2px solid var(--gold)}
 .nuevo{outline:2px dashed #E0B000;outline-offset:4px;border-radius:2px}
 @media (max-width:820px){
- .hero{padding:48px 0 44px}
+ .hero{min-height:0}
+ .hero .bg{position:relative;inset:auto;aspect-ratio:4/3;background-image:url("img/comunidad-hero-movil.jpg");background-position:center}
+ .hero .bg::after{display:none}
+ .hero .txt{padding:28px 20px 40px}
+ .hero h1,.hero p{text-shadow:none}
  .hero h1{font-size:1.75rem}
  .hero p{font-size:.98rem}
  .que{padding:44px 0}
@@ -58,7 +67,8 @@ img{max-width:100%;display:block}
 
 <!-- 1 PORTADA -->
 <header class="hero">
-  <div class="wrap">
+  <div class="bg" role="img" aria-label="Grupo de ciclistas de la comunidad A Rueda en ruta"></div>
+  <div class="wrap txt">
     <div class="line"></div>
     <h1>Comunidad A Rueda</h1>
     <p>Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</p>
