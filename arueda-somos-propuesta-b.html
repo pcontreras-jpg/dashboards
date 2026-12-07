@@ -15,7 +15,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);f
 img{max-width:100%;display:block}
 .note{background:#FFF7D6;color:#5A4A00;font-size:.85rem;text-align:center;padding:8px 16px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-.eyebrow{font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.1;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 section{padding:72px 0}
 strong{font-weight:600}
 /* 1 portada tipográfica */
@@ -46,6 +46,12 @@ strong{font-weight:600}
 .nums{display:flex;gap:36px;margin:28px 0 18px;padding:22px 0;border-top:1px solid #333;border-bottom:1px solid #333}
 .nums b{display:block;font-family:var(--display);font-size:3.4rem;line-height:1;color:var(--gold);white-space:nowrap}
 .nums span{font-family:var(--display);font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase}
+.logros{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:0 0 28px}
+.logros .lt{font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.logros ul{list-style:none;margin:0 0 12px;padding:0}
+.logros li{color:#fff;font-size:1.15rem;line-height:1.9}
+.logros li b{color:var(--gold);font-weight:600}
+.logros p{margin:0;font-size:.98rem;color:#BDBDBD}
 /* 4 cita */
 .cita{background:var(--gold);color:var(--ink)}
 .cita blockquote{margin:0 auto;max-width:860px;font-size:1.45rem;line-height:1.5;font-weight:500;text-align:center}
@@ -124,7 +130,15 @@ strong{font-weight:600}
     </div>
     <div>
       <p>Fundada por <strong>Pablo Contreras</strong>, deportista amateur que a lo largo de su vida ha practicado diferentes deportes, principalmente Triatlón, corriendo su primer Ironman 70.3 en 2009.</p>
-      <p><strong>A la fecha suma casi 20 Ironman 70.3, 1 Ironman Full y 9 Maratones</strong>, además de Triatlones en diferentes distancias, carreras de Trail, Natación y ciclismo en Ruta y MTB.</p>
+      <div class="logros">
+        <div class="lt">A la fecha</div>
+        <ul>
+          <li><b>Casi 20</b> Ironman 70.3</li>
+          <li><b>1</b> Ironman Full</li>
+          <li><b>9</b> Maratones</li>
+        </ul>
+        <p>Además de Triatlones en diferentes distancias, carreras de Trail, Natación y ciclismo en Ruta y MTB.</p>
+      </div>
       <p>Pablo además es <strong>Ingeniero Comercial</strong> con estudios de <strong>Marketing Deportivo en Inglaterra</strong> y experiencia en marcas deportivas como <strong>Asics, Specialized y Trek (Sparta)</strong>.</p>
     </div>
     <div class="pvideo">
