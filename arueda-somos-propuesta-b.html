@@ -50,16 +50,18 @@ strong{font-weight:600}
 .cita blockquote::before{content:"“";display:block;font-family:var(--display);font-size:6rem;line-height:.6;margin-bottom:10px}
 .cita cite{display:block;margin-top:18px;font-style:normal;font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:.14em;text-transform:uppercase}
 /* 5 video */
+.pvideo{grid-column:1/-1;margin-top:40px;text-align:center}
+.pvideo .eyebrow{margin-bottom:20px}
 .video{position:relative;padding-top:56.25%;overflow:hidden;background:#000;border-radius:4px;max-width:900px;margin:0 auto}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* 6 misión */
-.mision{text-align:center;padding-top:0}
+.mision{text-align:center;padding:88px 0}
 .mision p{max-width:60ch;margin:0 auto;font-size:1.15rem;line-height:1.6}
 .mision p .g{color:var(--gold);font-weight:600}
-.redes{margin-top:28px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.redes .lbl{font-weight:600;color:#fff}
-.redes .row{display:flex;gap:12px;flex-wrap:wrap}
-.redes a{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);text-decoration:none;border-radius:999px;padding:13px 22px;font-weight:600}
+.redes{margin-top:36px;padding-top:28px;border-top:1px solid #333;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.redes .lbl{font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.redes .row{display:flex;gap:28px;flex-wrap:wrap}
+.redes a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:500;padding:4px 0;border-bottom:1px solid transparent}.redes a:hover{border-bottom-color:var(--gold)}
 .redes a img{width:22px;height:22px;border-radius:4px;background:#fff}
 @media (max-width:820px){
  section{padding:52px 0}
@@ -68,6 +70,7 @@ strong{font-weight:600}
  .hero p{font-size:1.05rem}
  .hero .bar{margin-top:48px}
  .quien,.pablo .in{grid-template-columns:1fr;gap:32px}
+ .quien>*,.pablo .in>*{min-width:0}
  .quien .stmt{font-size:1.05rem}
  .nums{gap:20px;justify-content:space-between}
  .nums b{font-size:2.3rem}
@@ -125,6 +128,10 @@ strong{font-weight:600}
         </div>
       </div>
     </div>
+    <div class="pvideo">
+      <div class="eyebrow">Conoce más de Pablo en el siguiente video</div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/In2ksBrlNLM" title="A Rueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    </div>
   </div>
 </section>
 
@@ -134,14 +141,6 @@ strong{font-weight:600}
     <blockquote>Si bien he conseguido buenos resultados y algunos podios, lo importante para mí no es la medalla, si no que disfrutar del proceso y las carreras. No soy ni el mejor ni el peor, pero ya son varios años practicando deporte, y trabajando en el rubro, por lo que mi objetivo es poder traspasar todo lo que he ido aprendiendo en el camino, ya sea en la elección de una bici nueva, algún equipamiento o consejos sobre qué comer en carreras, etc.
       <cite>Pablo Contreras</cite>
     </blockquote>
-  </div>
-</section>
-
-<!-- 5 VIDEO -->
-<section>
-  <div class="wrap">
-    <div class="eyebrow" style="text-align:center;margin-bottom:18px">Conoce más de Pablo en el siguiente video</div>
-    <div class="video"><iframe src="https://www.youtube.com/embed/In2ksBrlNLM" title="A Rueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
   </div>
 </section>
 
