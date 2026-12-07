@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somos A Rueda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FFFFFF;--soft:#F4F6F8;--fg:#141414;--muted:#5C6168;--line:#E3E6EA;--blue:#1F76A1;--gold:#D9A81E;--dark:#0F1418;
+--display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+img{max-width:100%;display:block}
+.note{background:#FFF7D6;color:#5A4A00;font-size:.85rem;text-align:center;padding:8px 16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:2.4rem;text-transform:uppercase;letter-spacing:.01em}
+.eyebrow{font-family:var(--display);font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+section{padding:64px 0}
+strong{font-weight:600}
+/* 1 portada */
+.hero{background:#000;color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:64px 48px 64px max(16px,calc((100vw - 1080px)/2 + 16px))}
+.hero .big{font-family:var(--display);font-weight:700;font-size:4.2rem;line-height:1;text-transform:uppercase}
+.hero p{margin:0;color:#E6ECF0;font-size:1.08rem;max-width:46ch}
+.hero .foto{background:url("https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Ciclismo.jpg?v=1675181083") center 30%/cover}
+/* 2 quiénes somos */
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.two p{margin:0 0 14px;font-size:1.08rem}
+.two img{border-radius:16px;width:100%;aspect-ratio:3/4;object-fit:cover}
+/* 3 logros */
+.logros{background:var(--dark);color:#fff;text-align:center}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:760px;margin:0 auto}
+.nums b{display:block;font-family:var(--display);font-size:4rem;line-height:1;color:var(--gold);white-space:nowrap}
+.nums span{font-family:var(--display);font-size:1.4rem;text-transform:uppercase;letter-spacing:.04em}
+.logros p{max-width:62ch;margin:28px auto 0;color:#CFD8DE}
+/* 4 experiencia */
+.exp{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.exp img{border-radius:16px;width:100%}
+.exp p{font-size:1.15rem;margin:0}
+/* 5 cita */
+.cita{background:var(--soft)}
+blockquote{margin:0 auto;max-width:820px;font-size:1.3rem;line-height:1.55;font-style:italic;position:relative;padding-left:28px;border-left:4px solid var(--gold)}
+blockquote cite{display:block;margin-top:14px;font-style:normal;font-family:var(--display);font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+/* 6 video */
+.video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000;max-width:860px;margin:0 auto}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* 7 misión */
+.mision{background:#000;color:#fff;text-align:center}
+.mision p{max-width:760px;margin:0 auto;font-family:var(--display);font-size:2.2rem;line-height:1.2;text-transform:uppercase}
+.mision p strong{color:var(--gold);font-weight:700}
+.redes{margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.redes .lbl{font-weight:600;color:#fff;font-size:1rem}
+.redes .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.redes a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:12px 20px;font-weight:600}
+.redes a img{width:22px;height:22px;border-radius:4px;background:#fff}
+@media (max-width:820px){
+ h2{font-size:2rem}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero .foto{order:-1;aspect-ratio:1/1}
+ .hero .txt{padding:28px 16px 48px}
+ .hero .big{font-size:2.9rem}
+ .two,.exp{grid-template-columns:1fr;gap:28px}
+ .two img{max-width:360px}
+ .nums b{font-size:2.2rem}
+ .nums span{font-size:1.05rem}
+ blockquote{font-size:1.12rem}
+ .mision p{font-size:1.6rem}
+ section{padding:48px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Propuesta de diseño para arueda.cl/pages/somos-a-rueda · mismos textos y fotos de la página actual</div>
+
+<!-- 1 PORTADA -->
+<header class="hero">
+  <div class="txt">
+    <div class="eyebrow">Somos A Rueda</div>
+    <div class="big">“Ir A Rueda”</div>
+    <p>Es un <strong>concepto del ciclismo</strong> que hace referencia al <strong>trabajo en equipo</strong>, donde los ciclistas se benefician del trabajo que realizan sus compañeros de manera coordinada. En <strong>A Rueda trabajamos en equipo, junto a ti</strong>, de forma personalizada para que puedas elegir tus productos y accesorios acorde a tus objetivos.</p>
+  </div>
+  <div class="foto" role="img" aria-label="Pablo Contreras en bicicleta de ruta"></div>
+</header>
+
+<!-- 2 QUIÉNES SOMOS -->
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">¿Quiénes Somos?</div>
+      <h2 style="margin:10px 0 22px">A Rueda nace en 2022</h2>
+      <p>A Rueda nace en 2022 con el objetivo de acompañar a todo deportista amateur que requiera asesoría y productos para lograr un mejor desempeño en disciplinas ligadas al ciclismo, natación y running.</p>
+      <p>Liderada por Pablo Contreras, deportista amateur que a lo largo de su vida ha practicado diferentes deportes, principalmente el Triatlón, corriendo su primer Ironman 70.3 en 2009.</p>
+    </div>
+    <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Triatlon_Pucon_2009.jpg?v=1675180566" alt="Pablo Contreras en su primer Ironman 70.3, 2009">
+  </div>
+</section>
+
+<!-- 3 LOGROS -->
+<section class="logros">
+  <div class="wrap">
+    <div class="nums">
+      <div><b>Casi 20</b><span>Ironman 70.3</span></div>
+      <div><b>1</b><span>Ironman Full</span></div>
+      <div><b>7</b><span>Maratones</span></div>
+    </div>
+    <p>A la Fecha ya van casi 20 Ironman 70.3, 1 Ironman Full y 7 Maratones completados, además de Triatlones en diferentes distancias, carreras de Trail, Natación y ciclismo en Ruta y MTB.</p>
+  </div>
+</section>
+
+<!-- 4 EXPERIENCIA -->
+<section>
+  <div class="wrap exp">
+    <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/WTS_London.jpg?v=1675181215" alt="Pablo Contreras en el World Triathlon de Londres">
+    <p>Pablo además es <strong>Ingeniero Comercial</strong> con estudios de <strong>Marketing Deportivo en Inglaterra</strong> y experiencia en destacadas marcas como <strong>Asics, Specialized y Trek (Sparta)</strong>.</p>
+  </div>
+</section>
+
+<!-- 5 CITA -->
+<section class="cita">
+  <div class="wrap">
+    <blockquote>“Si bien he conseguido buenos resultados y algunos podios, lo importante para mí no es la medalla, si no que disfrutar del proceso y las carreras. No soy ni el mejor ni el peor, pero ya son varios años practicando deporte, y trabajando en el rubro, por lo que mi objetivo es poder traspasar todo lo que he ido aprendiendo en el camino, ya sea en la elección de una bici nueva, algún equipamiento o consejos sobre qué comer en carreras, etc”
+      <cite>Pablo Contreras</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- 6 VIDEO -->
+<section>
+  <div class="wrap">
+    <div class="video"><iframe src="https://www.youtube.com/embed/In2ksBrlNLM" title="A Rueda" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<!-- 7 MISIÓN + REDES -->
+<section class="mision">
+  <div class="wrap">
+    <p>Nos apasiona el deporte, pero por sobre todo ayudar a otros deportistas. Nuestra misión es acompañarte en tus procesos y competencias, con un consejo experto para cumplir tus objetivos, y así que vayamos <strong>“A Rueda”</strong> hacia tu meta.</p>
+    <div class="redes">
+      <div class="lbl">Conoce más en sus redes sociales</div>
+      <div class="row">
+        <a href="https://www.instagram.com/pablo.contri/" title="Instagram Pablo Arueda"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/instagram-logo-3368394263-seeklogo.com_480x480.png?v=1675182000" alt="">@pablo.contri</a>
+        <a href="https://www.linkedin.com/in/pcontrerasm/" title="Linkedin Pablo Arueda"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/174857_480x480.png?v=1678466455" alt="">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
