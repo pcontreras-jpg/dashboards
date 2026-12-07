@@ -48,10 +48,11 @@ section{padding:64px 0}
 .card li{margin:4px 0}
 .tag{align-self:flex-start;background:var(--blue);color:#fff;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .card .btn{margin-top:auto;align-self:flex-start}
-.noinc{margin-top:24px;border-left:3px solid var(--blue);padding-left:16px;color:var(--fg)}
-.noinc p{margin:0 0 6px}
-.noinc ul{margin:0;padding-left:20px}
-.noinc li{margin:4px 0}
+.noinc{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 28px}
+.noinc .t{font-family:var(--display);font-size:1.3rem;font-weight:700;margin:0 0 10px}
+.noinc ul{list-style:none;margin:0;padding:0}
+.noinc li{position:relative;padding-left:24px;margin:6px 0;color:var(--muted)}
+.noinc li::before{content:"✕";position:absolute;left:0;top:1px;color:#9AA3AB;font-size:.85rem}
 /* 4 protocolo */
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:28px;counter-reset:s}
 .step{border-top:3px solid var(--blue);padding-top:14px;display:flex;flex-direction:column;gap:8px}
@@ -163,7 +164,7 @@ details p,details ul{color:var(--muted);margin:10px 0 0}
       </div>
     </div>
     <div class="noinc">
-      <p><b>El Bike Fit no incluye:</b></p>
+      <p class="t">El Bike Fit no incluye:</p>
       <ul>
         <li>Mantención mecánica de ningún tipo.</li>
         <li>Corte de piezas como manubrios o sillines. (No se realiza este trabajo en Medpro)</li>
