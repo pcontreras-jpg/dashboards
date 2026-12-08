@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>A Rueda · Propuestas de mejora del sitio</title>
+<title>A Rueda · Revisión del sitio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -192,57 +192,73 @@ details li{margin-bottom:5px}
  .prop{padding:60px 0}
 }
 @media (max-width:600px){.points{grid-template-columns:1fr}.d{grid-template-columns:96px 1fr}.d b{font-size:32px}}
+/* v3 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.st{padding:22px 22px 22px 0;border-bottom:1px solid #d9d9d9}
+.st+.st{padding-left:22px;border-left:1px solid #d9d9d9}
+.st b{display:block;font-family:"Barlow Condensed";font-weight:700;font-size:58px;line-height:1}
+.st b.gold{color:var(--gold)}
+.st p{font-size:15px;margin-top:6px}
+.concl{margin-top:26px;font-size:19px;font-weight:600;max-width:860px;border-left:4px solid var(--gold);padding-left:16px}
+.keep{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.kp{border-top:3px solid var(--ink);padding-top:12px}
+.kp h3{font-size:24px;text-transform:uppercase;margin-bottom:6px}
+.kp p{font-size:14.5px}
+.kp .how{color:var(--mute);font-size:13.5px;margin-top:6px}
+.who{font-family:"Barlow Condensed";font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:-14px 0 22px}
+.who b{color:var(--gold)}
+.order{border:2px solid var(--ink);padding:18px 22px;margin-top:22px}
+.order ol{padding-left:22px;columns:2;column-gap:40px}
+.order li{padding:5px 0;font-size:14.5px;break-inside:avoid}
+@media (max-width:960px){.stats,.keep{grid-template-columns:1fr 1fr}.st+.st{padding-left:0;border-left:0}.st:nth-child(even){padding-left:22px;border-left:1px solid #d9d9d9}.order ol{columns:1}}
+@media (max-width:600px){.stats,.keep{grid-template-columns:1fr}.st:nth-child(even){padding-left:0;border-left:0}}
 </style>
 </head>
 <body>
 
 <header class="top">
  <div class="wrap">
-  <div class="eyebrow">Informe UX y conversión · arueda.cl · diciembre 2026</div>
-  <h1>Lo que tu sitio vende, lo que muestra y lo que pierde</h1>
-  <p>Hecho con 12 meses de tus datos de Shopify, 4 referentes (Rapha, MET, Pinarello y Specialized) y estudios de conversión. Las propuestas van ordenadas por impacto, y todas se hacen gratis con tu tema Ride.</p>
+  <div class="eyebrow">Revisión de arueda.cl · boutique y alta conversión · diciembre 2026</div>
+  <h1>El sitio se juega en la ficha, no en el home</h1>
+  <p>El 82% de tus visitas entra directo a una ficha o a una colección, casi siempre desde el celular, que es donde menos se compra. La propuesta: un solo estilo boutique en todo el sitio, y que cada ficha y cada colección muestren producto, precio y botón en la primera pantalla.</p>
   <nav class="index">
-   <a href="#diag" class="gold">Diagnóstico</a><a href="#p0">0 Medir</a><a href="#p1">1 Fichas</a><a href="#p2">2 Home</a><a href="#p3">3 Colecciones</a><a href="#p4">4 Tarjetas</a><a href="#p5">5 Encabezado y menú</a><a href="#p6">6 Portada</a><a href="#p7">7 Estilo</a><a href="#p8">8 Arreglos rápidos</a><a href="#t27">2027</a><a href="abandono.html" class="gold">Abandono (aparte)</a>
+   <a href="#entrada" class="gold">Dónde entra la gente</a><a href="#bien">Qué está bien</a><a href="#p1">1 Ficha</a><a href="#p2">2 Colecciones</a><a href="#p3">3 Estilo y menú</a><a href="#p4">4 Home</a><a href="#medir">Medir</a><a href="#rapidos">Arreglos rápidos</a><a href="#t27">2027</a><a href="abandono.html" class="gold">Abandono (aparte)</a>
   </nav>
  </div>
 </header>
 
-<section class="diag" id="diag"><div class="wrap">
- <h2>Diagnóstico: 8 datos de tu tienda</h2>
- <p class="sub">Shopify, últimos 12 meses salvo donde se indica.</p>
- <div class="dg">
-  <div class="d"><b class="gold">0 de 40</b><p>"Selección A Rueda", la vitrina del home, no tiene ninguno de tus 40 productos más vendidos. Esos 40 son todos de nutrición, y en el home la nutrición aparece recién en la sección 8, sin productos.</p></div>
-  <div class="d"><b>41%</b><p>de la venta del año es nutrición ($81,8M de $201,6M), y 2 de cada 3 pedidos traen nutrición. En los clientes que vuelven, que son el 43% de los pedidos, sube a 85%.</p></div>
-  <div class="d"><b>7 de 10</b><p>visitas son desde celular, y en celular se compra la mitad que en computador (0,75% contra 1,44%).</p></div>
-  <div class="d"><b>86%</b><p>de las visitas no entra por el home. El 53% parte directo en una ficha de producto y el 29% en una colección, sobre todo desde Google. La ficha es tu verdadera portada.</p></div>
-  <div class="d"><b>&lt;0,5%</b><p>compra en las colecciones por donde más se entra: Bicicletas de ruta (2.497 entradas), Triatlón (2.284), Zapatos de ruta (1.898), Ruedas (1.858) y Potenciómetros (1.770).</p></div>
-  <div class="d"><b>5 de 25</b><p>de tus productos más vendidos están agotados hoy, todos Sponser: Liquid Energy Plus 70 g, Carbo Loader, Power Gums, Competition y la barra Salty + Nuts. Otros 11 tienen algún sabor o formato agotado.</p></div>
-  <div class="d"><b class="gold">$42,5M</b><p>quedaron en 19 carros abandonados de más de $500.000 en 60 días, de clientes con nombre y contacto. <a href="abandono.html">Ver el análisis de abandono →</a></p></div>
-  <div class="d"><b>0</b><p>herramientas que midan dónde pincha la gente o hasta dónde baja. Hoy nadie puede decirte qué secciones del home se ven.</p></div>
+<section class="diag" id="entrada"><div class="wrap">
+ <h2>Por dónde entra la gente</h2>
+ <p class="sub">Tus visitas de los últimos 12 meses (198.798), según la primera página que vieron.</p>
+ <div class="stats">
+  <div class="st"><b class="gold">53%</b><p>entra directo a una ficha de producto, sobre todo desde Google.</p></div>
+  <div class="st"><b>29%</b><p>entra a una colección.</p></div>
+  <div class="st"><b>14%</b><p>entra por el home, y 4 de cada 10 de esas visitas vienen de redes sociales.</p></div>
+  <div class="st"><b>7 de 10</b><p>visitas son desde celular, donde se compra la mitad: 0,75% contra 1,44% en computador.</p></div>
+ </div>
+ <p class="concl">Lo boutique y lo que vende tienen que estar en la ficha y en la colección vistas en celular. El home es la puerta de solo el 14%.</p>
+</div></section>
+
+<section class="prop" id="bien"><div class="wrap">
+ <div class="ph"><span class="num">✓</span><h2>Qué está bien y se mantiene</h2></div>
+ <div class="keep">
+  <div class="kp"><h3>Tu nombre vende</h3><p>Quien te busca por nombre en Google compra el 3,4% de las veces: más de 3 veces el promedio de tu sitio (0,95%).</p><p class="how">Se mantienen el nombre, el logo y el tono.</p></div>
+  <div class="kp"><h3>Clientes que vuelven</h3><p>El 43% de tus pedidos es de clientes que ya compraron, y el 85% de esos pedidos trae nutrición.</p><p class="how">La nutrición es tu recompra: siempre con stock. Hoy 5 de tus 25 productos más vendidos están agotados, todos de Sponser.</p></div>
+  <div class="kp"><h3>Confianza junto al botón</h3><p>Reseñas, cuotas, WhatsApp y pago seguro ya están donde se decide la compra.</p><p class="how">Se mantienen tal cual. Solo falta el despacho (propuesta 1).</p></div>
  </div>
 </div></section>
 
-<!-- 0 -->
-<section class="prop" id="p0"><div class="wrap">
- <div class="ph"><span class="num">0</span><h2>Medir dónde pincha la gente</h2></div>
- <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>Instalar Microsoft Clarity: mapa de calor de clics y de scroll, y grabaciones de visitas en celular y computador.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>Sin esto, cualquier cambio en el home o el menú es opinión. Con 2 semanas de datos se mide cada propuesta antes y después de aplicarla.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>Nada en ventas. Hay que mencionarlo en tu política de privacidad.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Creas la cuenta en clarity.microsoft.com (2 minutos) y me pasas el código del proyecto. Yo lo instalo en el tema.</li></ul></div>
- </div>
-</div></section>
-
-<!-- 1 -->
+<!-- 1 FICHA -->
 <section class="prop" id="p1"><div class="wrap">
- <div class="ph"><span class="num">1</span><h2>Fichas: precio y botón en la primera pantalla del celular</h2></div>
+ <div class="ph"><span class="num">1</span><h2>Ficha: precio, botón y despacho en la primera pantalla</h2></div>
+ <p class="who">Por aquí entra el <b>53%</b> de tus visitas</p>
  <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>Encabezado del celular más bajo, con el logo más chico.</li><li>Fuera la fila de miniaturas: la foto se desliza con el dedo.</li><li>Título, precio y botón suben a la primera pantalla. Al bajar, el botón queda fijo abajo.</li><li>Junto al botón: costo y plazo del despacho.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>El 53% de tus visitas parte en una ficha: es tu verdadera portada. Y 7 de cada 10 llegan por celular, donde se compra la mitad.</li><li>En un iPhone, la primera pantalla del Limar Alien muestra solo la foto: ni nombre, ni precio, ni botón. Ese casco quedó en 5 carros abandonados en 60 días.</li><li>El despacho recién aparece en el pago, y 2 de cada 3 compradores lo buscan antes, en la ficha.</li></ul></div>
+  <div class="pt"><b>Qué cambia</b><ul><li>En celular, título, precio y botón suben a la primera pantalla: encabezado más bajo y sin fila de miniaturas (la foto se desliza con el dedo).</li><li>Al bajar, el botón "Agregar al carro" queda fijo abajo.</li><li>Junto al botón, el costo y el plazo del despacho según la marca.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Es la portada de la mitad de tus visitas, y 7 de cada 10 la ven en celular.</li><li>En un iPhone, la primera pantalla del Limar Alien es solo la foto: ni nombre, ni precio, ni botón. Ese casco quedó en 5 carros abandonados en 60 días.</li><li>2 de cada 3 compradores buscan el costo del despacho en la ficha, antes de pagar.</li></ul></div>
   <div class="pt loss"><b>Qué se pierde</b><ul><li>La foto se ve un poco más chica al primer vistazo, y las miniaturas pasan a ser puntos.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Producto → Miniaturas en celular: "Ocultar".</li><li>Logo del celular: 2 líneas de CSS.</li><li>Botón fijo, y costo y plazo del despacho: un bloque de código en la plantilla de producto, sin apps.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Producto → Miniaturas en celular: "Ocultar".</li><li>Logo del celular: 2 líneas de CSS.</li><li>Botón fijo y despacho: un bloque de código en la plantilla de producto, sin apps.</li></ul></div>
  </div>
- <div class="refs" id="refs1"><b>Referentes</b>Specialized Chile pone junto al botón el plazo (envío en 3 a 5 días o retiro en tienda) y el costo de envío a tu comuna. Rapha ayuda con la talla usando una persona de referencia ("mide 181 cm y usa la S"). MET esconde el despacho en un desplegable lejos del botón: eso es lo que no hay que hacer.</div>
+ <div class="refs"><b>Referentes</b>Specialized Chile pone junto al botón el plazo (3 a 5 días o retiro en tienda) y el costo de envío a tu comuna. Rapha ayuda con la talla usando una persona de referencia ("mide 181 cm y usa la S"). MET esconde el despacho en un desplegable lejos del botón: eso es lo que no hay que hacer.</div>
  <div class="phones">
   <div><span class="tag hoy">Hoy · iPhone, primera pantalla</span><div class="phone"><img class="full" src="hoy-ficha-celular.png" alt="Ficha Limar Alien hoy en celular"></div></div>
   <div><span class="tag pro">Propuesta · primera pantalla</span>
@@ -264,72 +280,17 @@ details li{margin-bottom:5px}
  <p class="note">"Hoy" es una captura real de tu ficha en un iPhone (390 × 844). El plazo de la propuesta es un ejemplo: el real lo defines tú por marca.</p>
 </div></section>
 
-<!-- 2 -->
+<!-- 2 COLECCIONES -->
 <section class="prop" id="p2"><div class="wrap">
- <div class="ph"><span class="num">2</span><h2>Home: mostrar lo que se vende, en 8 secciones</h2></div>
- <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>La primera vitrina bajo la portada pasa a ser "Lo más vendido": tus 9 productos más vendidos de verdad más 1 bici. Se actualiza cada mes según las ventas.</li><li>"Compra por deporte" con 4 fotos: Ciclismo, Triatlón, Running y Trail, y Nutrición.</li><li>"Selección A Rueda" sale del home.</li><li>Pasa de 13 secciones a 8.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>Ninguno de tus 40 más vendidos está en "Selección A Rueda", y "Lo que prefiere nuestra comunidad" tiene solo 4. El home exhibe lo que no rota.</li><li>El 43% de tus pedidos es de clientes que ya compraron, y el 85% de esos pedidos trae nutrición. Hoy, para llegar a la nutrición en el home, hay que bajar 8 secciones.</li><li>Las 2 primeras pantallas se llevan 3 de cada 4 segundos de lectura, así que lo que vende tiene que estar ahí.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>Los productos caros pierden su vitrina fija. Siguen en la portada, en "Compra por deporte" y en la bici de "Lo más vendido".</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Inicio: ocultar y ordenar secciones. Nada se borra.</li><li>"Lo más vendido" usa la colección que ya existe, con los 9 más vendidos más 1 bici. Yo la actualizo cada mes por API.</li></ul></div>
- </div>
- <div class="refs"><b>Referentes</b>Rapha pone una fila de 10 novedades justo bajo la portada, y Specialized Chile tiene "Favoritos de los ciclistas" con precios. MET tiene "Compra por deporte", con un bloque Tri-Aero. Pinarello no muestra productos en su home, pero vende una sola marca: eso no le sirve a una multimarca.</div>
- <div class="lists">
-  <div class="lst"><span class="tag hoy">Hoy · 13 secciones</span>
-   <ol>
-    <li>Carrusel de 5 fotos</li>
-    <li>Lo que prefiere nuestra comunidad 😍 <span class="note">(4 de tus 40 más vendidos)</span></li>
-    <li class="off">Imagen con texto (portada YouTube)</li>
-    <li class="off">Selección A Rueda <span class="note">(0 de 40)</span></li>
-    <li>Imagen con texto (Bike Fit)</li>
-    <li class="off">¿Buscas algún descuento?</li>
-    <li>Una Comunidad de Deportistas…</li>
-    <li>¿Sabes qué comer o tomar en tu deporte? <span class="note">(nutrición, sin productos)</span></li>
-    <li>4 bloques de apps</li>
-    <li>Newsletter</li>
-   </ol>
-  </div>
-  <div class="lst pro"><span class="tag pro">Propuesta · 8 secciones</span>
-   <ol>
-    <li>Portada: 1 novedad grande y 3 fijas debajo (propuesta 6)</li>
-    <li><b>Lo más vendido</b>: 9 más vendidos + 1 bici</li>
-    <li>Compra por deporte: Ciclismo · Triatlón · Running y Trail · Nutrición</li>
-    <li>Bike Fit</li>
-    <li>Marcas (logos)</li>
-    <li>Reseñas: ¿Qué dicen los deportistas?</li>
-    <li>Comunidad</li>
-    <li>Newsletter</li>
-   </ol>
-  </div>
- </div>
- <div class="rowh"><h4>Lo más vendido</h4><span>Ver todo</span></div>
- <div class="cards c5">
-  <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/1_d19844d3-ba38-460c-b205-01b398740bcb.png?width=400" alt=""></div><div class="v">Race Clean</div><div class="t">RaceClean – Gel deportivo de alto rendimiento (55g). 7 fuentes de carbohidratos. Individual o caja de 35u</div><div class="p">Desde $3.099</div></div>
-  <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/PF30Gel-1-CIM.webp?width=400" alt=""></div><div class="v">Precision Fuel</div><div class="t">Precision Fuel PF 30 - Gel energético 30g de Carbohidratos Sin Cafeína (51 g)</div><div class="p">$4.390</div></div>
-  <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Liquid-Energy-Plus_Sachet_2025_2048x_6c15f549-64e6-4d54-b3f1-896e76b06bc8.png?width=400" alt=""></div><div class="v">Sponser</div><div class="t">Sponser Liquid Energy plus - Gel energético con Cafeína (35g) (Sachet unidad o 12u)</div><div class="p">Desde $2.990</div></div>
-  <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Magnesium-375_25ml_Exotic-Fruits_2048x_9d15a822-acd0-40b8-bb9c-7f132481280a.png?width=400" alt=""></div><div class="v">Sponser</div><div class="t">Sponser Magnesium - Tubo de Magnesio Líquido + Vitaminas 375mg. Evita Calambres (1u / 10u / caja 30u)</div><div class="p">Desde $2.790</div></div>
-  <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/MY26STRATTOS7DI2P.png?width=400" alt=""></div><div class="v">Polygon</div><div class="t">Polygon Strattos 7 Di2 Smoke Brown Gloss – Bicicleta de ruta endurance de carbono con Shimano 105 Di2 12V</div><div class="p">$2.590.000</div></div>
- </div>
- <p class="note">Los 4 primeros son tus más vendidos reales del año, en unidades: puestos 1, 2, 4 y 5. La bici es la que ya está en "Lo que prefiere nuestra comunidad".</p>
- <div class="sports">
-  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/SNeedham_SCM_Trek_Domane__301.jpg?width=600')"><span>Ciclismo</span></div>
-  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/triatlon.jpg?width=600')"><span>Triatlón</span></div>
-  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=600')"><span>Running y Trail</span></div>
-  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Geles_nutricion_deportiva.png?width=600')"><span>Nutrición</span></div>
- </div>
- <p class="note">"Compra por deporte", con fotos de tus colecciones actuales. Para Running conviene una foto de ambiente en vez de la de producto.</p>
-</div></section>
-
-<!-- 3 -->
-<section class="prop" id="p3"><div class="wrap">
- <div class="ph"><span class="num">3</span><h2>Colecciones: productos en la primera pantalla</h2></div>
+ <div class="ph"><span class="num">2</span><h2>Colecciones: productos en la primera pantalla</h2></div>
+ <p class="who">Por aquí entra el <b>29%</b> de tus visitas</p>
  <div class="points">
   <div class="pt"><b>Qué cambia</b><ul><li>Título, una línea, botones por tipo (Ruta, Triatlón, MTB, Urbano) y los productos de inmediato.</li><li>El texto SEO completo baja, debajo de la grilla. No se borra.</li><li>Orden por defecto: más vendidos.</li><li>En bicis, ruedas y potenciómetros: "Habla con un asesor" por WhatsApp, sobre la grilla.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>El 29% de tus visitas parte en una colección, y en las que reciben más entradas compra menos del 0,5%. Hoy, en computador, el texto llena la primera pantalla.</li><li>Sobre $500.000 la gente consulta antes de pagar: en 60 días se abandonaron 19 carros de más de ese monto.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>En las colecciones por donde más se entra compra menos del 0,5%: Bicicletas de ruta (2.497 entradas al año), Triatlón (2.284), Zapatos de ruta (1.898), Ruedas (1.858) y Potenciómetros (1.770).</li><li>Sobre $500.000 la gente consulta antes de pagar: en 60 días quedaron 19 carros abandonados de más de ese monto.</li></ul></div>
   <div class="pt loss"><b>Qué se pierde</b><ul><li>El texto largo ya no se ve sin bajar. Google lo sigue leyendo; borrarlo sí bajaría las visitas, por eso se mueve y no se elimina.</li></ul></div>
   <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Plantilla de colección: apagar la descripción del banner y agregar una sección de texto bajo la grilla.</li><li>Botones por tipo: enlaces a cada subcolección.</li><li>En cada colección, orden "Más vendidos".</li><li>Asesor: bloque con tu link de WhatsApp en las plantillas de bicis, ruedas y potenciómetros.</li></ul></div>
  </div>
- <div class="refs" id="refs3"><b>Referentes</b>Rapha deja 2 líneas de texto y los productos de inmediato, con "137 productos" y "Filtrar" arriba. Specialized filtra con cantidades, incluida la talla. MET pone botones Road / Tri-Aero / Ciclocross, pero después de un banner y 4 líneas de texto: su primer casco aparece a 1.050 px, y en Specialized a 1.590 px. Eso no hay que copiarlo.</div>
+ <div class="refs"><b>Referentes</b>Rapha deja 2 líneas de texto y los productos de inmediato, con "137 productos" y "Filtrar" arriba. Specialized filtra con cantidades, incluida la talla. MET pone botones Road / Tri-Aero / Ciclocross, pero después de un banner y 4 líneas de texto: su primer casco aparece a 1.050 px. Eso no hay que copiarlo.</div>
  <div class="cmp">
   <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-coleccion.jpg" alt="Colección Cascos actual"></div>
   <div class="col"><span class="tag pro">Propuesta</span>
@@ -349,40 +310,17 @@ details li{margin-bottom:5px}
  </div>
 </div></section>
 
-<!-- 4 -->
-<section class="prop" id="p4"><div class="wrap">
- <div class="ph"><span class="num">4</span><h2>Tarjetas de producto parejas y limpias</h2></div>
+<!-- 3 ESTILO Y MENU -->
+<section class="prop" id="p3"><div class="wrap">
+ <div class="ph"><span class="num">3</span><h2>Un solo estilo boutique en todo el sitio, con encabezado de una fila</h2></div>
+ <p class="who">Se ve en el <b>100%</b> de las visitas: el encabezado y las tarjetas salen en cada página</p>
  <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>Foto cuadrada sobre gris claro, marca arriba, título en 2 líneas y precio.</li><li>Bajo el título, una línea con el dato clave: "30 g carbohidratos · sin cafeína" en un gel, "Shimano 105 Di2 · carbono" en una bici. Además "N colores", y en computador la segunda foto al pasar el mouse.</li><li>Sin el botón "Seleccionar opciones" en cada tarjeta.</li><li>Las estrellas con número de reseñas se mantienen donde hay reseñas.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>La tarjeta es lo que más se ve de tu sitio: está en cada colección y en el home.</li><li>7 de cada 10 la ven en celular, donde un título de 4 líneas empuja el producto siguiente fuera de la pantalla.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>El título completo no se ve en la grilla, aunque sigue entero en la ficha y en Google.</li><li>Sin botón rápido, comprar desde la grilla toma un clic más.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Configuración del tema → Tarjetas de producto: proporción "Cuadrada".</li><li>En cada sección de productos: "Mostrar segunda imagen al pasar el cursor" activado y "Agregar rápido" desactivado.</li><li>Título en 2 líneas, dato clave y "N colores": un poco de CSS y un bloque de código. El dato clave lo cargo yo por API en cada producto.</li></ul></div>
+  <div class="pt"><b>Qué cambia</b><ul><li>Todo el sitio en el estilo de Somos y Comunidad: 2 tipografías, negro, blanco y dorado, un solo estilo de botón y sin emojis en los títulos.</li><li>Tarjetas parejas: foto cuadrada sobre gris claro, marca, título en 2 líneas, precio y "N colores".</li><li>Encabezado en una fila: logo a la izquierda, menú por deporte con megamenú, y buscar, cuenta y carro a la derecha.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Lo premium es consistencia: tus 4 referentes usan una sola tipografía de títulos, un solo botón y ningún emoji.</li><li>Hoy el encabezado ocupa un tercio de la pantalla (300 de 900 px), y con el logo al centro la gente falla 6 veces más al intentar volver al inicio.</li><li>En celular, un título de 4 líneas empuja el producto siguiente fuera de la pantalla.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>El tono cercano de los emojis, que se mantiene en los textos.</li><li>El título completo no se ve en la grilla; sigue entero en la ficha y en Google.</li><li>Indoor y Tecnología dejan de verse a primera vista: quedan dentro de su deporte.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Configuración del tema → Tipografía, Colores, Botones y Tarjetas ("Cuadrada").</li><li>Encabezado: logo "centro a la izquierda" y menú "Megamenú". Tu tema trae las dos opciones.</li><li>Navegación: Indoor y Tecnología dentro de su deporte, y Comunidad al pie de página.</li></ul></div>
  </div>
- <div class="refs" id="refs4"><b>Referentes</b>Rapha: nombre en una línea, precio y "+5 colores". MET pone una frase de beneficio bajo el nombre, y Specialized una línea de especificación (por ejemplo, el grupo de la bici). Los 4 usan el mismo fondo en todas las fotos de la grilla.</div>
- <div class="cmp">
-  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-tarjetas.jpg" alt="Tarjetas actuales"></div>
-  <div><span class="tag pro">Propuesta</span>
-   <div class="cards">
-    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/MY26STRATTOS7DI2P.png?width=500" alt=""></div><div class="v">Polygon</div><div class="t">Polygon Strattos 7 Di2 Smoke Brown Gloss – Bicicleta de ruta endurance de carbono con Shimano 105 Di2 12V</div><div class="p">$2.590.000</div></div>
-    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Alien-GREY_215e3400-be81-4bce-8305-cd314ea98547.png?width=500" alt=""></div><div class="v">Limar</div><div class="t">Limar Alien – Casco aerodinámico de Triatlón y contrarreloj</div><div class="p">$599.990</div></div>
-    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=500" alt=""></div><div class="v">Ronhill</div><div class="t">RONHILL Reverence – Zapatilla de trail running para mujer</div><div class="p">$174.990</div></div>
-    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/long-sleeve-jacket-envy-2-0-men-sunken-01.jpg?width=500" alt=""></div><div class="v">Gobik</div><div class="t">Gobik Envy 2.0 – Chaqueta manga larga de ciclismo hombre.(Verde)</div><div class="p">$315.000</div></div>
-   </div>
-   <p class="note">Productos reales de tu home con su título completo: el corte a 2 líneas es solo visual.</p>
-  </div>
- </div>
-</div></section>
-
-<!-- 5 -->
-<section class="prop" id="p5"><div class="wrap">
- <div class="ph"><span class="num">5</span><h2>Encabezado en una fila y menú por deporte</h2></div>
- <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>El logo va a la izquierda, el menú en la misma fila y buscar, cuenta y carro a la derecha.</li><li>La fila queda así: Bicicletas · Ciclismo · Running y Trail · Natación · Triatlón · Nutrición · Outdoor · Bike Fit · Marcas.</li><li>Megamenú: cada entrada abre un panel con sus categorías en columnas.</li><li>Indoor y Tecnología pasan a los paneles de su deporte, y Comunidad al pie de página.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>El encabezado sale en todas las visitas. Hoy ocupa un tercio de la pantalla (300 de 900 px).</li><li>Con el logo al centro, la gente falla 6 veces más al intentar volver al inicio.</li><li>Son 9 entradas: bajo las 10, desde donde la gente se abruma con las opciones.</li><li>Un menú por deporte muestra cada cosa una sola vez. Hoy rodillos, trotadoras y relojes aparecen en 2 o 3 menús, y Indoor y Tecnología no son deportes.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>Indoor y Tecnología dejan de verse a primera vista: se llega a ellas por su deporte.</li><li>La fila queda justa y no cabe otra entrada. Si Bike Fit sale, entra Tecnología.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Encabezado: posición del logo "centro a la izquierda" y menú "Megamenú". Tu tema trae las dos opciones.</li><li>Navegación → Menú principal: arrastrar Indoor y Tecnología dentro de sus deportes, y Comunidad al menú del pie.</li></ul></div>
- </div>
- <div class="refs" id="refs5"><b>Referentes</b>Pinarello y Specialized usan logo a la izquierda y una sola fila: Specialized ocupa 86 px en total. Pinarello muestra 7 entradas y ordena las bicis por disciplina. Rapha y MET esconden las categorías tras un botón "Menú": sirve a una marca que el cliente ya conoce, pero en una multimarca con 4 deportes mata el descubrimiento.</div>
+ <div class="refs"><b>Referentes</b>Pinarello y Specialized: logo a la izquierda y una sola fila (Specialized ocupa 86 px en total). Rapha: nombre en una línea, precio y "+5 colores", con el mismo fondo en todas las fotos. Rapha y MET esconden el menú tras un botón: le sirve a una marca única, pero en una multimarca de 4 deportes mata el descubrimiento.</div>
  <span class="tag hoy">Hoy · 2 filas, logo al centro</span>
  <div class="hoycrop"></div>
  <div style="height:22px"></div>
@@ -399,19 +337,39 @@ details li{margin-bottom:5px}
   <span>Componentes</span><span>Ruedas</span><span>Porta Bicicletas</span><span>Maletas</span>
   <span class="new">Cámaras deportivas (desde Tecnología)</span><span></span><span></span><span class="all">Todo Ciclismo →</span>
  </div>
- <p class="note">El panel lista las categorías actuales de tu menú de Ciclismo. En dorado, lo que llega desde Tecnología. En celular el menú sigue siendo la lista del botón ☰.</p>
+ <p class="note">El panel lista las categorías actuales de tu menú de Ciclismo; en dorado, lo que llega desde Tecnología. En celular el menú sigue siendo la lista del botón ☰.</p>
+ <div style="height:34px"></div>
+ <div class="cmp">
+  <div><span class="tag hoy">Hoy · tarjetas</span><img class="shot" src="hoy-tarjetas.jpg" alt="Tarjetas actuales"></div>
+  <div><span class="tag pro">Propuesta · tarjetas</span>
+   <div class="cards">
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/MY26STRATTOS7DI2P.png?width=500" alt=""></div><div class="v">Polygon</div><div class="t">Polygon Strattos 7 Di2 Smoke Brown Gloss – Bicicleta de ruta endurance de carbono con Shimano 105 Di2 12V</div><div class="p">$2.590.000</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Alien-GREY_215e3400-be81-4bce-8305-cd314ea98547.png?width=500" alt=""></div><div class="v">Limar</div><div class="t">Limar Alien – Casco aerodinámico de Triatlón y contrarreloj</div><div class="p">$599.990</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=500" alt=""></div><div class="v">Ronhill</div><div class="t">RONHILL Reverence – Zapatilla de trail running para mujer</div><div class="p">$174.990</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/long-sleeve-jacket-envy-2-0-men-sunken-01.jpg?width=500" alt=""></div><div class="v">Gobik</div><div class="t">Gobik Envy 2.0 – Chaqueta manga larga de ciclismo hombre.(Verde)</div><div class="p">$315.000</div></div>
+   </div>
+   <div class="tile" style="margin-top:22px">
+    <div class="lbl">Colores</div>
+    <div class="row"><div class="sw"><i style="background:#000"></i>Negro</div><div class="sw"><i style="background:#fff"></i>Blanco</div><div class="sw"><i style="background:#D9A711"></i>Dorado</div><div class="sw"><i style="background:#f4f4f4"></i>Gris fondo</div></div>
+    <div class="lbl">Títulos: Barlow Condensed · Texto: Inter · Botón único</div>
+    <a class="btn dark" href="#">Ver todo</a>
+   </div>
+   <p class="note">Productos reales con su título completo: el corte a 2 líneas es solo visual.</p>
+  </div>
+ </div>
 </div></section>
 
-<!-- 6 -->
-<section class="prop" id="p6"><div class="wrap">
- <div class="ph"><span class="num">6</span><h2>Portada: 1 novedad grande y 3 fijas debajo</h2></div>
+<!-- 4 HOME -->
+<section class="prop" id="p4"><div class="wrap">
+ <div class="ph"><span class="num">4</span><h2>Home: una puerta corta hacia el deporte y el producto</h2></div>
+ <p class="who">Por aquí entra el <b>14%</b> de tus visitas</p>
  <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>Arriba, una sola novedad a todo el ancho, con su botón a la colección. Se cambia en cada lanzamiento.</li><li>Justo debajo, las otras 3 novedades en bloques fijos, todas a la vista al mismo tiempo.</li><li>Nada rota solo, ni en computador ni en celular.</li><li>"6 beneficios" pasa a la colección de bicicletas.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>Ninguno de tus 4 referentes rota la portada: muestran una novedad arriba y el resto en bloques debajo.</li><li>Hoy cambia cada 3 segundos: no alcanza a leerse, y casi todos los clics se los lleva la primera. Con bloques fijos, las 4 novedades se ven a la vez.</li><li>7 de 10 entran por celular, donde un carrusel que rota solo se salta lo que la persona está leyendo.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>El movimiento de la portada. El dinamismo pasa a venir de cambiar la novedad principal en cada lanzamiento.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Inicio: "Banner con imagen" para la novedad principal, y "Multicolumna" con 3 imágenes y botón para las otras.</li><li>Las fotos y textos son los de tu carrusel actual.</li><li>"6 beneficios": banner en la plantilla de colección de bicicletas, que recibe 2.497 entradas al año.</li></ul></div>
+  <div class="pt"><b>Qué cambia</b><ul><li>Portada: 1 novedad grande y 3 fijas debajo, nada rota solo. La grande se cambia en cada lanzamiento.</li><li>Primera vitrina: lo que más plata deja y tiene stock. La nutrición, en su propio bloque. Qué productos van se define después.</li><li>"Compra por deporte" con 4 fotos.</li><li>De 13 secciones a 8. Nada se borra: se ocultan.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>4 de cada 10 visitas del home llegan desde redes sociales y compran el 0,2%: el home tiene que llevarlas rápido a un deporte o a un producto.</li><li>Ninguno de tus 4 referentes rota la portada. A 3 segundos por foto no alcanza a leerse, y casi todos los clics se van a la primera.</li><li>Las 2 primeras pantallas se llevan 3 de cada 4 segundos de lectura.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>El movimiento de la portada. El dinamismo viene de cambiar la novedad grande en cada lanzamiento.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Personalizar → Inicio: "Banner con imagen" para la novedad grande y "Multicolumna" con 3 imágenes para las otras.</li><li>Ocultar y ordenar secciones.</li></ul></div>
  </div>
- <div class="refs" id="refs6"><b>Referentes</b>Pinarello pone el video de la Dogma X arriba y sus otros lanzamientos en una grilla de 2×2 debajo. Specialized Chile tiene una portada fija y, justo después, "Lanzamientos". Rapha y MET muestran una sola imagen arriba (regalos, en diciembre).</div>
+ <div class="refs"><b>Referentes</b>Pinarello pone su lanzamiento arriba y los demás en una grilla de 2×2 debajo. Specialized Chile tiene una portada fija y, justo después, "Lanzamientos". Rapha pone una fila de novedades bajo la portada, y MET tiene "Compra por deporte".</div>
  <div class="gbar">Despacho gratis sobre $100.000</div>
  <div class="hdr" style="border-bottom:1px solid #222">
   <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Logo_A_Rueda-39_-_baja_horizontal_01126d65-0334-4ae7-8206-62bcc8e2d363.png?width=200" alt="A Rueda">
@@ -426,42 +384,43 @@ details li{margin-bottom:5px}
   <div class="nv" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Banner_Home_1500x630_4.jpg?width=700')"><div><h4>Coros Pace 4</h4><p>Mira el review que hicimos corriendo trail</p><span>Cómpralo acá</span></div></div>
   <div class="nv" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Banner_Home_1500x630_1dbc20c6-dc72-426a-bc5a-53fe314d2e94.jpg?width=700')"><div><h4>Ya llegó Santa Madre</h4><p>Geles y nutrición deportiva</p><span>Cómpralos acá</span></div></div>
  </div>
- <p class="note">Encabezado de la propuesta 5. Fotos, títulos y botones son los de tus 4 diapositivas actuales; "6 beneficios" se va a Bicicletas.</p>
+ <div class="sports">
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/SNeedham_SCM_Trek_Domane__301.jpg?width=600')"><span>Ciclismo</span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/triatlon.jpg?width=600')"><span>Triatlón</span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=600')"><span>Running y Trail</span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Geles_nutricion_deportiva.png?width=600')"><span>Nutrición</span></div>
+ </div>
+ <div class="order"><span class="tag pro">Orden propuesto · 8 secciones</span>
+  <ol>
+   <li>Portada: 1 novedad grande y 3 fijas</li>
+   <li>Vitrina: lo que más plata deja, con stock</li>
+   <li>Compra por deporte</li>
+   <li>Nutrición: tu recompra</li>
+   <li>Bike Fit</li>
+   <li>Marcas (logos)</li>
+   <li>Reseñas de clientes</li>
+   <li>Newsletter</li>
+  </ol>
+ </div>
+ <p class="note">Fotos, títulos y botones de la portada son los de tus diapositivas actuales. "Compra por deporte" usa fotos de tus colecciones.</p>
 </div></section>
 
-<!-- 7 -->
-<section class="prop" id="p7"><div class="wrap">
- <div class="ph"><span class="num">7</span><h2>Un solo estilo en todo el sitio</h2></div>
- <div class="points">
-  <div class="pt"><b>Qué cambia</b><ul><li>El home pasa al mismo estilo que Somos y Comunidad: 2 tipografías, negro, blanco y dorado, y un solo estilo de botón.</li><li>Sin emojis en los títulos.</li></ul></div>
-  <div class="pt"><b>Por qué</b><ul><li>Lo premium es consistencia: cada sección se ve de la misma marca.</li><li>Un solo estilo de botón le enseña al cliente dónde hacer clic.</li></ul></div>
-  <div class="pt loss"><b>Qué se pierde</b><ul><li>El tono cercano de los emojis. Ese tono se mantiene en los textos.</li></ul></div>
-  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Configuración del tema → Tipografía, Colores y Botones.</li><li>Barlow Condensed se carga en el código, igual que en Somos.</li></ul></div>
- </div>
- <div class="refs" id="refs7"><b>Referentes</b>Rapha, MET, Pinarello y Specialized usan una sola tipografía de títulos, un solo estilo de botón y ningún emoji.</div>
- <div class="cmp">
-  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-descuento.jpg" alt="Secciones actuales"></div>
-  <div><span class="tag pro">Propuesta</span>
-   <div class="tile">
-    <div class="lbl">Colores</div>
-    <div class="row"><div class="sw"><i style="background:#000"></i>Negro</div><div class="sw"><i style="background:#fff"></i>Blanco</div><div class="sw"><i style="background:#D9A711"></i>Dorado</div><div class="sw"><i style="background:#f4f4f4"></i>Gris fondo</div></div>
-    <div class="lbl">Títulos: Barlow Condensed</div>
-    <h4>Lo más vendido</h4>
-    <div class="lbl" style="margin-top:16px">Texto: Inter</div>
-    <p class="body">Los geles, sales y cascos que más eligen los deportistas de A Rueda.<span class="ej">texto de ejemplo</span></p>
-    <div class="lbl" style="margin-top:22px">Botón único (al pasar el mouse se pone dorado)</div>
-    <a class="btn dark" href="#">Ver todo</a>
-   </div>
-  </div>
+<!-- MEDIR -->
+<section class="prop" id="medir"><div class="wrap">
+ <div class="ph"><span class="num">→</span><h2>Medir antes de tocar</h2></div>
+ <div class="keep">
+  <div class="kp"><h3>Mapa de calor</h3><p>Hoy nadie mide dónde hace clic la gente ni hasta dónde baja. Con Microsoft Clarity (gratis) se ven los clics y las grabaciones de visitas en celular.</p><p class="how">Lo instalo apenas me pases el ID del proyecto.</p></div>
+  <div class="kp"><h3>Antes y después</h3><p>Con 2 semanas de datos se mide cada propuesta antes y después de aplicarla, partiendo por la ficha.</p><p class="how">Conversión en celular: hoy 0,75%. La meta es acercarla al 1,44% del computador.</p></div>
+  <div class="kp"><h3>Carros abandonados</h3><p>$42,5M quedaron en 19 carros de más de $500.000 en 60 días.</p><p class="how"><a href="abandono.html">Análisis y propuestas de abandono →</a></p></div>
  </div>
 </div></section>
 
-<!-- 8 -->
-<section class="prop" id="p8"><div class="wrap">
- <div class="ph"><span class="num">8</span><h2>Arreglos rápidos</h2></div>
+<!-- RAPIDOS -->
+<section class="prop" id="rapidos"><div class="wrap">
+ <div class="ph"><span class="num">+</span><h2>Arreglos rápidos</h2></div>
  <div class="qk">
-  <div class="q"><h3>Neoprenos sigue recibiendo visitas</h3><p>Google sigue mandando unas 300 visitas al mes a esa sección cerrada, que no tiene redirección.</p><p class="how">Navegación → Redirecciones de URL: /collections/trajes-de-agua-neoprenos → Natación. 2 minutos.</p></div>
-  <div class="q"><h3>Instagram manda al home y no vende</h3><p>Instagram trae 10.655 visitas al año al home, y de ellas compra el 0,2%. Las que llegan desde Google buscando A Rueda compran el 3,4%.</p><p class="how">Que el link de la bio y de las historias lleve al producto o la colección que se muestra, no al home.</p></div>
+  <div class="q"><h3>Neoprenos sigue recibiendo visitas</h3><p>Google manda unas 300 visitas al mes a esa sección cerrada, que no tiene redirección.</p><p class="how">Navegación → Redirecciones de URL: /collections/trajes-de-agua-neoprenos → Natación. 2 minutos.</p></div>
+  <div class="q"><h3>Instagram manda al home y no vende</h3><p>Instagram trae 10.655 visitas al año al home y compra el 0,2%.</p><p class="how">Que el link de la bio y de las historias lleve al producto o a la colección que se muestra.</p></div>
   <div class="q"><h3>La barra dorada se corta en celular</h3><p>En un iPhone el texto queda cortado ("…retiro en V").</p><p class="how">Dividirlo en 2 mensajes que roten: despacho gratis y retiro en Vitacura.</p></div>
  </div>
 </div></section>
@@ -470,25 +429,24 @@ details li{margin-bottom:5px}
 <section class="prop" id="t27"><div class="wrap">
  <div class="ph"><span class="num">27</span><h2>Tendencias 2027 que tocan a A Rueda</h2></div>
  <div class="tr3">
-  <div class="q"><h3>Compras desde buscadores con IA</h3><p>En Shopify, los pedidos que llegan desde IA crecieron 13 veces en un año y convierten mejor que los de Google.</p><p class="how">Acción: fichas con atributos completos (carbohidratos, cafeína, peso, tallas) en todo el catálogo.</p></div>
-  <div class="q"><h3>Pago rápido en celular</h3><p>Las billeteras digitales ya son más de la mitad de los pagos online.</p><p class="how">Acción: revisar que el pago en celular tenga la menor cantidad de pasos posible.</p></div>
-  <div class="q"><h3>Clientes que vuelven</h3><p>En 2026 la conversión del retail online bajó 5,5%, y las tiendas con más clientes recurrentes convierten 35% más.</p><p class="how">Acción: recordatorio de recompra de nutrición a los 30 días por correo. Klaviyo ya está instalado.</p></div>
+  <div class="q"><h3>Compras desde buscadores con IA</h3><p>En Shopify, los pedidos que llegan desde IA crecieron 13 veces en un año y convierten mejor que los de Google.</p><p class="how">Acción: fichas con datos completos (carbohidratos, cafeína, peso, tallas) en todo el catálogo.</p></div>
+  <div class="q"><h3>Pago rápido en celular</h3><p>Las billeteras digitales ya son más de la mitad de los pagos online.</p><p class="how">Acción: el pago en celular con la menor cantidad de pasos posible.</p></div>
+  <div class="q"><h3>Clientes que vuelven</h3><p>Las tiendas con más clientes recurrentes convierten 35% más.</p><p class="how">Acción: recordatorio de recompra de nutrición a los 30 días por correo. Klaviyo ya está instalado.</p></div>
  </div>
 </div></section>
 
 <section class="next"><div class="wrap">
  <h2>Siguiente paso</h2>
- <p>Dime qué números apruebas y los aplico. Los textos marcados como "texto de ejemplo" son propuestas mías, y los defines tú antes de publicar.</p>
- <p>El abandono de carro va en un análisis aparte, con sus propias propuestas: <a href="abandono.html">abandono de carro →</a></p>
+ <p>Dime qué números apruebas (1 a 4). Te recomiendo partir por la ficha: es la portada de la mitad de tus visitas. Los textos marcados como "texto de ejemplo" son míos, y los defines tú antes de publicar.</p>
  <details><summary>Fuentes</summary><ul>
-  <li>Datos de A Rueda: Shopify Analytics y API (ventas, sesiones, páginas de entrada, búsquedas, pagos abandonados y stock), consultados el 8-dic-2026.</li>
-  <li>Referentes: rapha.cc, met-helmets.com, pinarello.com y specialized.com, revisados el 8-dic-2026.</li>
+  <li>Datos de A Rueda: Shopify Analytics y API (ventas, sesiones, páginas de entrada, origen de visitas, pagos abandonados y stock), últimos 12 meses salvo donde se indica, consultados el 8-dic-2026.</li>
+  <li>Referentes: rapha.cc, met-helmets.com, pinarello.com y specialized.com, revisados en pantalla el 8-dic-2026.</li>
   <li>Logo centrado (6 veces más fallas al volver al inicio): Nielsen Norman Group, "Centered logos", 2016.</li>
-  <li>Megamenú y "cada opción una sola vez": Nielsen Norman Group, "Mega menus work well", 2017. Navegación: Baymard Institute, 2026.</li>
-  <li>Carruseles: Baymard Institute, "Homepage carousel", act. 2025 (5–7 s, sin rotación sola en celular); Nielsen Norman Group, "Designing effective carousels", rev. 2026; Erik Runyon, 2013.</li>
+  <li>Megamenú: Nielsen Norman Group, "Mega menus work well", 2017. Navegación: Baymard Institute, 2026.</li>
+  <li>Carruseles: Baymard Institute, "Homepage carousel", act. 2025; Nielsen Norman Group, "Designing effective carousels", rev. 2026.</li>
   <li>Lectura en las 2 primeras pantallas (74%): Nielsen Norman Group, "Scrolling and attention", 2018.</li>
-  <li>Costo de despacho buscado en la ficha (64%): Baymard Institute, 2017. Abandono por costos extra (40%): Baymard Institute, act. 2026.</li>
-  <li>Texto SEO de colecciones: Google (John Mueller), 2019; SearchPilot, 2020 (quitar el texto bajó las visitas orgánicas 3,8%).</li>
+  <li>Costo de despacho buscado en la ficha (64%): Baymard Institute, 2017.</li>
+  <li>Texto SEO de colecciones: Google (John Mueller), 2019; SearchPilot, 2020.</li>
   <li>Tarjetas y filtros: Baymard Institute, 2025.</li>
   <li>2027: Shopify, "AI search insights", 2026; Forrester, "Predictions 2027: digital commerce", 2026; Contentsquare, "Digital experience benchmark", 2026.</li>
  </ul></details>
