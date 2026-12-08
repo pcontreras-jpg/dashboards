@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A Rueda · Propuestas de mejora del sitio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--gold:#D9A711;--gray:#f4f4f4;--mute:#6b6b6b;--line:#e6e6e6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",sans-serif;font-weight:600;letter-spacing:.01em;line-height:1.1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* portada del informe */
+.top{background:var(--ink);color:#fff;border-bottom:6px solid var(--gold);padding:72px 0 64px}
+.top .eyebrow{font-family:"Barlow Condensed";font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.top h1{font-size:56px;text-transform:uppercase;margin-bottom:18px}
+.top p{max-width:720px;color:#d8d8d8;font-size:17px}
+.index{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.index a{font-family:"Barlow Condensed";font-size:16px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid #444;padding:8px 14px;color:#fff}
+.index a:hover{border-color:var(--gold);color:var(--gold)}
+
+/* propuesta */
+.prop{padding:88px 0;border-bottom:1px solid var(--line)}
+.ph{display:flex;align-items:baseline;gap:18px;margin-bottom:26px}
+.num{font-family:"Barlow Condensed";font-weight:700;font-size:64px;color:var(--gold);line-height:1}
+.ph h2{font-size:40px;text-transform:uppercase}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:36px}
+.pt{border-top:3px solid var(--ink);padding-top:12px}
+.pt b{display:block;font-family:"Barlow Condensed";font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.pt.gold{border-top-color:var(--gold)}
+.pt ul{padding-left:18px}
+.pt li{margin-bottom:6px;font-size:15px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.tag{display:inline-block;font-family:"Barlow Condensed";font-size:14px;letter-spacing:.16em;text-transform:uppercase;padding:4px 10px;margin-bottom:10px}
+.tag.hoy{background:var(--gray);color:var(--mute)}
+.tag.pro{background:var(--ink);color:var(--gold)}
+.shot{border:1px solid var(--line)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.ej{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:#fff6dc;color:#8a6a00;padding:2px 7px;margin-left:6px;vertical-align:middle;font-family:Inter}
+
+/* 1 portada */
+.hero{position:relative;min-height:420px;background:#222 center/cover no-repeat;display:flex;align-items:flex-end;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.15) 55%,rgba(0,0,0,0) 100%)}
+.hero .in{position:relative;padding:34px}
+.hero h3{font-size:40px;text-transform:uppercase;margin-bottom:8px;max-width:440px}
+.hero p{font-size:15px;color:#eee;margin-bottom:18px}
+.btn{display:inline-block;font-family:Inter;font-weight:600;font-size:14px;padding:12px 22px;text-decoration:none;margin-right:8px}
+.btn.solid{background:#fff;color:#000}
+.btn.line{border:1.5px solid #fff;color:#fff}
+.btn.dark{background:#000;color:#fff}
+.ref{margin-top:16px;display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center}
+.ref img{border:1px solid var(--line)}
+
+/* 2 sistema */
+.tile{border:1px solid var(--line);padding:26px}
+.tile .row{display:flex;gap:16px;align-items:center;margin-bottom:22px;flex-wrap:wrap}
+.sw{width:78px;text-align:center;font-size:12px;color:var(--mute)}
+.sw i{display:block;height:54px;border:1px solid var(--line);margin-bottom:6px}
+.tile h4{font-family:"Barlow Condensed";font-weight:600;font-size:30px;text-transform:uppercase;margin-bottom:4px}
+.tile .body{font-size:15px;color:#333;max-width:420px}
+.lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.btn.dark:hover{background:var(--gold);color:#000}
+
+/* 3 tarjetas */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card .img{aspect-ratio:1/1;background:var(--gray);display:flex;align-items:center;justify-content:center;padding:14px}
+.card .img img{max-height:100%;object-fit:contain}
+.card .v{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:10px}
+.card .t{font-size:14px;font-weight:500;line-height:1.35;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .p{font-weight:600;font-size:15px;margin-top:6px}
+
+/* 4 orden */
+.lists{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.lst{border:1px solid var(--line);padding:22px}
+.lst ol{padding-left:22px}
+.lst li{padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lst li:last-child{border-bottom:0}
+.lst .off{color:#b0b0b0;text-decoration:line-through}
+.lst.pro{border:2px solid var(--ink)}
+.sports{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
+.sp{position:relative;aspect-ratio:3/4;background:#222 center/cover no-repeat;display:flex;align-items:flex-end}
+.sp:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0) 60%)}
+.sp span{position:relative;color:#fff;font-family:"Barlow Condensed";font-weight:600;font-size:24px;text-transform:uppercase;padding:14px}
+.sp span small{display:block;font-family:Inter;font-size:12px;font-weight:500;text-transform:none;color:var(--gold)}
+
+/* 5 confianza */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);background:#fff}
+.tr{display:flex;align-items:center;gap:12px;padding:18px 16px;font-size:14px;font-weight:500}
+.tr+.tr{border-left:1px solid var(--line)}
+.tr img,.tr svg{width:28px;height:28px;flex:none}
+.fichas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.fi{border:1px solid var(--line);padding:18px}
+.fi .n{font-weight:600;font-size:15px}
+.fi .pr{font-size:20px;font-weight:600;margin:4px 0 12px}
+.fi .d{display:flex;align-items:center;gap:8px;font-size:14px;background:var(--gray);padding:10px 12px}
+.fi .d img{width:22px;height:22px}
+
+/* 6 coleccion */
+.col h3{font-size:36px;text-transform:uppercase}
+.col .one{font-size:14px;color:#444;margin:4px 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chips span{border:1px solid var(--ink);padding:6px 14px;font-size:13px;font-weight:500}
+.chips span.on{background:var(--ink);color:#fff}
+.seo{margin-top:18px;border-top:1px dashed #bbb;padding-top:12px;font-size:13px;color:var(--mute)}
+.seo b{color:#333}
+
+/* menu */
+.bar{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);font-size:13px;font-weight:500}
+.bar span{padding:12px 12px;border-right:1px solid var(--line)}
+.bar.pro{background:var(--ink);color:#fff;border-color:var(--ink);font-family:"Barlow Condensed";font-size:17px;letter-spacing:.06em;text-transform:uppercase}
+.bar.pro span{border-right:0;padding:14px 16px}
+.bar.pro span.g{color:var(--gold)}
+
+.next{background:var(--ink);color:#fff;border-top:6px solid var(--gold);padding:64px 0}
+.next h2{font-size:38px;text-transform:uppercase;margin-bottom:10px}
+.next p{color:#d8d8d8;max-width:700px}
+
+@media (max-width:860px){
+ .top h1{font-size:40px}
+ .points,.cmp,.lists,.fichas{grid-template-columns:1fr}
+ .cards,.sports{grid-template-columns:repeat(2,1fr)}
+ .trust{grid-template-columns:1fr 1fr}
+ .tr:nth-child(3){border-left:0}
+ .tr:nth-child(n+3){border-top:1px solid var(--line)}
+ .ph h2{font-size:30px}.num{font-size:48px}
+ .prop{padding:60px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <div class="eyebrow">Informe UX · arueda.cl · diciembre 2026</div>
+  <h1>6 propuestas para tu home y tu sitio</h1>
+  <p>Foco: que se vea boutique y elegante, y que venda más. Todas se hacen con el editor de temas o el código de tu tema Ride, sin apps ni pagos extra. Cada una muestra cómo está hoy y la propuesta, con fotos reales de tu tienda.</p>
+  <nav class="index">
+   <a href="#p1">1 Portada</a><a href="#p2">2 Estilo único</a><a href="#p3">3 Tarjetas</a><a href="#p4">4 Orden del home</a><a href="#p5">5 Confianza</a><a href="#p6">6 Colecciones</a><a href="#p7">Extra: menú</a>
+  </nav>
+ </div>
+</header>
+
+<!-- 1 -->
+<section class="prop" id="p1"><div class="wrap">
+ <div class="ph"><span class="num">1</span><h2>Portada: una foto, un mensaje, dos botones</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy: carrusel de 5 fotos oscurecidas que rotan solas, con "¡6 beneficios!" y un botón transparente.</li><li>Propuesta: una sola foto fija y potente, una frase que diga qué es A Rueda, y dos botones: Comprar y Bike Fit.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Un mensaje fijo se lee; cinco que rotan casi nadie los ve pasar del primero.</li><li>El 70% del tráfico es celular, y en celular el carrusel se ve chico y oscuro (Contentsquare 2026).</li><li>Es lo que hacen Rapha y MAAP: una foto que inspira y una acción clara.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Personalizar → Inicio → ocultar "Presentación de diapositivas" (no se borra).</li><li>Agregar sección "Banner con imagen": foto, título, texto y 2 botones.</li><li>Opacidad de la superposición baja, para que la foto se vea.</li></ul></div>
+ </div>
+ <div class="cmp">
+  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-home.jpg" alt="Portada actual"></div>
+  <div><span class="tag pro">Propuesta</span>
+   <div class="hero" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/triatleta_en_BMC_Speedmachine_pucon.png?width=1400')">
+    <div class="in">
+     <h3>Equipamiento para ciclismo, triatlón y running</h3>
+     <p>Elegido y asesorado por deportistas.<span class="ej">texto de ejemplo</span></p>
+     <a class="btn solid" href="#">Comprar</a><a class="btn line" href="#">Agenda tu Bike Fit</a>
+    </div>
+   </div>
+   <div class="ref"><img src="ref-maap.jpg" alt="Referente MAAP"><div class="note">Referente: MAAP. Una foto a pantalla completa, título corto y una sola acción.</div></div>
+   <p class="note">Foto: la primera de tu carrusel actual (triatleta en BMC, Pucón).</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 2 -->
+<section class="prop" id="p2"><div class="wrap">
+ <div class="ph"><span class="num">2</span><h2>Un solo estilo en todo el sitio</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy el home mezcla emojis en los títulos ("Lo que prefiere nuestra comunidad 😍"), estrellas sueltas, círculos dorados y 3 estilos de botón.</li><li>Propuesta: el mismo estilo que ya tienen Somos y Comunidad: 2 tipografías, negro, blanco y dorado, y un solo botón.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Lo boutique es consistencia: cada sección se ve como parte de la misma marca.</li><li>Un solo estilo de botón le enseña al cliente dónde hacer clic.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Configuración del tema → Tipografía, Colores y Botones.</li><li>Si Barlow Condensed no aparece en la lista de fuentes del tema, se carga en el código, igual que en Somos.</li><li>Editar los títulos de las secciones y quitarles los emojis.</li></ul></div>
+ </div>
+ <div class="cmp">
+  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-descuento.jpg" alt="Secciones actuales"></div>
+  <div><span class="tag pro">Propuesta</span>
+   <div class="tile">
+    <div class="lbl">Colores</div>
+    <div class="row">
+     <div class="sw"><i style="background:#000"></i>Negro</div>
+     <div class="sw"><i style="background:#fff"></i>Blanco</div>
+     <div class="sw"><i style="background:#D9A711"></i>Dorado</div>
+     <div class="sw"><i style="background:#f4f4f4"></i>Gris fondo</div>
+    </div>
+    <div class="lbl">Títulos: Barlow Condensed</div>
+    <h4>Lo que prefiere nuestra comunidad</h4>
+    <div class="lbl" style="margin-top:16px">Texto: Inter</div>
+    <p class="body">Cascos, ruedas, nutrición y bicis que más eligen los deportistas de A Rueda.<span class="ej">texto de ejemplo</span></p>
+    <div class="lbl" style="margin-top:22px">Botón único (al pasar el mouse se pone dorado)</div>
+    <a class="btn dark" href="#">Ver todo</a>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- 3 -->
+<section class="prop" id="p3"><div class="wrap">
+ <div class="ph"><span class="num">3</span><h2>Tarjetas de producto parejas y limpias</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy: fotos con fondos y tamaños distintos, títulos de hasta 4 líneas y un botón "Seleccionar opciones" pesado en cada tarjeta.</li><li>Propuesta: foto cuadrada sobre gris claro, marca arriba, título a 2 líneas, precio y nada más.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>La grilla pareja se ve de tienda premium y se recorre más rápido.</li><li>El botón en cada tarjeta compite con la foto; el clic natural es la foto.</li><li>El título completo sigue igual en la ficha y en Google: solo se corta a la vista. El SEO no se toca.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Configuración del tema → Tarjetas de producto: proporción "Cuadrada", estilo "Estándar".</li><li>En cada sección de colección: desactivar "Agregar rápido".</li><li>3 líneas de CSS en el tema para cortar el título a 2 líneas.</li></ul></div>
+ </div>
+ <div class="cmp">
+  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-tarjetas.jpg" alt="Tarjetas actuales"></div>
+  <div><span class="tag pro">Propuesta</span>
+   <div class="cards">
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/MY26STRATTOS7DI2P.png?width=500" alt=""></div><div class="v">Polygon</div><div class="t">Polygon Strattos 7 Di2 Smoke Brown Gloss – Bicicleta de ruta endurance de carbono con Shimano 105 Di2 12V</div><div class="p">$2.590.000</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Alien-GREY_215e3400-be81-4bce-8305-cd314ea98547.png?width=500" alt=""></div><div class="v">Limar</div><div class="t">Limar Alien – Casco aerodinámico de Triatlón y contrarreloj</div><div class="p">$599.990</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=500" alt=""></div><div class="v">Ronhill</div><div class="t">RONHILL Reverence – Zapatilla de trail running para mujer</div><div class="p">$174.990</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/long-sleeve-jacket-envy-2-0-men-sunken-01.jpg?width=500" alt=""></div><div class="v">Gobik</div><div class="t">Gobik Envy 2.0 – Chaqueta manga larga de ciclismo hombre.(Verde)</div><div class="p">$315.000</div></div>
+   </div>
+   <p class="note">Productos reales de "Lo que prefiere nuestra comunidad", con su título completo: el corte a 2 líneas es solo visual.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 4 -->
+<section class="prop" id="p4"><div class="wrap">
+ <div class="ph"><span class="num">4</span><h2>Home más corto: de 13 secciones a 8</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy hay 13 secciones activas, con 3 vitrinas de productos seguidas y descuentos en el home.</li><li>Propuesta: un recorrido claro: portada, confianza, deportes, lo más vendido, Bike Fit, marcas, comunidad y newsletter.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Menos secciones es más boutique y se carga más rápido en celular.</li><li>"¿Buscas algún descuento?" en el home baja el tono de marca: Ofertas queda como enlace aparte para quien la busca.</li><li>Entrar por deporte es como compra tu cliente: es triatleta, ciclista o runner.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Personalizar → Inicio: ocultar con el ojo y arrastrar para ordenar. Nada se borra, todo se puede volver atrás.</li><li>Deportes: sección "Colección destacada en lista" o "Multicolumna" con 4 imágenes.</li><li>Lo más vendido siempre con al menos una bici.</li></ul></div>
+ </div>
+ <div class="lists">
+  <div class="lst"><span class="tag hoy">Hoy · 13 activas</span>
+   <ol>
+    <li>Carrusel de 5 fotos</li>
+    <li>Lo que prefiere nuestra comunidad 😍</li>
+    <li>Imagen con texto (portada YouTube)</li>
+    <li>Selección A Rueda</li>
+    <li>Imagen con texto (Bike Fit)</li>
+    <li>¿Buscas algún descuento?</li>
+    <li>Una Comunidad de Deportistas…</li>
+    <li>¿Sabes qué comer o tomar en tu deporte?</li>
+    <li>4 bloques de apps</li>
+    <li>Newsletter</li>
+   </ol>
+  </div>
+  <div class="lst pro"><span class="tag pro">Propuesta · 8</span>
+   <ol>
+    <li>Portada (propuesta 1)</li>
+    <li>Franja de confianza (propuesta 5)</li>
+    <li>Compra por deporte: Ciclismo · Triatlón · Running · Nutrición</li>
+    <li>Lo más vendido (una sola vitrina, con bici)</li>
+    <li>Bike Fit</li>
+    <li>Marcas (logos)</li>
+    <li>Comunidad y reseñas</li>
+    <li>Newsletter</li>
+   </ol>
+  </div>
+ </div>
+ <div class="sports">
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/SNeedham_SCM_Trek_Domane__301.jpg?width=600')"><span>Ciclismo<small>Ver todo</small></span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/collections/triatlon.jpg?width=600')"><span>Triatlón<small>Ver todo</small></span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Reverence_Purple_Angle_2_GRAY.jpg?width=600')"><span>Running y Trail<small>Ver todo</small></span></div>
+  <div class="sp" style="background-image:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Geles_nutricion_deportiva.png?width=600')"><span>Nutrición<small>Ver todo</small></span></div>
+ </div>
+ <p class="note">Bloque 3 de la propuesta: "Compra por deporte". Fotos de tus colecciones actuales. Para Running conviene una foto de ambiente en vez de la de producto.</p>
+</div></section>
+
+<!-- 5 -->
+<section class="prop" id="p5"><div class="wrap">
+ <div class="ph"><span class="num">5</span><h2>Franja de confianza y plazo real en cada ficha</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Una franja fina bajo la portada con 4 razones para comprarte, con los íconos que ya usa tu sitio.</li><li>Sin prometer días en el home: el plazo real va en cada ficha, según la marca.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>En Chile, 28% abandonó una compra por desconfiar del despacho, y 75% espera recibir en 5 días o menos (Logisfashion, jun-2026).</li><li>Tu despacho es rápido, pero algunas marcas demoran más: prometer un plazo general te expone. El plazo por marca no.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Franja: sección "Multicolumna" con 4 columnas e íconos del sitio.</li><li>Plazo en ficha: un bloque de texto en la plantilla de producto que muestra el plazo según el proveedor. Se programa una vez y aplica a todas las fichas.</li><li>Nutrición: al día siguiente. Ultimate, Garmin, Lhotse, Finisher y Gaerne: 4 a 5 días. El resto, el plazo que tú definas.</li></ul></div>
+ </div>
+ <span class="tag pro">Propuesta · franja bajo la portada</span>
+ <div class="trust">
+  <div class="tr"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/local_shipping_FILL0_wght400_GRAD0_opsz48_480x480.png?v=1685136119" alt="">Despacho a todo Chile</div>
+  <div class="tr"><svg viewBox="0 0 24 24"><path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/></svg>Cambios y devoluciones</div>
+  <div class="tr"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/support_agent_FILL0_wght400_GRAD0_opsz48_1_480x480.png?v=1685140395" alt="">Asesoría de deportistas</div>
+  <div class="tr"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/directions_bike_24dp_FILL0_wght400_GRAD0_opsz24_1.png?v=1718309439" alt="">Bike Fit profesional</div>
+ </div>
+ <p class="note">Íconos: 3 son los que ya usa tu sitio en las fichas Giant (camión, asesoría, bici). El de "cambios" es nuevo, del mismo set; tu sitio no tiene uno.</p>
+ <div class="fichas">
+  <div class="fi"><span class="tag pro">En la ficha · marca con plazo largo</span><div class="n">Garmin (ejemplo)</div><div class="pr">Precio del producto</div><div class="d"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/local_shipping_FILL0_wght400_GRAD0_opsz48_480x480.png?v=1685136119" alt="">Llega en 4 a 5 días hábiles</div></div>
+  <div class="fi"><span class="tag pro">En la ficha · nutrición</span><div class="n">RaceClean Gel (ejemplo)</div><div class="pr">Precio del producto</div><div class="d"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/local_shipping_FILL0_wght400_GRAD0_opsz48_480x480.png?v=1685136119" alt="">Llega al día siguiente hábil</div></div>
+ </div>
+</div></section>
+
+<!-- 6 -->
+<section class="prop" id="p6"><div class="wrap">
+ <div class="ph"><span class="num">6</span><h2>Colecciones: productos primero, texto SEO abajo</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy, en computador, el texto de la colección llena la primera pantalla y los productos quedan abajo.</li><li>Propuesta: título, una línea, filtros rápidos y los productos de inmediato. El texto completo baja, debajo de la grilla.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Quien entra a Cascos quiere ver cascos: cada scroll antes del producto es gente que se va.</li><li>Google lee el texto igual aunque esté abajo: el SEO se mantiene.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Personalizar → plantilla de Colección: apagar la descripción en el banner superior.</li><li>Agregar una sección bajo la grilla que muestre la descripción de cada colección (aplica a todas de una vez).</li><li>Filtros rápidos: botones con enlaces a cada tipo (Ruta, Triatlón, MTB, Urbano).</li></ul></div>
+ </div>
+ <div class="cmp">
+  <div><span class="tag hoy">Hoy</span><img class="shot" src="hoy-coleccion.jpg" alt="Colección Cascos actual"></div>
+  <div class="col"><span class="tag pro">Propuesta</span>
+   <h3>Cascos</h3>
+   <p class="one">Sea en ruta, cerro o gravel, tu casco es el guardián silencioso que te acompaña en cada pedaleada.</p>
+   <div class="chips"><span class="on">Todos</span><span>Ruta</span><span>Triatlón</span><span>MTB</span><span>Urbano</span></div>
+   <div class="cards">
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/44510_GAMECHANGER_2_0_POLAR_WHITE_QUARTER_FRONT_SK.jpg?width=400" alt=""></div><div class="v">Abus</div><div class="t">Abus Gamechanger 2.0 - Casco Aero de ciclismo de Ruta (14 colores diferentes)</div><div class="p">$259.900</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/met-manta-mips-road-cycling-helmet-BI1-side.jpg?width=400" alt=""></div><div class="v">MET</div><div class="t">Met Manta Mips - Casco de Ciclismo Ruta Aero y Triatlón (4 Colores)</div><div class="p">$260.000</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/HL77000.jpg?width=400" alt=""></div><div class="v">Rudy Project</div><div class="t">Rudy Project Nytron - Casco de Ciclismo Aero Ruta y Triatlón (Colores Blanco y Negro)</div><div class="p">$219.990</div></div>
+    <div class="card"><div class="img"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/met-trenta-mips-road-cycling-helmet-BN1-side.jpg?width=400" alt=""></div><div class="v">MET</div><div class="t">Met Trenta Mips - Casco de Ciclismo (5 Colores)</div><div class="p">$260.000</div></div>
+   </div>
+   <div class="seo"><b>Protección y Rendimiento en Cada Salida</b> · el texto SEO completo de la colección queda acá, debajo de los productos, sin cambiar una palabra.</div>
+   <p class="note">La línea de arriba es la primera frase de tu texto actual de Cascos.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- extra -->
+<section class="prop" id="p7"><div class="wrap">
+ <div class="ph"><span class="num">+</span><h2>Extra: menú de 12 a 8</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Hoy 12 opciones que en computador no caben cómodas en una línea.</li><li>Propuesta: 8 opciones; Natación pasa dentro de Triatlón, Indoor dentro de Ciclismo, y Outdoor y Tecnología se reparten según sus productos.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Menos opciones se eligen más rápido y se ven más premium.</li><li>Con megamenú, cada deporte abre un panel con sus categorías: nada se pierde.</li></ul></div>
+  <div class="pt gold"><b>Cómo en tu Shopify (gratis)</b><ul><li>Tienda online → Navegación → Menú principal: arrastrar ítems dentro de otros.</li><li>Personalizar → Encabezado → Tipo de menú en escritorio: "Megamenú". Tu tema ya trae esa opción (hoy está en "Desplegable").</li></ul></div>
+ </div>
+ <span class="tag hoy">Hoy · 12</span>
+ <div class="bar"><span>Bicicletas</span><span>Ciclismo</span><span>Running y Trail</span><span>Natación</span><span>Triatlón</span><span>Nutrición</span><span>Indoor - Gimnasio</span><span>Outdoor - Lifestyle</span><span>Tecnología</span><span>Bike Fit</span><span>Marcas</span><span>Comunidad</span></div>
+ <div style="height:18px"></div>
+ <span class="tag pro">Propuesta · 8</span>
+ <div class="bar pro"><span>Bicicletas</span><span>Ciclismo</span><span>Triatlón</span><span>Running y Trail</span><span>Nutrición</span><span>Marcas</span><span class="g">Bike Fit</span><span>Comunidad</span></div>
+</div></section>
+
+<section class="next"><div class="wrap">
+ <h2>Siguiente paso</h2>
+ <p>Dime qué números apruebas y los aplico. Los textos marcados "texto de ejemplo" son propuestas mías: los defines tú antes de publicar.</p>
+</div></section>
+
+</body>
+</html>
