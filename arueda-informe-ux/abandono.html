@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A Rueda · Abandono de carro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--gold:#D9A711;--gray:#f4f4f4;--mute:#6b6b6b;--line:#e6e6e6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;letter-spacing:.01em;line-height:1.1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+a{color:inherit}
+.top{background:var(--ink);color:#fff;border-bottom:6px solid var(--gold);padding:64px 0 54px}
+.top .eyebrow{font-family:"Barlow Condensed";font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.top h1{font-size:52px;text-transform:uppercase;margin-bottom:16px}
+.top p{max-width:760px;color:#d8d8d8;font-size:17px}
+.top a.back{display:inline-block;margin-top:22px;font-family:"Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;border:1px solid #444;padding:7px 12px;text-decoration:none;font-size:15px}
+.top a.back:hover{border-color:var(--gold);color:var(--gold)}
+.diag{padding:72px 0;background:var(--gray);border-bottom:1px solid var(--line)}
+.diag h2,.prop h2{font-size:40px;text-transform:uppercase;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:26px}
+.dg{display:grid;grid-template-columns:repeat(2,1fr);border-top:2px solid var(--ink)}
+.d{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:20px 28px 20px 0;border-bottom:1px solid #d9d9d9}
+.d:nth-child(even){padding:20px 0 20px 28px;border-left:1px solid #d9d9d9}
+.d b{font-family:"Barlow Condensed";font-weight:700;font-size:40px;line-height:1}
+.d b.gold{color:var(--gold)}
+.d p{font-size:15px}
+.fix{margin-top:26px;border-left:3px solid var(--gold);background:#fff;padding:14px 18px;font-size:15px}
+.fix b{font-family:"Barlow Condensed";letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
+.bands{margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.band{background:#fff;border:1px solid var(--line);padding:16px}
+.band .k{font-size:13px;color:var(--mute)}
+.band .v{font-family:"Barlow Condensed";font-weight:700;font-size:34px;line-height:1.1}
+.band.low{border:2px solid var(--ink)}
+.band.low .v{color:var(--gold)}
+.prop{padding:80px 0;border-bottom:1px solid var(--line)}
+.ph{display:flex;align-items:baseline;gap:18px;margin-bottom:22px}
+.num{font-family:"Barlow Condensed";font-weight:700;font-size:60px;color:var(--gold);line-height:1}
+.points{display:grid;grid-template-columns:1.1fr 1.2fr .9fr 1fr;gap:20px}
+.pt{border-top:3px solid var(--ink);padding-top:12px}
+.pt b{display:block;font-family:"Barlow Condensed";font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.pt.gold{border-top-color:var(--gold)}
+.pt.loss{border-top-color:#b9b9b9}
+.pt ul{padding-left:17px}
+.pt li{margin-bottom:6px;font-size:14.5px}
+table{width:100%;border-collapse:collapse;margin-top:28px;font-size:14px}
+th{text-align:left;font-family:"Barlow Condensed";letter-spacing:.1em;text-transform:uppercase;font-weight:600;border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:8px 10px}
+td.r,th.r{text-align:right}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.next{background:var(--ink);color:#fff;border-top:6px solid var(--gold);padding:60px 0}
+.next h2{font-size:36px;text-transform:uppercase;margin-bottom:10px}
+.next p{color:#d8d8d8;max-width:760px}
+.next a{color:var(--gold);font-weight:600}
+@media (max-width:960px){.dg,.bands{grid-template-columns:1fr 1fr}.points{grid-template-columns:1fr 1fr}.d:nth-child(even){padding-left:0;border-left:0}.top h1{font-size:38px}}
+@media (max-width:600px){.dg,.bands,.points{grid-template-columns:1fr}.d{grid-template-columns:96px 1fr}.d b{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <div class="eyebrow">Análisis aparte · arueda.cl · diciembre 2026</div>
+ <h1>Abandono de carro: dónde se pierde la plata</h1>
+ <p>Pagos abandonados y pedidos de Shopify del 9 de octubre al 7 de diciembre de 2026 (60 días), más el embudo de los últimos 12 meses.</p>
+ <a class="back" href="index.html">← Volver al informe UX</a>
+</div></header>
+
+<section class="diag"><div class="wrap">
+ <h2>Diagnóstico</h2>
+ <p class="sub">"Cierra" = de quienes dejaron sus datos en el pago, cuántos terminaron comprando.</p>
+ <div class="dg">
+  <div class="d"><b>68%</b><p>de los carros no termina en compra (12 meses: 5.975 carros y 1.891 pedidos). Es el promedio mundial, cerca de 70%. El problema no es el porcentaje, sino dónde se concentra la plata.</p></div>
+  <div class="d"><b class="gold">$42,5M</b><p>de los $58,3M abandonados en 60 días (73%) están en solo 19 carros de más de $500.000: bicis, potenciómetros, ruedas y el Limar Alien. Todos de clientes con nombre y contacto.</p></div>
+  <div class="d"><b>46%</b><p>cierra sobre $500.000. Bajo ese monto cierra entre 70% y 75%.</p></div>
+  <div class="d"><b>62%</b><p>cierra en regiones, contra 75% en Santiago.</p></div>
+  <div class="d"><b>17%</b><p>de los que abandonan vuelve a comprar dentro de 7 días. El 83% no vuelve.</p></div>
+  <div class="d"><b>5 veces</b><p>quedó el Limar Alien en un carro abandonado, a $599.990. La Polygon Siskiu T6 quedó 3 veces, y la Giant Revolt 2 dos veces el mismo día.</p></div>
+ </div>
+ <div class="bands">
+  <div class="band"><div class="k">Carros bajo $30.000</div><div class="v">70%</div><div class="k">cierra</div></div>
+  <div class="band"><div class="k">$30.000 a $100.000</div><div class="v">75%</div><div class="k">cierra</div></div>
+  <div class="band"><div class="k">$100.000 a $500.000</div><div class="v">70%</div><div class="k">cierra</div></div>
+  <div class="band low"><div class="k">Sobre $500.000</div><div class="v">46%</div><div class="k">cierra</div></div>
+ </div>
+ <div class="fix"><b>Corrección</b>En el chat te dije que la mitad de los carros abandonados estaba bajo los $100.000 del despacho gratis, como si ese fuera el problema. Los datos no lo sostienen: entre $30.000 y $100.000 está el tramo que mejor cierra (75%). Hay muchos abandonos ahí solo porque ahí están la mayoría de los carros.</div>
+</div></section>
+
+<section class="prop"><div class="wrap">
+ <div class="ph"><span class="num">A</span><h2>Rescate personal de carros sobre $500.000, en menos de 1 hora</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Cada carro de más de $500.000 que queda abandonado se contacta por WhatsApp desde A Rueda dentro de la primera hora, con el link a su carro y una pregunta concreta: talla, plazo, cuotas o retiro.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Ahí están $42,5M en 60 días, repartidos en 19 personas que ya tienen nombre y contacto.</li><li>A ese precio cierra 46%, contra 70–75% del resto: la gente quiere hablar con alguien antes de pagar.</li><li>Si se recupera 1 de cada 5, son unos $8M cada 60 días.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>Unos 10 minutos al día de tu equipo.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Shopify → Pedidos → Pagos abandonados, filtrando por monto.</li><li>Yo te puedo dejar un aviso diario con la lista: nombre, producto, monto y contacto.</li></ul></div>
+ </div>
+ <table>
+  <thead><tr><th>Fecha</th><th>Producto</th><th class="r">Monto</th><th>Zona</th></tr></thead>
+  <tbody>
+   <tr><td>7-dic</td><td>Giant Anthem Advanced SL 3 + Giant Stance E+ 2</td><td class="r">$10.790.000</td><td>Valparaíso</td></tr>
+   <tr><td>2-nov</td><td>BMC Speedmachine 01 Three</td><td class="r">$10.690.000</td><td>Coquimbo</td></tr>
+   <tr><td>11-nov</td><td>Polygon Siskiu T6 UDH (×2)</td><td class="r">$2.998.000</td><td>Valparaíso</td></tr>
+   <tr><td>26-nov</td><td>Polygon Strattos 7 Di2</td><td class="r">$2.590.000</td><td>Santiago</td></tr>
+   <tr><td>25-nov</td><td>ERE Research AE00-D, rueda lenticular</td><td class="r">$1.999.000</td><td>Sin dirección</td></tr>
+   <tr><td>oct–dic</td><td>Limar Alien (5 carros)</td><td class="r">$3.000.000</td><td>Santiago y Arica</td></tr>
+   <tr><td>oct–dic</td><td>9 carros más, entre $590.000 y $1.499.000</td><td class="r">$10.457.000</td><td>Varias</td></tr>
+  </tbody>
+ </table>
+ <p class="note">Montos sin despacho. La lista completa con contacto está en Shopify → Pagos abandonados.</p>
+</div></section>
+
+<section class="prop"><div class="wrap">
+ <div class="ph"><span class="num">B</span><h2>Correo automático para el resto: a la hora y a las 24 horas</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Todo carro abandonado bajo $500.000 recibe un correo a la hora y otro a las 24 horas, con su carro listo para pagar.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>Solo el 17% vuelve a comprar dentro de 7 días.</li><li>Son 126 carros en 60 días, y la mitad trae nutrición, que es lo que tu cliente vuelve a comprar.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>Nada.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Klaviyo ya está instalado en tu tienda y tiene el flujo "Abandoned checkout". No tengo acceso a Klaviyo para ver si está activo: me lo confirmas o me das acceso.</li><li>Si no, Shopify lo trae gratis: Configuración → Notificaciones → Pago abandonado.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="prop"><div class="wrap">
+ <div class="ph"><span class="num">C</span><h2>Regiones: costo y plazo del despacho antes del pago</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>En la ficha y en el carro se muestran el costo y el plazo del despacho por zona (Santiago, regiones y zonas extremas), antes de llegar al pago.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>En regiones cierra 62% y en Santiago 75%.</li><li>Hoy el costo recién aparece en el pago, y 2 de cada 3 compradores lo buscan antes, en la ficha.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>Quien encuentra caro el despacho se va antes de llegar al pago. Igual se iba, pero hoy alcanza a ocupar el carro.</li></ul></div>
+  <div class="pt gold"><b>Cómo (gratis)</b><ul><li>Es el mismo bloque de despacho de la propuesta 1 del informe UX, con tus tarifas por zona.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="prop"><div class="wrap">
+ <div class="ph"><span class="num">D</span><h2>Antes de tocar precios, preguntar a los que repiten</h2></div>
+ <div class="points">
+  <div class="pt"><b>Qué cambia</b><ul><li>Contactar a las 5 personas que dejaron el Limar Alien y a las 3 de la Polygon Siskiu, y preguntarles qué las frenó: precio, talla, plazo o forma de pago.</li></ul></div>
+  <div class="pt"><b>Por qué</b><ul><li>5 abandonos del mismo casco en 60 días es un patrón, no casualidad.</li><li>Sin saber la causa, bajar el precio es adivinar.</li></ul></div>
+  <div class="pt loss"><b>Qué se pierde</b><ul><li>Nada. Se hace en la misma ronda del rescate personal (A).</li></ul></div>
+  <div class="pt gold"><b>Cómo</b><ul><li>WhatsApp o llamada, con la lista de Pagos abandonados.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="next"><div class="wrap">
+ <h2>Siguiente paso</h2>
+ <p>Dime qué letras apruebas. La A se puede partir hoy mismo, con los 19 carros de la tabla. <a href="index.html">← Volver al informe UX</a></p>
+</div></section>
+
+</body>
+</html>
