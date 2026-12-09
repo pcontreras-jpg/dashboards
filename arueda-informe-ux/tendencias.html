@@ -44,117 +44,118 @@ h2.sec{font-size:34px;text-transform:uppercase;margin-bottom:6px}
 <header class="top"><div class="wrap">
 <div class="eyebrow">A Rueda · Revisión del sitio</div>
 <h1>Tendencias 2027 y cómo aplicarlas</h1>
-<p>Tendencias con respaldo publicado en 2025 o 2026 por Shopify, Baymard, Klaviyo, Adobe, Forrester, eMarketer, McKinsey, Google y Meta. Ordenadas por impacto en ventas para A Rueda. Los datos son de EE.UU. o globales: no hay estudios de Chile en esas fuentes.</p>
+<p>Tendencias con respaldo publicado en 2025 o 2026 por Shopify, Baymard, Klaviyo, Adobe, Forrester, eMarketer, McKinsey, Google y Meta. Cada una aterrizada en tu tienda: qué pasa, qué haría, quién lo hace y qué se gana. Los datos son de EE.UU. o globales: no hay estudios de Chile en esas fuentes.</p>
 <a class="back" href="index.html">← Volver al informe</a>
 </div></header>
 
+<style>
+.k{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;margin-top:8px}
+.k > div{border-top:3px solid var(--ink);padding-top:10px;font-size:15px}
+.k > div.gold{border-top-color:var(--gold)}
+.k b.l{display:block;font-family:"Barlow Condensed";font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.k ol{padding-left:18px}.k li{margin-bottom:5px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:14px}
+.meta span{background:var(--gray);padding:6px 12px}
+.meta span b{font-weight:600}
+.tr{font-size:13px;color:var(--mute);margin-top:10px}
+.ej{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:#fff6dc;color:#8a6a00;padding:2px 7px;margin-left:4px}
+@media(max-width:720px){.k{grid-template-columns:1fr}}
+</style>
 <section><div class="wrap">
-<h2 class="sec">Aplican a A Rueda</h2>
-<p class="sub">De mayor a menor impacto en ventas.</p>
+<h2 class="sec">Qué haría, en orden</h2>
+<p class="sub">Cada punto: qué pasa hoy en tu tienda, qué haría paso a paso, quién lo hace y qué se gana. Datos de A Rueda: Shopify, últimos 12 meses, al 9-dic-2026.</p>
 
 <div class="t"><div class="n">1</div><div>
-<h3>Recompra automática en nutrición</h3>
-<p class="que">Avisar al cliente justo cuando se le está acabando el producto.</p>
-<div class="g"><div><b>Dato</b>Los mensajes a clientes que repiten crecieron más de 20% en ventas en el primer trimestre de 2026 (Klaviyo, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Nutrición es el 44% de tu venta. Flujo en Klaviyo según la duración del envase: un tarro de 40 porciones avisa a los ~35 días, con link directo al mismo producto.</div></div>
+<h3>Recordatorio de recompra de nutrición</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>893 clientes compraron nutrición en 12 meses y solo el 26% volvió a comprar. Los que vuelven lo hacen a los 51 días (la mitad entre 26 y 119 días). El pedido típico de nutrición es de $40.395. Nadie les recuerda que se les está acabando.</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>Una automatización gratis de Shopify (Shopify Messaging, que viene con tu plan): cuando alguien compra nutrición y pasan 45 días sin una nueva compra, le llega un correo.</li>
+<li>El correo muestra el mismo producto que compró, con foto y botón "Comprar de nuevo" que lo deja en el carro.</li>
+<li>Solo a clientes que aceptaron recibir correos.</li>
+<li>A los 60 días mido cuántos volvieron, contra el 26% de hoy.</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> yo lo armo; tú apruebas el texto del correo</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 1 día</span><span><b>Se gana:</b> si vuelve 1 de cada 10 de los 663 que compraron una vez, ~66 pedidos y ~$2,7M al año <i class="ej">estimación mía</i></span></div>
+<p class="tr">Tendencia: la venta a clientes que repiten es la que más crece en 2026 (estudio de comercio online Q1-2026).</p>
 </div></div>
 
 <div class="t"><div class="n">2</div><div>
-<h3>Compras que llegan desde IA</h3>
-<p class="que">El cliente le pregunta a ChatGPT o Gemini qué comprar y llega directo a la ficha.</p>
-<div class="g"><div><b>Dato</b>En Shopify, los pedidos desde IA crecieron casi 13 veces en un año; convierten 49% más que Google orgánico y con ticket 14% mayor (Shopify, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Fichas con datos completos (peso, medidas, compatibilidad, carbohidratos, cafeína). Activar Agentic Storefronts en el admin de Shopify. Sirve sobre todo en bicis, potenciómetros y ruedas, donde el cliente compara modelos.</div></div>
+<h3>Buscador que entienda cómo escribe tu cliente</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>Lo más buscado en tu sitio en 12 meses: sponser (147), gel (97), geles (82), casco (73), zapatillas (71), neversecond (70), 226 (61), rodillo (54), pastillas de sal (38), sal (33), potenciometro (28). La gente escribe sin tilde, con abreviaciones ("226" en vez de 226ers) y con otras palabras ("potenciometro", "sal").</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>Probar en tu buscador las 40 búsquedas más frecuentes y anotar cuáles muestran productos equivocados o nada.</li>
+<li>En la app gratis Search &amp; Discovery, cargar sinónimos: 226 = 226ers · potenciometro = medidor de potencia · sal = pastillas de sal = electrolitos · lentes = anteojos · sillin = sillín · precision = Precision Fuel.</li>
+<li>Repetir la prueba y dejar las 40 funcionando.</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> yo</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> medio día</span><span><b>Se gana:</b> quien busca ya quiere comprar; cada búsqueda que falla es una venta perdida</span></div>
+<p class="tr">Tendencia: el 56% de los buscadores de tiendas online funciona "mediocre" o peor (Baymard, 2026).</p>
 </div></div>
 
 <div class="t"><div class="n">3</div><div>
-<h3>Checkout en celular con menos pasos</h3>
-<p class="que">Cada paso extra en el pago se pierde en celular.</p>
-<div class="g"><div><b>Dato</b>El 63% de los checkouts en celular son "mediocres" o peores. El 18% abandona porque le exigen crear una cuenta (Baymard, 2025-2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>El 70% de tus visitas son de celular. Dejar la cuenta de cliente como opcional en Configuración → Checkout y activar Shop Pay para pago en un toque.</div></div>
+<h3>Códigos de barras para aparecer en Google</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>1.868 de tus 1.873 productos están publicados en Google, pero 1.314 (70%) no tienen código de barras. Sin ese código, Google no puede reconocer el producto, lo muestra menos en Google Shopping y en sus respuestas con IA, y no te pone al lado de otras tiendas que venden lo mismo.</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>Partir por los 100 productos que más venden.</li>
+<li>Sacar el código de barras de las listas de precios de cada proveedor y cargarlo en cada variante.</li>
+<li>Revisar en Merchant Center los productos rechazados y corregirlos.</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> tú me pasas las listas de proveedores con código de barras; yo los cargo. Merchant Center lo revisas tú o me das acceso</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 2 días los primeros 100</span><span><b>Se gana:</b> más visitas gratis desde Google sin pagar anuncios</span></div>
+<p class="tr">Tendencia: Google arma sus respuestas de compra con IA usando los datos de Merchant Center (Google, 2026).</p>
 </div></div>
 
 <div class="t"><div class="n">4</div><div>
-<h3>Productos gratis en Google con IA</h3>
-<p class="que">Google muestra productos en sus respuestas con IA usando Merchant Center.</p>
-<div class="g"><div><b>Dato</b>Google confirma que AI Mode toma precio y stock de Merchant Center (Google, 2026). Los listados gratuitos ya aparecen ahí (Yotpo, 2025).</div>
-<div class="gold"><b>Cómo en A Rueda</b>En la app gratuita Google &amp; YouTube de Shopify: corregir los productos rechazados y completar marca, código de barras y modelo en el título.</div></div>
+<h3>Fichas que la IA pueda recomendar</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>Cada vez más gente le pregunta a ChatGPT o Gemini qué gel o qué potenciómetro comprar. La IA recomienda el producto cuyos datos puede comparar: carbohidratos, cafeína, sodio, peso, compatibilidad. Si tu ficha no los tiene en texto, recomienda a otra tienda.</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>Tomar los 30 productos que más venden.</li>
+<li>Nutrición: dejar en la ficha, en texto, los carbohidratos, la cafeína y el sodio por porción.</li>
+<li>Bicis, potenciómetros y ruedas: peso, medidas y compatibilidad.</li>
+<li>Activar en el admin de Shopify la opción que publica tu catálogo en ChatGPT y otras IA (Shopify la llama Agentic Storefronts).</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> yo completo las fichas con tu prompt de fichas; tú activas la opción (es un clic)</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 2 días los 30</span><span><b>Se gana:</b> los pedidos desde IA convierten 49% más que Google y con ticket 14% mayor</span></div>
+<p class="tr">Tendencia: en Shopify los pedidos que llegan desde IA crecieron casi 13 veces en un año (Shopify, 2026).</p>
 </div></div>
 
 <div class="t"><div class="n">5</div><div>
-<h3>Ficha completa en celular</h3>
-<p class="que">La información que decide la compra tiene que estar en la ficha, no escondida.</p>
-<div class="g"><div><b>Dato</b>Solo el 38% de las fichas en celular es "buena"; el 26% esconde información en páginas aparte (Baymard, 2025-2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Especificaciones y tabla de tallas en desplegables dentro de la misma ficha. Nunca en un PDF ni en otra página.</div></div>
+<h3>Instagram que lleve al producto</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>Instagram te trajo 10.655 visitas al home en el año y compró el 0,2%. La persona ve un producto en una historia, cae en el home y tiene que buscarlo de nuevo.</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>En cada historia de producto, usar el sticker de link directo a esa ficha.</li>
+<li>El link de la bio, a la colección de lo que estás mostrando esa semana, no al home.</li>
+<li>En 1 mes comparo la conversión de Instagram contra el 0,2% de hoy.</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> tú en Instagram; yo mido</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 5 minutos por publicación</span><span><b>Se gana:</b> subir de 0,2% a 0,5% son ~32 pedidos más al año <i class="ej">estimación mía</i></span></div>
+<p class="tr">Tendencia: las redes sirven para descubrir; la venta se cierra en tu sitio o por WhatsApp (eMarketer, 2026).</p>
 </div></div>
 
 <div class="t"><div class="n">6</div><div>
-<h3>Reseñas visibles</h3>
-<p class="que">Sin reseñas, mucha gente no compra, y las IA las usan para recomendar.</p>
-<div class="g"><div><b>Dato</b>El 57% no compra un producto sin reseñas (PowerReviews, 2025).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Estrellas de Revie en la ficha y en las tarjetas de colección. Pedir reseñas primero en los productos de alto ticket que hoy no tienen.</div></div>
+<h3>Cuotas sin interés en alto ticket</h3>
+<div class="k">
+<div><b class="l">Pasa esto</b>El 26% de tu venta es alto ticket (bicis, potenciómetros, ruedas, rodillos). En una bici de $2.590.000, el precio total asusta; la cuota no.</div>
+<div class="gold"><b class="l">Qué haría</b><ol>
+<li>Si tu pasarela da cuotas sin interés, poner bajo el precio, solo en productos sobre $500.000: "Hasta N cuotas sin interés de $X".</li>
+<li>Si no las da, no se pone nada: mostrar cuotas con interés espanta.</li>
+</ol></div></div>
+<div class="meta"><span><b>Quién:</b> tú me confirmas cuántas cuotas sin interés da Mercado Pago o Webpay; yo lo pongo en la ficha</span><span><b>Costo:</b> $0 (salvo que la pasarela cobre por las cuotas)</span><span><b>Tiempo:</b> 1 hora</span></div>
+<p class="tr">Tendencia: el pago en cuotas sirve en compras caras y pierde fuerza en las chicas (Forrester, 2025; eMarketer, 2026).</p>
 </div></div>
+</div></section>
 
-<div class="t"><div class="n">7</div><div>
-<h3>Buscador que entienda al cliente</h3>
-<p class="que">Si el buscador no encuentra lo que el cliente escribe, la venta se pierde.</p>
-<div class="g"><div><b>Dato</b>El 56% de los buscadores de tiendas online es "mediocre" o peor (Baymard, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>App gratuita Search &amp; Discovery: sinónimos como potenciómetro = medidor de potencia, rodillo = trainer, gel = energético.</div></div>
-</div></div>
-
-<div class="t"><div class="n">8</div><div>
-<h3>Comunicación por deporte</h3>
-<p class="que">Mandar a cada cliente lo de su deporte, no lo mismo a todos.</p>
-<div class="g"><div><b>Dato</b>Los ingresos por sesión con mensajes personalizados subieron de US$1,12 a US$2,64 en tres meses (Klaviyo, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Segmentos en Klaviyo según lo que compró: ciclista, runner, triatleta, nadador. Cada uno recibe novedades de su deporte.</div></div>
-</div></div>
-
-<div class="t"><div class="n">9</div><div>
-<h3>Cliente que compara precio</h3>
-<p class="que">Casi la mitad de los compradores busca el mejor precio antes de comprar.</p>
-<div class="g"><div><b>Dato</b>Casi la mitad de los consumidores son "buscadores de valor" (Deloitte 2026, citado por Shopify).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Packs de nutrición (caja de geles + hidratación) como producto propio, mostrando el precio por porción.</div></div>
-</div></div>
-
-<div class="t"><div class="n">10</div><div>
-<h3>WhatsApp: IA para elegir, persona para problemas</h3>
-<p class="que">El cliente acepta IA para comparar, pero quiere una persona cuando algo sale mal.</p>
-<div class="g"><div><b>Dato</b>El 63% prefiere IA para comparar características; el 69% quiere una persona si el pedido llega malo o equivocado (Baymard, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Coke compara y recomienda; los reclamos de pedidos pasan siempre a una persona.</div></div>
-</div></div>
-
-<div class="t"><div class="n">11</div><div>
-<h3>Fotos reales, no generadas con IA</h3>
-<p class="que">Las fotos de producto hechas con IA bajan la confianza.</p>
-<div class="g"><div><b>Dato</b>El 60% confiaría menos si supiera que la foto es de IA, y el 17% no compraría (Baymard, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>En fichas, solo fotos del proveedor o propias. La IA queda para banners y ambientación.</div></div>
-</div></div>
-
-<div class="t"><div class="n">12</div><div>
-<h3>Cuotas en alto ticket</h3>
-<p class="que">Mostrar la cuota baja la barrera en compras caras.</p>
-<div class="g"><div><b>Dato</b>Su peso se está estancando: solo el 31% lo considera importante (Forrester, 2025; eMarketer, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Solo en bicis, potenciómetros y ruedas: mostrar la cuota sin interés en la ficha, si la pasarela lo ofrece.</div></div>
-</div></div>
-
-<div class="t"><div class="n">13</div><div>
-<h3>Instagram para descubrir, no para vender</h3>
-<p class="que">Las compras dentro de redes crecen, pero empujadas por TikTok Shop en EE.UU.</p>
-<div class="g"><div><b>Dato</b>Las compras por redes en EE.UU. superarían US$100 mil millones en 2026 (eMarketer, 2026).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Usar Instagram para mostrar producto y captar correos; cerrar la venta por Klaviyo o WhatsApp. No conviene montar una tienda dentro de Instagram.</div></div>
-</div></div>
-
-<div class="t"><div class="n">14</div><div>
-<h3>Online + retiro en tienda</h3>
-<p class="que">El cliente mezcla online y físico en la misma compra.</p>
-<div class="g"><div><b>Dato</b>El 53% planeaba comprar también en tienda física en la temporada de fiestas (PwC, 2025).</div>
-<div class="gold"><b>Cómo en A Rueda</b>Mostrar en la ficha "Retiro en Vitacura" solo en los productos con stock en esa sucursal.</div></div>
-</div></div>
+<section class="gray no"><div class="wrap">
+<h2 class="sec">Reglas que se mantienen</h2>
+<p class="sub">No son tareas nuevas: son cosas a no hacer.</p>
+<div class="t"><div><h3>Fotos reales en las fichas</h3><p>Nunca fotos de producto hechas con IA: el 60% confiaría menos y el 17% no compraría (Baymard, 2026). La IA solo para banners.</p></div></div>
+<div class="t"><div><h3>WhatsApp: problemas con una persona</h3><p>La IA sirve para comparar productos; si un pedido llega malo, atrasado o equivocado, el cliente quiere una persona (Baymard, 2026).</p></div></div>
 </div></section>
 
 <section class="gray no"><div class="wrap">
 <h2 class="sec">No aplican hoy</h2>
 <p class="sub">Tendencias reales que no conviene hacer ahora.</p>
-<div class="t"><div><h3>IA que compra sola por el cliente</h3><p>Sería solo el 1,5% del ecommerce de EE.UU. en 2026 (eMarketer). Se cubre con lo mismo del punto 2.</p></div></div>
+<div class="t"><div><h3>IA que compra sola por el cliente</h3><p>Sería solo el 1,5% del ecommerce de EE.UU. en 2026 (eMarketer). Se cubre con lo mismo del punto 4.</p></div></div>
 <div class="t"><div><h3>Realidad aumentada y 3D</h3><p>Requiere apps pagadas y aporta poco en ciclismo y nutrición.</p></div></div>
 <div class="t"><div><h3>Venta de usados</h3><p>Crece (eBay, 2025), pero es otro modelo de negocio.</p></div></div>
 <div class="t"><div><h3>Venta internacional</h3><p>Tu mercado es Chile.</p></div></div>
