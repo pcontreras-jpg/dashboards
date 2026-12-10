@@ -1,0 +1,21 @@
+diff --git a/web/api/_lib/workflow-engine.ts b/web/api/_lib/workflow-engine.ts
+index c504a542..9e2e6fa8 100644
+--- a/web/api/_lib/workflow-engine.ts
++++ b/web/api/_lib/workflow-engine.ts
+@@ -1156,6 +1156,16 @@ async function executeAction(supabase: SupabaseClient, wf: Workflow, cfg: Record
+     if (!phone) { reasonOut.v = 'sin_destino'; return 'skip'; }
+     const contactLead: ChannelLead = { channel: 'whatsapp', phone, last_inbound_at: null, bot_id: sendAsBotId };
+     const resNL = await sendTemplateOrText(supabase, wf.merchant_id, contactLead, tpl, vars);
++    // 🔴 Evidencia de entrega (mig 0213): este era el ÚNICO punto de envío del motor que no la
++    // escribía. Y es justo el que usa el carrito abandonado: su run es subject_type='checkout', o
++    // sea SIN lead → recordOutbound es no-op por diseño (record-message.ts:19) y el step_log queda
++    // con wamid/status en null. Resultado medido en A Rueda (9-ago-2026): 35 carritos enrolados, los
++    // 35 con outcome 'sent'/'entregado' y CERO evidencia de si Meta los aceptó — el flujo más valioso
++    // del ecommerce, ciego, sin forma de distinguir "salió y no compraron" de "nunca salió".
++    // Mismo shape y mismas condiciones que la rama con lead (:1130).
++    if (resNL.ok || noRetry.includes(resNL.reason ?? '') || isMetaDefiniteRejection(resNL.reason) || isAmbiguousSend(resNL.reason)) {
++      deliveryOut.v = { wamid: resNL.wamid ?? null, status: statusFromSendResult(resNL), error: resNL.ok ? null : (resNL.reason ?? null) };
++    }
+     if (resNL.ok) { reasonOut.v = 'entregado'; return 'ok'; }
+     reasonOut.v = classifyStepReason(resNL.reason, 'whatsapp');
+     if (noRetry.includes(resNL.reason ?? '') || isMetaDefiniteRejection(resNL.reason)) return 'skip';
