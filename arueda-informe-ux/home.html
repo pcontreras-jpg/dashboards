@@ -511,7 +511,7 @@ section.sec.soft{background:var(--g1)}
   <div><b>Dónde vamos</b>El home nuevo está publicado: categorías con foto, Bike Fit, nutrición más vendida, Upgrade, Lo nuevo, comunidad y reseñas. Esenciales ya es automático en el tema de prueba; falta darle sentido y publicarlo.</div>
  </div>
  <nav class="toc">
-  <a href="#datos"><b>01</b>Tus datos</a><a href="#hecho"><b>02</b>Hecho</a><a href="#antes"><b>03</b>Antes y ahora</a><a href="#pendiente"><b>04</b>Pendiente</a><a href="#tendencias"><b>05</b>Tendencias</a><a href="#referentes"><b>06</b>Resto del sitio</a><a href="index.html">Informe general</a>
+  <a href="#datos"><b>01</b>Tus datos</a><a href="#hecho"><b>02</b>Hecho</a><a href="#antes"><b>03</b>Antes y ahora</a><a href="#pendiente"><b>04</b>Pendiente</a><a href="#home-nuevo"><b>04b</b>Home nuevo</a><a href="#tendencias"><b>05</b>Tendencias</a><a href="#referentes"><b>06</b>Resto del sitio</a><a href="index.html">Informe general</a>
  </nav>
 </div></header>
 
@@ -575,8 +575,11 @@ section.sec.soft{background:var(--g1)}
   <li>5 colecciones automáticas para Esenciales (zapatillas de running, relojes, luces, sillines, calzas), por más vendidos y sin agotados</li>
   <li>Reseñas: 3 tarjetas + "Mostrar más"</li>
   <li>Menú con letra y colores nuevos</li>
-  <li>Colección Giant de más cara a más barata, agotados al final</li>
-  <li>Flow "Más vendidos" en Nutrición y Upgrade, activo (primera corrida lunes 14-dic)</li>
+  <li>Colección Giant ordenada sola por precio, de más cara a más barata</li>
+  <li>"Ver más" de colecciones también en el buscador y en los blogs</li>
+  <li>Títulos: "Lo más elegido" y "¿Qué dicen más deportistas?"</li>
+  <li>Portadas de las 3 reviews nuevas con la misma línea del blog</li>
+  <li>Flow "Más vendidos" en Nutrición, activo (primera corrida lunes 14-dic)</li>
   <li>Ocultos, no borrados: "¿Sabes qué comer?", "Selección A Rueda", "¿Buscas algún descuento?", podcast</li>
  </ul>
 </div></section>
@@ -618,6 +621,43 @@ section.sec.soft{background:var(--g1)}
  </div>
 </div></section>
 
+
+<!-- ===================== HOME NUEVO ===================== -->
+<section id="home-nuevo" class="sec soft"><div class="wrap">
+ <div class="sh"><span class="n">04b</span><div><h2>Home nuevo: propuesta</h2><p>Cuántos bloques, en qué orden y dónde entran Upgrade y Esenciales. Basado en las ventas de Shopify de los últimos 60 días (lo máximo que entrega la API con el permiso actual).</p></div></div>
+ <div class="pend">
+  <div class="it"><h3>Lo que dicen las ventas<span class="prop">Dato</span></h3>
+   <ol>
+    <li><b>Nutrición vende por volumen</b>Geles, bebidas y gomitas suman más de 1.000 unidades en 60 días. Ahí "lo más vendido" sí ordena bien.</li>
+    <li><b>Upgrade vende de a uno</b>56 unidades repartidas en 43 productos distintos: casi todos se vendieron una sola vez. Un ranking de "más vendidos" ahí es azar, y en 90 días deja fuera lo caro que se vendió antes.</li>
+   </ol></div>
+  <div class="it"><h3>Upgrade: cambia la lógica<span class="prop">Propuesta</span></h3>
+   <ol>
+    <li><b>Sin "más vendidos"</b>Se saca Upgrade del Flow y se borra la colección "Upgrade: lo más vendido" (hoy vacía).</li>
+    <li><b>"Ver todo" a una colección Upgrade por tipo de producto</b>Ruedas, potenciómetros, cascos aero, zapatos de ciclismo, rodillos y ciclocomputadores, ordenada por precio de mayor a menor, como Giant. Se mantiene sola.</li>
+    <li><b>El bloque del home queda como está</b>Producto grande + 6 productos + botones por categoría + WhatsApp.</li>
+   </ol></div>
+  <div class="it"><h3>Orden del home: 9 bloques<span class="prop">Propuesta</span></h3>
+   <p style="color:var(--mute);margin-bottom:14px">Hoy son 10. La newsletter pasa al pie de página, donde el tema ya la trae.</p>
+   <ol>
+    <li><b>Carrusel</b>Se mantiene.</li>
+    <li><b>Franja de confianza</b>Se mantiene.</li>
+    <li><b>Lo que mueve a nuestra comunidad</b>4 categorías con foto. Se mantiene.</li>
+    <li><b>Nutrición: Lo más elegido</b>Más vendidos automático, con el Flow.</li>
+    <li><b>Lo nuevo en A Rueda</b>Sube un lugar: es lo que cambia en cada visita y le da razón para volver a quien ya compró.</li>
+    <li><b>Upgrade: Para ir más rápido</b>Con la lógica nueva de arriba.</li>
+    <li><b>Bike Fit</b>Baja junto a Upgrade: es el servicio de quien está invirtiendo en su bici.</li>
+    <li><b>¿Qué dicen más deportistas?</b>Reseñas. Se mantiene.</li>
+    <li><b>Somos A Rueda</b>Instagram y blog. Cierra el home.</li>
+   </ol></div>
+  <div class="it"><h3>Esenciales: no entra por ahora<span class="prop">Recomendación</span></h3>
+   <ol>
+    <li><b>Por qué</b>Repite lo que ya hacen Nutrición (la compra frecuente) y "Lo que mueve" (categorías). Además hay solo 3 zapatillas de running con stock: una pestaña así se ve vacía.</li>
+    <li><b>Qué se pierde</b>Una vitrina de compra chica para quien entra sin saber qué buscar. Se recupera si sube el stock de running.</li>
+    <li><b>Qué hacer</b>Queda guardado en el tema de prueba, sin publicar. Se revisa cuando haya stock.</li>
+   </ol></div>
+ </div>
+</div></section>
 
 <!-- ===================== 04 TENDENCIAS ===================== -->
 <section id="tendencias" class="sec"><div class="wrap">
@@ -784,8 +824,9 @@ section.sec.soft{background:var(--g1)}
 <section class="next"><div class="wrap">
  <h2>Para avanzar</h2>
  <ol>
-  <li>¿Publicamos Esenciales? Ya funciona solo en el tema de prueba.</li>
-  <li>Precios mínimos puestos (inventados, ajústalos): zapatillas y sillines 9.990, relojes 9.990, luces 9.990, calzas 9.990. Ojo: solo hay 3 zapatillas de running con stock.</li>
+  <li>¿Aplicamos el orden de 9 bloques del home nuevo?</li>
+  <li>¿Cambiamos Upgrade a la colección por tipo de producto ordenada por precio, sin más vendidos?</li>
+  <li>Esenciales queda en el tema de prueba hasta que haya stock de running.</li>
  </ol>
  <details><summary>Fuentes</summary><ul>
   <li>Ventas, sesiones, conversión por página de entrada, dispositivo y origen, búsquedas internas: Shopify Analytics y Admin API, 9-dic-2025 a 8-dic-2026.</li>
