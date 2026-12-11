@@ -1,117 +1,82 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A Rueda · Comunidad en el home · 3 opciones en contexto</title>
+<title>A Rueda · Comunidad en el home de hoy</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;background:#f2f2f0;color:#111;line-height:1.45}
 a{color:inherit;text-decoration:none}
 .page{max-width:1240px;margin:0 auto;padding:40px 24px 80px}
-.reco{background:#111;color:#fff;padding:22px 26px;border-left:4px solid #D9A711;font-size:16px}.reco b{color:#D9A711}
-.note{font-size:13px;color:#666;margin-top:10px}
-.opt{margin-top:64px;border-top:1px solid #ccc;padding-top:28px}.opt h2{font-size:26px;letter-spacing:-.02em}
-.ins{font-size:13px;color:#8a6d00;font-weight:600;margin:6px 0 8px;text-transform:uppercase;letter-spacing:.06em}
-.why{font-size:15px;color:#333;max-width:860px}
-.size{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;background:#fff;border:1px solid #ddd;padding:6px 12px;border-radius:6px}
-.reftop{display:flex;gap:16px;align-items:flex-start;margin-top:14px}.reftop img{width:260px;height:170px;object-fit:cover;object-position:top;border:1px solid #ddd;display:block}.reftop span{font-size:12px;color:#777}
-.mocks{display:flex;gap:28px;align-items:flex-start;margin-top:20px}
+.reco{background:#111;color:#fff;padding:20px 24px;border-left:4px solid #D9A711;font-size:16px}.reco b{color:#D9A711}
+.reftop{display:flex;gap:12px;align-items:center;margin-top:14px;font-size:12px;color:#777}.reftop img{width:150px;height:96px;object-fit:cover;object-position:top;border:1px solid #ddd;display:block}
+.opt{margin-top:48px;border-top:1px solid #ccc;padding-top:24px}.opt h2{font-size:24px;letter-spacing:-.02em}
+.why{font-size:14px;color:#444;margin-top:4px}
+.mocks{display:flex;gap:28px;align-items:flex-start;margin-top:18px}
 .lbl{font-size:11px;font-weight:600;letter-spacing:.1em;color:#888;margin-bottom:6px;text-transform:uppercase}
-.fr{overflow:hidden;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.14)}.fr .sc{transform-origin:0 0}
-.desk{flex:1 1 864px;max-width:864px;min-width:0}.phone{flex:none;width:273px}
+.fr{overflow:hidden;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.14);position:relative}.fr .sc{transform-origin:0 0}
 .phone .fr{border:6px solid #111;border-radius:22px}
-.ctx img{display:block;width:100%}
-.new{position:relative;outline:5px solid #D9A711;outline-offset:-5px}.hoy{position:relative}
-.tag{position:absolute;z-index:5;top:12px;left:12px;font:700 22px Inter;letter-spacing:.08em;padding:6px 14px;border-radius:4px}
-.new>.tag{background:#D9A711;color:#111;left:auto;right:12px}
-.sale{position:absolute;left:0;right:0;outline:6px solid #E02424;outline-offset:-6px;background:rgba(224,36,36,.08)}.sale .tag{background:#E02424;color:#fff}
-.prop{display:inline-block;font-size:10px;background:#D9A711;color:#111;padding:1px 6px;border-radius:2px;font-weight:700;letter-spacing:.04em;vertical-align:middle;margin-left:6px;line-height:1.5}
-/* bloques: línea gráfica arueda.cl */
-.blk{container-type:inline-size;font-family:Inter,sans-serif;font-size:16px;line-height:1.6}
-.blk h3{font-size:30px;font-weight:600;letter-spacing:0;line-height:1.25}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#D9A711}
-.ul{border-bottom:1.5px solid currentColor;padding-bottom:2px;font-weight:600;font-size:15px}
-.btn{display:inline-block;background:#D9A711;color:#111;font-weight:600;font-size:15px;padding:12px 22px;border-radius:6px}
-.a{position:relative;height:620px;background:#000 url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/comunidad-a-rueda-portada.jpg?width=1800) center 60%/cover;color:#fff}
-.a:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.82))}
-.a .in{position:absolute;z-index:1;left:0;right:0;bottom:56px;text-align:center;padding:0 24px}
-.a h3{color:#fff;margin:10px 0 12px}.a p{max-width:560px;margin:0 auto 22px;color:#eee}
-.a .links{display:flex;gap:28px;justify-content:center;align-items:center;flex-wrap:wrap}
-.a2{background:#0d0d0d;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #222}
-.a2 a{padding:22px 26px;border-right:1px solid #222}.a2 a:last-child{border:0}
-.a2 .e{font-size:12px;letter-spacing:.18em;color:#D9A711;font-weight:600;text-transform:uppercase}.a2 .t{font-size:16px;font-weight:600;margin-top:6px;line-height:1.4}
-@container (max-width:600px){.a{height:560px;background-position:30% center}.a h3{font-size:26px}.a .in{bottom:34px;text-align:left}.a .links{justify-content:flex-start;gap:20px}
-.a2{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow:hidden}.a2 a{padding:18px 20px}}
-.b{background:#fff;padding:64px 64px 60px;color:#222}
-.b .hd{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid #222;padding-bottom:14px;margin-bottom:28px}
-.b .hd p{color:#555;max-width:460px;text-align:right}
-.b .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px}
-.b .feat img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.b .feat .e{margin-top:16px}.b .feat h4{font-size:22px;font-weight:600;margin:6px 0 8px;line-height:1.3}
-.b .feat p{color:#444;margin-bottom:16px}
-.b .list a{display:block;padding:16px 0;border-bottom:1px solid #ddd}.b .list a:first-child{padding-top:0}
-.b .list h5{font-size:17px;font-weight:600;margin:4px 0 6px;line-height:1.35}
-.b .list .go{font-size:14px;font-weight:600;border-bottom:1px solid #D9A711}
-.b .foot{display:flex;gap:28px;margin-top:22px}
-@container (max-width:600px){.b{padding:40px 20px}.b .hd{display:block}.b .hd h3{font-size:26px}.b .hd p{text-align:left;margin-top:6px}
-.b .grid{grid-template-columns:1fr;gap:24px}.b .feat h4{font-size:20px}.b .list h5{font-size:16px}.b .foot{flex-wrap:wrap;gap:16px}}
-.c{display:grid;grid-template-columns:1fr 1fr;background:#111;color:#fff}
-.c .col img{width:100%;height:380px;object-fit:cover;display:block}
-.c .tx{padding:28px 40px 36px}.c h3{color:#fff;margin:8px 0}
-.c p{color:#ccc;margin-bottom:18px;max-width:540px}.c .links{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
-.c .col+.col{border-left:1px solid #2a2a2a}
-@container (max-width:600px){.c{grid-template-columns:1fr}.c .col img{height:220px}.c .tx{padding:22px 20px 30px}.c h3{font-size:24px}.c .col+.col{border:0;border-top:1px solid #2a2a2a}}
-@media(max-width:1100px){.mocks{flex-direction:column}.desk{width:100%;flex:none}.reftop{flex-direction:column}}
+.home img,.win img{display:block;width:100%}
+.mark{position:relative}.mark:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:4}
+.mark.nuevo:after{outline:6px solid #D9A711;outline-offset:-6px}.mark.sale:after{outline:6px solid #E02424;outline-offset:-6px;background:rgba(224,36,36,.08)}
+.tag{position:absolute;z-index:5;top:12px;right:12px;font:700 22px Inter;letter-spacing:.08em;padding:6px 14px;border-radius:4px}
+.nuevo .tag{background:#D9A711;color:#111}.sale .tag{background:#E02424;color:#fff}
+.zoom{overflow:auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.14);margin-top:8px}.zoom .win{overflow:hidden;position:relative}
+.prop{display:inline-block;font-size:10px;background:#D9A711;color:#111;padding:1px 6px;border-radius:2px;font-weight:700;vertical-align:middle;margin-left:6px;line-height:1.5}
+/* ===== bloque nuevo: estilos tomados de arueda.cl (Bike Fit .arA, títulos h2, page-width) ===== */
+.cb{container-type:inline-size;font-family:Inter,sans-serif;background:#000;color:#fff;-webkit-font-smoothing:antialiased}
+.cb__w{max-width:1600px;margin:0 auto;padding:32px 50px 36px}
+.cb__h{position:relative;height:460px;border-radius:6px;overflow:hidden;background:#111 url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/comunidad-a-rueda-portada.jpg?width=2000) center 60%/cover}
+.cb__h:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82) 0,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 70%)}
+.cb__c{position:absolute;left:48px;bottom:44px;max-width:600px}
+.cb__k{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#D9A711}
+.cb__t{font-size:30px;font-weight:600;letter-spacing:-.2px;line-height:1.3;margin:12px 0 0;color:#fff}
+.cb__x{font-size:16px;font-weight:400;line-height:1.8;letter-spacing:.6px;color:rgba(255,255,255,.75);max-width:560px;margin:12px 0 0}
+.cb__bs{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cb__b{display:inline-flex;align-items:center;padding:13px 26px;font-size:14px;font-weight:600;letter-spacing:.6px;line-height:1.8;border-radius:6px;border:1px solid #fff;color:#fff}
+.cb__b--p{background:#D9A711;border-color:#D9A711;color:#000}
+.cb__s{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:24px}
+.cb__s a{border-top:1px solid #333;padding-top:14px}
+.cb__s .k{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#D9A711}
+.cb__s .t{font-size:15px;font-weight:600;letter-spacing:.2px;line-height:1.45;margin-top:6px;color:#fff}
+@container (max-width:749px){.cb__w{padding:28px 15px 32px}.cb__h{height:440px;background-position:32% center}
+.cb__h:before{background:linear-gradient(0deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.4) 50%,rgba(0,0,0,0) 75%)}
+.cb__c{left:20px;right:20px;bottom:24px}.cb__t{font-size:22px}.cb__x{font-size:15px}
+.cb__s{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;gap:16px;overflow:hidden}}
+@media(max-width:1100px){.mocks{flex-direction:column}}
 </style></head><body><div class="page">
-<p class="reco"><b>Recomiendo la opción 2 (Journal).</b> Reemplaza el bloque negro de 3 círculos por una portada de podcast + lo último de cada blog: el home se ve vivo. En desktop crece poco (821 px vs 703 px hoy); en celular queda más largo (1.259 px vs 631 px).</p>
-<p class="note">Cada opción se muestra dentro del home real (captura de arueda.cl del 10-dic) a tamaño real: arriba termina "Lo más elegido por deportistas como tú", abajo sigue lo que viene hoy ("¿Qué dicen los deportistas?" en desktop; en la captura de celular las reseñas no habían cargado y aparece Instagram). Hoy el home ya no tiene el bloque del podcast "Cap2"; lo único que sale es el bloque "Una Comunidad de Deportistas..." (3 círculos). Instagram queda igual, más abajo. Todo texto es real de arueda.cl salvo lo marcado <span class="prop">TEXTO PROPUESTO</span>.</p>
+<p class="reco"><b>Qué cambia:</b> sale el bloque negro de 3 círculos "Una Comunidad de Deportistas..." y entra en el mismo lugar una foto real del grupo con lo último de cada blog; mide <span id="hd"></span> vs 690 px hoy en desktop (<span id="hm"></span> vs 581 px en celular).</p>
+<div class="reftop"><img src="ref/rapha-rcc.jpg" alt=""><span>Referente: Rapha Cycling Club en el home de Rapha. Home de fondo = captura real de arueda.cl del 10-dic. Todo texto es real de arueda.cl.</span></div>
 
-<section class="opt"><h2>Hoy</h2><p class="why">Así se ve hoy esa zona. En rojo lo que se reemplaza.</p><span class="size" id="sz0"></span>
-<div class="mocks"><div class="desk"><div class="lbl">Desktop 1440 (a escala)</div><div class="fr" data-w="1440"><div class="sc ctx hoy" style="width:1440px"><img src="img/comunidad/d-hoy.jpg" alt=""><div class="sale" style="top:600px;height:703px"><span class="tag">SALE</span></div></div></div></div>
-<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390"><div class="sc ctx hoy" style="width:390px"><img src="img/comunidad/m-hoy.jpg" alt=""><div class="sale" style="top:600px;height:631px"><span class="tag">SALE</span></div></div></div></div></div></section>
-<section class="opt"><h2>1 · Club</h2>
-<div class="ins">Inspirado en: rapha.cc (home), bloque "Rapha Cycling Club": foto de grupo a todo el ancho, título y links encima</div><p class="why">La foto del grupo prueba que la comunidad existe; abajo, una franja fina con lo último de cada blog. Título "Ir A Rueda" sale de la frase real de Somos A Rueda.</p><span class="size" id="sz1"></span>
-<div class="reftop"><img src="ref/rapha-rcc.jpg" alt=""><span>Referente</span></div>
-<div class="mocks"><div class="desk"><div class="lbl">Desktop 1440 (a escala)</div><div class="fr" data-w="1440"><div class="sc ctx" style="width:1440px"><img src="img/comunidad/d-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tA" data-n="1" data-v="d"></div></div><img src="img/comunidad/d-abajo.jpg" alt=""></div></div></div>
-<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390"><div class="sc ctx" style="width:390px"><img src="img/comunidad/m-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tA" data-n="1" data-v="m"></div></div><img src="img/comunidad/m-abajo.jpg" alt=""></div></div></div></div></section>
-<section class="opt"><h2>2 · Journal <span class="prop" style="background:#111;color:#D9A711">RECOMENDADA</span></h2>
-<div class="ins">Inspirado en: tracksmith.com (home), sección "The Journal": historia grande a la izquierda, lista editorial a la derecha</div><p class="why">Ordena el podcast y los blogs en un solo índice, como una revista; cada fila es el último título de un blog real, así el home se ve siempre al día.</p><span class="size" id="sz2"></span>
-<div class="reftop"><img src="ref/tracksmith.jpg" alt=""><span>Referente</span></div>
-<div class="mocks"><div class="desk"><div class="lbl">Desktop 1440 (a escala)</div><div class="fr" data-w="1440"><div class="sc ctx" style="width:1440px"><img src="img/comunidad/d-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tB" data-n="2" data-v="d"></div></div><img src="img/comunidad/d-abajo.jpg" alt=""></div></div></div>
-<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390"><div class="sc ctx" style="width:390px"><img src="img/comunidad/m-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tB" data-n="2" data-v="m"></div></div><img src="img/comunidad/m-abajo.jpg" alt=""></div></div></div></div></section>
-<section class="opt"><h2>3 · Dos mitades</h2>
-<div class="ins">Inspirado en: tracksmith.com (home), cierre con dos mitades iguales: foto + título + texto + links</div><p class="why">Dos ideas lado a lado: quiénes somos y el podcast. Es la más simple de mantener; en celular queda una debajo de la otra.</p><span class="size" id="sz3"></span>
-<div class="reftop"><img src="ref/tracksmith.jpg" alt=""><span>Referente</span></div>
-<div class="mocks"><div class="desk"><div class="lbl">Desktop 1440 (a escala)</div><div class="fr" data-w="1440"><div class="sc ctx" style="width:1440px"><img src="img/comunidad/d-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tC" data-n="3" data-v="d"></div></div><img src="img/comunidad/d-abajo.jpg" alt=""></div></div></div>
-<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390"><div class="sc ctx" style="width:390px"><img src="img/comunidad/m-arriba.jpg" alt=""><div class="new"><span class="tag">NUEVO</span><div class="blk" data-t="tC" data-n="3" data-v="m"></div></div><img src="img/comunidad/m-abajo.jpg" alt=""></div></div></div></div></section>
+<section class="opt"><h2>Nuevo · home completo</h2><p class="why">De arriba a abajo, a escala. En dorado el bloque nuevo.</p>
+<div class="mocks"><div><div class="lbl">Desktop 1440</div><div class="fr" data-w="1440" data-k=".42"><div class="sc home" data-v="d" data-mode="new" style="width:1440px"></div></div></div>
+<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390" data-k=".55"><div class="sc home" data-v="m" data-mode="new" style="width:390px"></div></div></div></div></section>
+
+<section class="opt"><h2>Nuevo · zoom al 100%</h2><p class="why">Tamaño real: termina "Lo más elegido por deportistas como tú", bloque nuevo, empieza "¿Qué dicen los deportistas?".</p>
+<div class="lbl" style="margin-top:14px">Desktop 1440 (desliza a los lados)</div><div class="zoom"><div class="win" data-v="d" style="width:1440px"></div></div>
+<div class="lbl" style="margin-top:24px">Celular 390</div><div class="zoom" style="width:390px"><div class="win" data-v="m" style="width:390px"></div></div></section>
+
+<section class="opt"><h2>Hoy · home completo</h2><p class="why">El mismo home tal como está hoy. En rojo lo que sale.</p>
+<div class="mocks"><div><div class="lbl">Desktop 1440</div><div class="fr" data-w="1440" data-k=".42"><div class="sc home" data-v="d" data-mode="hoy" style="width:1440px"></div></div></div>
+<div class="phone"><div class="lbl">Celular 390</div><div class="fr" data-w="390" data-k=".55"><div class="sc home" data-v="m" data-mode="hoy" style="width:390px"></div></div></div></div></section>
 </div>
-<template id="tA"><div class="a"><div class="in"><div class="eyebrow">Comunidad A Rueda</div>
-<h3>Ir A Rueda <span class="prop">TEXTO PROPUESTO</span></h3>
-<p>Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</p>
-<div class="links"><a class="btn" href="/pages/somos-a-rueda">¿Quienes Somos?</a><a class="ul" href="/pages/comunidad-a-rueda">Comunidad A Rueda Blog</a></div></div></div>
-<div class="a2"><a href="/blogs/amig-s-a-rueda/capitulo-2-a-rueda-de-seba-campos-running-talks"><div class="e">Podcast</div><div class="t">Cap2: A Rueda de Seba Campos</div></a>
-<a href="/blogs/eventos"><div class="e">Eventos</div><div class="t">Ya llegó BMC a Arueda.cl y lo celebramos pedaleando!</div></a>
-<a href="/blogs/lugares-a-rueda"><div class="e">Lugares A Rueda</div><div class="t">Ruta del Cóndor Chile - Desafío en bicicleta de MTB</div></a>
-<a href="/blogs/consejos"><div class="e">Consejos y Datos</div><div class="t">3 Consejos sobre las Calzas de ciclismo Y como podrían arruinar tu Bike Fit</div></a></div></template>
-<template id="tB"><div class="b"><div class="hd"><h3>Comunidad A Rueda</h3><p>Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</p></div>
-<div class="grid"><a class="feat" href="/blogs/amig-s-a-rueda/capitulo-2-a-rueda-de-seba-campos-running-talks"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Portadas_de_Youtube_8.jpg?width=1200" alt="">
-<div class="eyebrow e">Podcast · Amig@s A Rueda</div><h4>Cap2: A Rueda de Seba Campos</h4>
-<p>El Capitulo 2 de nuestro podcast. Este lo hicimos al estilo del Seba, salimos a trotar y conversamos sobre su historia y como el running transformó su vida</p><span class="btn">Míralo acá</span></a>
-<div><div class="list">
-<a href="/blogs/eventos/ya-llego-bmc-a-arueda-cl-y-lo-celebramos-pedaleando"><div class="eyebrow">Eventos</div><h5>Ya llegó BMC a Arueda.cl y lo celebramos pedaleando!</h5><span class="go">Ver acá</span></a>
-<a href="/blogs/lugares-a-rueda/ruta-del-condor-chile-desafio-y-asombro-en-cada-pedaleada"><div class="eyebrow">Lugares A Rueda</div><h5>Ruta del Cóndor Chile - Desafío en bicicleta de MTB</h5><span class="go">Lee más acá</span></a>
-<a href="/blogs/consejos/3-consejos-sobre-las-calzas-de-ciclismo-y-como-podrian-arruinar-tu-bike-fit"><div class="eyebrow">Consejos y Datos</div><h5>3 Consejos sobre las Calzas de ciclismo Y como podrían arruinar tu Bike Fit</h5><span class="go">Más acá</span></a>
-<a href="/blogs/amig-s-a-rueda/amigos-a-rueda-luis-gutierrez-triatleta-paralimpico"><div class="eyebrow">Amig@s A Rueda</div><h5>Amigos A RUEDA: Luis Gutiérrez, Triatleta Paralímpico no vidente</h5><span class="go">Mira más acá</span></a></div>
-<div class="foot"><a class="ul" href="/pages/comunidad-a-rueda">Comunidad A Rueda Blog</a><a class="ul" href="/pages/somos-a-rueda">¿Quienes Somos?</a></div></div></div></div></template>
-<template id="tC"><div class="c"><div class="col"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/comunidad-a-rueda-portada.jpg?width=1000" alt=""><div class="tx"><div class="eyebrow">Somos A Rueda</div><h3>¿Quienes Somos?</h3>
-<p>“Ir A Rueda” es un concepto del ciclismo que hace referencia al trabajo en equipo, donde los ciclistas se benefician del trabajo que realizan sus compañeros de manera coordinada.</p>
-<div class="links"><a class="btn" href="/pages/somos-a-rueda">Conoce nuestra historia, que nos mueve y más</a></div></div></div>
-<div class="col"><img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Portadas_de_Youtube_8.jpg?width=1000" alt="" style="object-position:left center"><div class="tx"><div class="eyebrow">Comunidad A Rueda</div><h3>Cap2: A Rueda de Seba Campos</h3>
-<p>El Capitulo 2 de nuestro podcast. Este lo hicimos al estilo del Seba, salimos a trotar y conversamos sobre su historia y como el running transformó su vida</p>
-<div class="links"><a class="ul" href="/blogs/amig-s-a-rueda/capitulo-2-a-rueda-de-seba-campos-running-talks">Míralo acá</a><a class="ul" href="/pages/comunidad-a-rueda">Comunidad A Rueda Blog</a></div></div></div></div></template>
+<template id="blk"><div class="cb"><div class="cb__w"><div class="cb__h"><div class="cb__c"><div class="cb__k">Comunidad A Rueda</div>
+<h2 class="cb__t">Una Comunidad de Deportistas...</h2>
+<p class="cb__x">Buscamos compartir experiencias, inspirar y en lo posible educar y ayudar a otros deportistas.</p>
+<div class="cb__bs"><a class="cb__b cb__b--p" href="https://www.arueda.cl/pages/comunidad-a-rueda">Ir al Blog</a><a class="cb__b" href="https://www.arueda.cl/pages/somos-a-rueda">¿Quienes Somos?</a></div></div></div>
+<div class="cb__s"><a href="https://www.arueda.cl/blogs/review_producto"><div class="k">Reviews de Producto</div><div class="t">Review Bicicleta de Triatlón Trek Speed Concept</div></a>
+<a href="https://www.arueda.cl/blogs/consejos"><div class="k">Consejos y Datos</div><div class="t">3 Consejos sobre las Calzas de ciclismo Y como podrían arruinar tu Bike Fit</div></a>
+<a href="https://www.arueda.cl/blogs/lugares-a-rueda"><div class="k">Lugares A Rueda</div><div class="t">Ruta del Cóndor Chile - Desafío en bicicleta de MTB</div></a>
+<a href="https://www.arueda.cl/blogs/amig-s-a-rueda"><div class="k">Amig@s A Rueda</div><div class="t">Capitulo 2: A Rueda de Seba Campos / Running talks</div></a>
+<a href="https://www.arueda.cl/blogs/eventos"><div class="k">Eventos</div><div class="t">Ya llegó BMC a Arueda.cl y lo celebramos pedaleando!</div></a></div></div></div></template>
 <script>
-const fmt=n=>n.toLocaleString('es-CL');
-document.querySelectorAll('.blk[data-t]').forEach(b=>b.innerHTML=document.getElementById(b.dataset.t).innerHTML);
-function fit(){document.querySelectorAll('.fr').forEach(f=>{const w=+f.dataset.w,s=f.querySelector('.sc'),k=Math.min(f.parentNode.clientWidth/w, w>1000?.6:.7);s.style.transform='scale('+k+')';f.style.width=Math.round(w*k)+'px';f.style.height=Math.round(s.offsetHeight*k)+'px'});
-document.getElementById('sz0').textContent='Bloque que sale: 703 px de alto en desktop, 631 px en celular';
-[1,2,3].forEach(n=>{const d=document.querySelector('.blk[data-n="'+n+'"][data-v=d]').offsetHeight,m=document.querySelector('.blk[data-n="'+n+'"][data-v=m]').offsetHeight;
-document.getElementById('sz'+n).textContent='Ocupa '+fmt(d)+' px en desktop ('+fmt(m)+' px en celular); reemplaza 1 bloque que hoy mide 703 px (631 px en celular)'})}
+const D={d:{arriba:2,hoy:1,abajo:2},m:{arriba:2,hoy:1,abajo:4}};
+const imgs=(v,n,c)=>Array.from({length:c},(_,i)=>'<img src="img/comunidad/'+v+'-'+n+i+'.jpg" alt="">').join('');
+const blk=document.getElementById('blk').innerHTML;
+const build=(v,mode)=>imgs(v,'arriba',D[v].arriba)+(mode=='hoy'?'<div class="mark sale"><span class="tag">SALE</span>'+imgs(v,'hoy',1)+'</div>':'<div class="mark nuevo"><span class="tag">NUEVO</span>'+blk+'</div>')+imgs(v,'abajo',D[v].abajo);
+document.querySelectorAll('.home').forEach(h=>h.innerHTML=build(h.dataset.v,h.dataset.mode));
+document.querySelectorAll('.win').forEach(w=>w.innerHTML='<div class="in">'+build(w.dataset.v,'new')+'</div>');
+const T={d:2593,m:3847},PAD=320;
+function fit(){document.querySelectorAll('.fr').forEach(f=>{const w=+f.dataset.w,s=f.querySelector('.sc'),k=Math.min(f.parentNode.parentNode.clientWidth/w,+f.dataset.k);s.style.transform='scale('+k+')';f.style.width=Math.round(w*k)+'px';f.style.height=Math.round(s.offsetHeight*k)+'px'});
+document.querySelectorAll('.win').forEach(w=>{const v=w.dataset.v,b=w.querySelector('.cb').offsetHeight;w.style.height=(b+2*PAD)+'px';w.firstChild.style.marginTop=-(T[v]-PAD)+'px'});
+const h=v=>document.querySelector('.home[data-v='+v+'] .cb').offsetHeight.toLocaleString('es-CL')+' px';
+document.getElementById('hd').textContent=h('d');document.getElementById('hm').textContent=h('m')}
 fit();addEventListener('load',fit);addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
 </script></body></html>
