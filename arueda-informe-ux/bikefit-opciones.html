@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bike Fit · 3 opciones</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:#ecebe8;color:#111}
+.wrap{max-width:1360px;margin:0 auto;padding:40px 32px 80px}
+h1{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.rec{margin-top:10px;font-size:15px;line-height:1.5;color:#333;max-width:900px}
+.rec b{color:#000}
+.opt{margin-top:56px;padding-top:32px;border-top:1px solid #cfccc5}
+.opt h2{font-size:20px;font-weight:700}
+.insp{font-size:13px;color:#7a6a2c;margin-top:6px;font-weight:500}
+.why{font-size:14px;color:#444;margin-top:8px;line-height:1.5;max-width:860px}
+.row{display:flex;gap:28px;align-items:flex-start;margin-top:20px;flex-wrap:wrap}
+.lbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#888;margin-bottom:8px;font-weight:600}
+.dk{zoom:.62;width:1440px;box-shadow:0 2px 20px rgba(0,0,0,.12);background:#fff}
+.ph{zoom:.78;width:390px;box-shadow:0 2px 20px rgba(0,0,0,.12);background:#fff;border-radius:22px;overflow:hidden}
+.ref{width:420px}.ref img{width:420px;display:block;border:1px solid #ccc}
+.ref p{font-size:11px;color:#777;margin-top:4px;line-height:1.4}
+/* bloque */
+.eb{font-size:12px;letter-spacing:.18em;font-weight:600;color:#D9A711;text-transform:uppercase}
+.tt{font-weight:800;letter-spacing:-.02em;line-height:1.02;margin-top:14px}
+.tx{line-height:1.55;margin-top:14px}
+.bt{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.b{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 24px;font-size:14px;font-weight:600;border-radius:999px;text-decoration:none;white-space:nowrap}
+.b svg{width:17px;height:17px}
+.bp{background:#D9A711;color:#000}
+.bw{border:1px solid rgba(255,255,255,.55);color:#fff}
+.bk{border:1px solid #111;color:#111}
+.bd{background:#111;color:#fff}
+.lk{color:#fff;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+/* A */
+.A{position:relative;height:440px;background:#0b0b0b;overflow:hidden}
+.A .img{position:absolute;right:0;top:0;width:46%;height:100%;background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/bike-fit-ruta-tt.jpg?width=1200) center 54%/cover}
+.A .img:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0b 0,rgba(11,11,11,.0) 38%)}
+.A .c{position:absolute;left:96px;top:50%;transform:translateY(-50%);width:600px;color:#fff}
+.A .tt{font-size:54px}.A .tx{font-size:17px;color:#cfcfcf;max-width:520px}
+.Am .img{height:300px;background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/bike-fit-ruta-tt.jpg?width=800) center 56%/cover}
+.Am .c{background:#0b0b0b;color:#fff;padding:28px 24px 32px}
+.Am .tt{font-size:32px}.Am .tx{font-size:15px;color:#cfcfcf}
+/* B */
+.B{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;padding:12px;height:440px;background:#fff}
+.B .img{background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3340398c-710d-468a-b568-cf008c375a62.jpg?width=1200) center 32%/cover}
+.B .c{background:#f3f1ec;display:flex;flex-direction:column;justify-content:flex-end;padding:44px 52px}
+.B .tt{font-size:48px}.B .tx{font-size:17px;color:#444;max-width:500px}
+.Bm{padding:10px;background:#fff}
+.Bm .img{height:300px;background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3340398c-710d-468a-b568-cf008c375a62.jpg?width=800) center 30%/cover}
+.Bm .c{background:#f3f1ec;margin-top:10px;padding:26px 22px 28px}
+.Bm .tt{font-size:30px}.Bm .tx{font-size:15px;color:#444}
+/* C */
+.C{display:grid;grid-template-columns:5fr 3.4fr 3.4fr;gap:20px;padding:40px 64px;height:440px;background:#111;align-items:stretch}
+.C .c{color:#fff;display:flex;flex-direction:column;justify-content:center;padding-right:28px}
+.C .tt{font-size:44px}.C .tx{font-size:16px;color:#cfcfcf}
+.C .p1{background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/bike-fit-ruta-tt.jpg?width=900) center 53%/cover}
+.C .p2{background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3340398c-710d-468a-b568-cf008c375a62.jpg?width=900) center 30%/cover}
+.Cm{background:#111;padding:30px 20px 24px;color:#fff}
+.Cm .tt{font-size:30px}.Cm .tx{font-size:15px;color:#cfcfcf}
+.Cm .ps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;height:230px}
+.Cm .ps div:first-child{background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/bike-fit-ruta-tt.jpg?width=600) center 53%/cover}
+.Cm .ps div:last-child{background:url(https://cdn.shopify.com/s/files/1/0696/5398/7620/files/3340398c-710d-468a-b568-cf008c375a62.jpg?width=600) center 30%/cover}
+@media(max-width:700px){.wrap{padding:24px 16px}.dk{zoom:.24}.ph{zoom:.85}.ref,.ref img{width:100%}}
+.site{height:14px;background:#f6f6f6}
+</style></head><body><div class="wrap">
+<h1>Bloque Bike Fit en el home: 3 opciones</h1>
+<p class="rec"><b>Recomiendo la opción B:</b> la foto en tienda con el polerón A Rueda muestra el servicio real y la casilla clara evita el bloque negro grande; queda a 440 px y la foto no se corta.</p>
+<section class="opt"><h2>A. Banda negra con foto a la derecha</h2><p class="insp">Inspirado en: rapha.cc/cl/en/rcc — portada del Rapha Cycling Club: foto de ruta, eyebrow chico + título fuerte + botón píldora abajo a la izquierda</p><p class="why">Tu foto en ruta con TT da el tono de rendimiento; el texto vive sobre negro pero con altura justa (440 px) y la foto solo ocupa el 46% para que el ciclista quepa entero, sin cortar casco ni ruedas.</p><div class="row"><div><div class="lbl">Escritorio 1440</div><div class="dk"><div class="site"></div><div class="A"><div class="img"></div><div class="c"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Servicio de BIKE FIT</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bw">Conoce más</a></div></div></div><div class="site"></div></div></div><div><div class="lbl">Celular 390</div><div class="ph"><div class="Am"><div class="img"></div><div class="c"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Servicio de BIKE FIT</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bw">Conoce más</a></div></div></div></div></div><div class="ref"><div class="lbl">Referente real</div><img src="ref/rapha-rcc.jpg"><p>Rapha, página RCC: título y botón sobre la foto, abajo a la izquierda.</p></div></div></section>
+<section class="opt"><h2>B. Dos casillas: foto en tienda + texto claro</h2><p class="insp">Inspirado en: canyon.com/en-us — home, casillas 2x2 ("Bike of the week" / "Gifts for every cyclist"): foto en una casilla, fondo claro con título y botones píldora abajo a la izquierda</p><p class="why">Rompe el bloque negro: la casilla clara se ve boutique y deja respirar entre secciones oscuras. La foto del fitter con el polerón A Rueda muestra que el servicio pasa en tu tienda.</p><div class="row"><div><div class="lbl">Escritorio 1440</div><div class="dk"><div class="site"></div><div class="B"><div class="img"></div><div class="c"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Bike Fit</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bk">Conoce más</a></div></div></div><div class="site"></div></div></div><div><div class="lbl">Celular 390</div><div class="ph"><div class="Bm"><div class="img"></div><div class="c"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Bike Fit</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bk">Conoce más</a></div></div></div></div></div><div class="ref"><div class="lbl">Referente real</div><img src="ref/canyon-tiles.jpg"><p>Canyon, home: casilla foto + casilla clara con texto abajo.</p></div></div></section>
+<section class="opt"><h2>C. Editorial: texto + dos fotos verticales</h2><p class="insp">Inspirado en: rapha.cc/cl/en/rcc — sección "Pedaleamos. Competimos. Sufrimos.": título y texto, y una fila de fotos con el mismo alto</p><p class="why">Usa las dos fotos reales en formato vertical, que es como fueron tomadas, así nada queda cortado raro. Cuenta la historia completa: ruta (resultado) y tienda (servicio).</p><div class="row"><div><div class="lbl">Escritorio 1440</div><div class="dk"><div class="site"></div><div class="C"><div class="c"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Servicio de BIKE FIT</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bw">Conoce más</a></div></div><div class="p1"></div><div class="p2"></div></div><div class="site"></div></div></div><div><div class="lbl">Celular 390</div><div class="ph"><div class="Cm"><div class="eb">A RUEDA · MEDPRO CLÍNICA</div><div class="tt">Servicio de BIKE FIT</div><p class="tx">Si tienes molestias, cambiaste tu bici o simplemente quieres mejorar tu posición, ya es hora de hacerte un Bike Fit</p><div class="bt"><a class="b bp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>Reservar</a><a class="b bw">Conoce más</a></div><div class="ps"><div></div><div></div></div></div></div></div><div class="ref"><div class="lbl">Referente real</div><img src="ref/rapha-pedaleamos.jpg"><p>Rapha, página RCC: texto arriba y fila de fotos del mismo alto.</p></div></div></section>
+</div></body></html>
