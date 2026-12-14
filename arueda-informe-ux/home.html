@@ -4,589 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>A Rueda · Propuesta de home 2027</title>
+<title>A Rueda · Home: antes y ahora · Tendencias</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdn.shopify.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* =========================================================
-   DOCUMENTO (informe)
-   ========================================================= */
-:root{
- --ink:#000;--paper:#fff;--gold:#D9A711;--gold-soft:#f7efd6;
- --g1:#f6f5f2;--g2:#ececea;--mute:#6f6f6f;--line:#e4e4e1;
- --ease:cubic-bezier(.2,.7,.2,1);
-}
+:root{--ink:#000;--paper:#fff;--gold:#D9A711;--g1:#f6f5f2;--mute:#6f6f6f;--line:#e4e4e1}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.cond,h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.02;letter-spacing:.005em}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.02;letter-spacing:.005em}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
-.wide{max-width:1480px;margin:0 auto;padding:0 32px}
-.ej{display:inline-block;font:500 9.5px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--gold-soft);color:#7a5d00;padding:3px 6px 2px;margin-left:6px;vertical-align:middle;border-radius:2px;white-space:nowrap}
 
-/* portada del informe */
-.cover{background:#000;color:#fff;padding:28px 0 88px;position:relative;overflow:hidden}
+/* portada */
+.cover{background:#000;color:#fff;padding:28px 0 72px;position:relative}
 .cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--gold)}
-.cover-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:96px}
+.cover-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:72px}
 .cover-top img{height:46px;width:auto}
 .cover-top span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8d8d8d}
-.eyebrow{font:600 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
-.cover h1{font-size:clamp(44px,7vw,96px);text-transform:uppercase;font-weight:600;max-width:980px;margin-bottom:48px;letter-spacing:-.005em}
+.cover h1{font-size:clamp(44px,7vw,96px);text-transform:uppercase;max-width:980px;margin-bottom:40px}
 .cover h1 em{font-style:normal;color:var(--gold)}
-.exec{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #2b2b2b;max-width:1136px}
-.exec div{padding:26px 28px 0 0;font-size:15.5px;color:#cfcfcf;line-height:1.55}
-.exec div+div{padding-left:28px;border-left:1px solid #2b2b2b}
-.exec b{display:block;font:600 12px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:12px}
-.toc{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:64px;font-size:13px;color:#9b9b9b}
-.toc a{transition:color .3s}
+.toc{display:flex;flex-wrap:wrap;gap:6px 26px;font-size:13px;color:#9b9b9b}
 .toc a:hover{color:var(--gold)}
 .toc a b{color:var(--gold);font-weight:500;margin-right:6px}
 
 /* secciones */
-section.sec{padding:120px 0;border-bottom:1px solid var(--line)}
+section.sec{padding:100px 0;border-bottom:1px solid var(--line)}
 section.sec.soft{background:var(--g1)}
-.sh{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:56px;align-items:start}
+.sh{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:48px;align-items:start}
 .sh .n{font:500 15px/1 "Barlow Condensed";letter-spacing:.2em;color:var(--gold);padding-top:14px;border-top:1px solid var(--ink)}
-.sh h2{font-size:clamp(36px,4.6vw,60px);text-transform:uppercase;margin-bottom:14px}
-.sh p{color:var(--mute);max-width:760px;font-size:16px}
+.sh h2{font-size:clamp(36px,4.6vw,60px);text-transform:uppercase;margin-bottom:12px}
+.sh p{color:var(--mute);max-width:760px;font-size:15px}
 
-/* datos */
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.kpi{background:#fff;padding:34px 32px 30px;display:flex;flex-direction:column}
-.kpi .big{font:600 64px/0.9 "Barlow Condensed";letter-spacing:-.01em;margin-bottom:14px}
-.kpi .big small{font-size:28px;margin-left:2px}
-.kpi .big.gold{color:var(--gold)}
-.kpi p{font-size:14.5px;color:#333;line-height:1.5}
-.kpi .src{margin-top:auto;padding-top:18px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a0a0a0}
-.bars{margin-top:18px;display:grid;gap:8px}
-.bar{display:grid;grid-template-columns:86px 1fr 46px;align-items:center;gap:10px;font-size:12px;color:#555}
-.bar i{display:block;height:6px;background:var(--g2);border-radius:0 3px 3px 0;position:relative}
-.bar i:after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);background:#000;border-radius:0 3px 3px 0}
-.bar.g i:after{background:var(--gold)}
-.bar span:last-child{font-weight:600;color:#000;text-align:right}
-.verdict{margin-top:48px;display:grid;grid-template-columns:120px 1fr;gap:24px}
-.verdict p{font:500 clamp(22px,2.6vw,30px)/1.3 Inter;letter-spacing:-.01em;max-width:900px}
-.verdict p b{font-weight:600;background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
-.verdict .n{border-top:1px solid var(--gold)}
-
-/* escenario de maquetas */
-.stage{background:#e9e8e4;padding:120px 0 110px}
-.stage .sh p{color:#555}
-.mock-grid{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:56px;align-items:start}
-.browser{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 80px -20px rgba(0,0,0,.28)}
-.chrome{height:38px;background:#f4f3f1;border-bottom:1px solid #e2e1de;display:flex;align-items:center;gap:8px;padding:0 14px}
-.chrome i{width:10px;height:10px;border-radius:50%;background:#d6d5d2}
-.chrome span{margin-left:14px;flex:1;max-width:420px;height:22px;border-radius:6px;background:#fff;font-size:11.5px;color:#777;display:flex;align-items:center;padding:0 10px}
-.scale-box{position:relative;overflow:hidden}
-.scale-inner{width:1280px;transform-origin:0 0;position:absolute;left:0;top:0}
-.mock-tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-size:13px;color:#555;gap:16px;flex-wrap:wrap}
-.mock-tools label{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none}
-.mock-tools input{accent-color:#000;width:15px;height:15px}
-.cap{font:600 12px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;color:#000}
-.phone-col{position:sticky;top:24px}
-.phone{width:392px;max-width:100%;margin:0 auto;background:#0d0d0d;border-radius:54px;padding:12px;box-shadow:0 30px 80px -20px rgba(0,0,0,.4),inset 0 0 0 2px #2a2a2a}
-.screen{border-radius:43px;overflow:hidden;height:800px;position:relative;background:#fff}
-.screen .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:110px;height:30px;background:#000;border-radius:20px;z-index:20}
-.scroller{height:100%;overflow-y:auto;scrollbar-width:none}
-.scroller::-webkit-scrollbar{display:none}
-.phone-note{font-size:13px;color:#555;margin-top:22px;line-height:1.55}
-.phone-note b{color:#000}
-
-/* bloque por bloque */
-.blocks{border-top:1px solid var(--ink)}
-.brow{display:grid;grid-template-columns:64px 1.05fr 1.3fr 1.3fr 1.3fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.55}
-.brow .bn{font:600 34px/1 "Barlow Condensed";color:var(--gold)}
-.brow h3{font-size:24px;text-transform:uppercase;margin-bottom:4px}
-.brow .lbl{display:block;font:600 11px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;color:#9a9a9a;margin-bottom:8px}
-.brow ul{list-style:none}
-.brow li{position:relative;padding-left:12px;margin-bottom:4px}
-.brow li:before{content:"";position:absolute;left:0;top:.7em;width:4px;height:1px;background:#000}
-.brow .tag{display:inline-block;font-size:11px;color:var(--mute)}
-.brow.head{font:600 11px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;color:#9a9a9a;padding:14px 0}
-
-/* megamenú */
-.mm-note{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
-.mm-note div{border-top:1px solid var(--ink);padding-top:16px;font-size:14.5px}
-.mm-note b{display:block;font:600 13px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+/* antes y ahora */
+.aa-img{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:40px}
+.aa-img figure{margin:0}
+.aa-img figcaption{font:600 12px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+.aa-img .sc{overflow:auto;border:1px solid var(--line);background:#fff}
+.aa{list-style:none;border-top:1px solid var(--ink)}
+.aa li{display:grid;grid-template-columns:1fr 24px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.aa li span:first-child{color:var(--mute)}
+.aa li i{color:var(--gold);font-style:normal;font-weight:700}
 
 /* tendencias */
-.trends{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.tr{background:#fff;padding:30px 32px;display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-content:start}
-.tr h3{font-size:26px;text-transform:uppercase}
-.tr .v{font:600 12px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;padding:7px 10px 6px;align-self:start;white-space:nowrap}
-.tr .v.si{background:#000;color:var(--gold)}
-.tr .v.no{border:1px solid #c9c9c9;color:#8a8a8a}
-.tr .v.parcial{border:1px solid var(--gold);color:#7a5d00}
-.tr dl{grid-column:1/-1;display:grid;grid-template-columns:78px 1fr;gap:6px 14px;font-size:14px;margin-top:10px}
-.tr dt{font:600 11px/1.9 "Barlow Condensed";letter-spacing:.18em;text-transform:uppercase;color:#9a9a9a}
-.tr.off{background:#fbfbfa}
-.tr.off h3{color:#777}
+.tg{margin-bottom:44px}
+.tg h3{font-size:26px;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.tg h3 span{font:600 11px/1 "Barlow Condensed";letter-spacing:.2em;padding:6px 9px 5px}
+.tg h3 span.si{background:#000;color:var(--gold)}
+.tg h3 span.ya{border:1px solid var(--gold);color:#7a5d00}
+.tl{list-style:none;border-top:1px solid var(--ink)}
+.tl li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid var(--line);font-size:15px}
+.tl li:before{content:"";position:absolute;left:0;top:21px;width:10px;height:2px;background:var(--gold)}
+.tl li b{font-weight:600}
+.tl li small{color:var(--mute);font-size:13px}
 
-/* sale / mueve */
-.moves{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.mv{background:#fff;padding:28px 28px 30px}
-.mv h3{font-size:22px;text-transform:uppercase;margin-bottom:8px}
-.mv p{font-size:14px;color:#444}
-.mv .to{margin-top:14px;font-size:13.5px;font-weight:600;display:flex;gap:8px;align-items:baseline}
-.mv .to:before{content:"";width:18px;height:1px;background:var(--gold);transform:translateY(-4px);flex:none}
-
-/* implementación */
-.impl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-.st{border-top:2px solid var(--ink);padding-top:18px}
-.st .d{font:600 12px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-.st h3{font-size:24px;text-transform:uppercase;margin-bottom:10px}
-.st ul{list-style:none;font-size:14px;color:#333}
-.st li{padding:6px 0;border-bottom:1px solid var(--line)}
-.next{background:#000;color:#fff;padding:110px 0 80px}
-.next h2{font-size:clamp(40px,5vw,64px);text-transform:uppercase;margin-bottom:40px}
-.next ol{list-style:none;counter-reset:q;max-width:880px}
-.next li{counter-increment:q;display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-top:1px solid #2a2a2a;font-size:18px;color:#e6e6e6}
-.next li:before{content:counter(q,decimal-leading-zero);font:600 20px/1.4 "Barlow Condensed";color:var(--gold)}
-.next details{margin-top:56px;color:#8a8a8a;font-size:13px}
-.next summary{cursor:pointer;color:#bbb}
-.next details ul{margin:12px 0 0 18px}
-
-/* =========================================================
-   SITIO MAQUETA (prefijo s-) · diseñado a 1280 px reales
-   ========================================================= */
-.s{font-family:Inter,system-ui,sans-serif;color:#0a0a0a;background:#fff;-webkit-font-smoothing:antialiased;line-height:1.45}
-.s *{box-sizing:border-box}
-.s .ej{font-size:9px;padding:3px 5px 2px;margin-left:8px}
-.s .d{font-family:"Barlow Condensed",sans-serif;font-weight:600;text-transform:uppercase;line-height:.92;letter-spacing:.002em}
-.s .kick{font:600 12px/1 "Barlow Condensed";letter-spacing:.26em;text-transform:uppercase}
-.s-ann{height:36px;background:#000;color:#bdbdbd;display:flex;align-items:center;justify-content:center;gap:22px;font-size:11.5px;letter-spacing:.03em}
-.s-ann i{width:3px;height:3px;border-radius:50%;background:#D9A711}
-.s-hdr{position:absolute;left:0;right:0;top:0;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;gap:14px 44px;align-items:center;padding:20px 48px;color:#fff;font-size:13px;font-weight:500;letter-spacing:.01em}
-.s-hdr.solid{position:relative;background:#000}.s-grad{position:absolute;left:0;right:0;top:0;height:170px;z-index:4;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0));pointer-events:none}
-.s-hdr nav{display:flex;gap:28px}
-.s-hdr nav.c{grid-column:1/-1;justify-content:center;gap:26px}.s-hdr .ic.l{justify-self:start;margin-left:0}.s-hdr .ic.r{justify-self:end}
-.s-hdr nav a{position:relative;padding:6px 0;cursor:pointer;transition:color .3s}
-.s-hdr nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
-.s-hdr nav a:hover:after,.s-hdr nav a.on:after{transform:scaleX(1)}
-.s-hdr nav a.on{color:#D9A711}
-.s-hdr nav a.sale{color:#D9A711}
-.s-hdr .logo{height:54px;width:auto}
-.s-hdr .ic{display:flex;gap:18px;margin-left:12px}
-.s-hdr svg,.s svg.ico{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5}
-.s-hero{position:relative;height:720px;background:#2a3a4a url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/triatleta_en_BMC_Speedmachine_pucon.png?width=2000') 34% 58%/cover no-repeat;color:#fff;overflow:hidden}
-.s-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,0) 22%),linear-gradient(0deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.18) 38%,rgba(0,0,0,0) 60%)}
-.s-hero .tx{position:absolute;left:52%;right:48px;bottom:76px}
-.s-hero .kick{color:#D9A711;margin-bottom:20px}
-.s-hero h1{font-size:88px;margin-bottom:22px}
-.s-hero p{font-size:17px;line-height:1.5;color:#ececec;max-width:440px;margin-bottom:30px}
-.s-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 30px;font-size:14px;font-weight:600;letter-spacing:.01em;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s}
-.s-btn.w{background:#fff;color:#000}.s-btn.w:hover{background:#D9A711}
-.s-btn.o{border:1px solid rgba(255,255,255,.7);color:#fff}.s-btn.o:hover{background:#fff;color:#000}
-.s-btn.k{background:#000;color:#fff}.s-btn.k:hover{background:#D9A711;color:#000}
-.s-btn.g{background:#D9A711;color:#000}.s-btn.g:hover{background:#fff}
-.s-btns{display:flex;gap:10px}
-.s-vid{position:absolute;left:48px;bottom:40px;display:flex;align-items:center;gap:10px;font-size:11.5px;color:#eaeaea;letter-spacing:.04em}
-.s-vid b{width:34px;height:34px;border:1px solid rgba(255,255,255,.6);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.s-vid b svg{width:12px;height:12px;fill:#fff;stroke:none}
-.s-trust{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #ecebe8}
-.s-trust div{display:flex;gap:14px;align-items:center;padding:22px 32px;font-size:12.5px;color:#666}
-.s-trust div+div{border-left:1px solid #ecebe8}
-.s-trust b{display:block;font-size:13px;color:#000;font-weight:600}
-.s-trust svg{flex:none;stroke:#000}
-.s-sec{padding:104px 48px;position:relative}
-.s-sec.warm{background:#f5f4f0}
-.s-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;gap:40px}
-.s-head .kick{color:#8a8a8a;margin-bottom:14px}
-.s-head h2{font-size:58px}
-.s-head p{font-size:15px;color:#666;margin-top:12px;max-width:520px}
-.s-more{font-size:13px;font-weight:600;display:inline-flex;gap:10px;align-items:center;padding-bottom:4px;border-bottom:1px solid #000;white-space:nowrap;cursor:pointer;transition:gap .35s var(--ease)}
-.s-more:hover{gap:16px}
-/* deportes */
-.s-sports{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.s-sp{position:relative;aspect-ratio:3/4;overflow:hidden;color:#fff;cursor:pointer;background:#222}
-.s-sp .im{position:absolute;inset:0;background:center/cover no-repeat;transition:transform 1.2s var(--ease)}
-.s-sp:hover .im{transform:scale(1.05)}
-.s-sp:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,0) 48%)}
-.s-sp .lb{position:absolute;z-index:2;left:24px;right:24px;bottom:24px;display:flex;justify-content:space-between;align-items:flex-end}
-.s-sp .lb b{font-size:40px;display:block}
-.s-sp .lb small{font-size:12.5px;color:#ddd;display:block;margin-top:6px}
-.s-sp .ar{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center;transition:background .35s,border-color .35s}
-.s-sp:hover .ar{background:#D9A711;border-color:#D9A711}
-.s-sp .ar svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:1.6}
-.s-sp:hover .ar svg{stroke:#000}
-/* tabs y productos */
-.s-tabs{display:flex;gap:8px;margin-bottom:28px}
-.s-tabs span{height:38px;padding:0 18px;border:1px solid #d6d5d1;border-radius:19px;display:flex;align-items:center;font-size:13px;font-weight:500;cursor:pointer;transition:all .3s;background:transparent}
-.s-tabs span:hover{border-color:#000}
-.s-tabs span.on{background:#000;color:#fff;border-color:#000}
-.s-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.s-pc{cursor:pointer}
-.s-pc .im{position:relative;aspect-ratio:4/5;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.s-pc .im img{width:72%;height:72%;object-fit:contain;mix-blend-mode:multiply;transition:transform .9s var(--ease)}
-.s-pc:hover .im img{transform:scale(1.05)}
-.s-pc .use{position:absolute;left:14px;top:14px;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:6px}
-.s-pc .use:before{content:"";width:6px;height:6px;border-radius:50%;background:#D9A711}
-.s-pc .add{position:absolute;right:14px;bottom:14px;height:40px;padding:0 16px;background:#000;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;gap:8px;opacity:0;transform:translateY(8px);transition:all .4s var(--ease)}
-.s-pc:hover .add{opacity:1;transform:none}
-.s-pc .br{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a8a8a;margin-top:16px}
-.s-pc .nm{font-size:14.5px;margin-top:4px;line-height:1.35}
-.s-pc .pr{font-size:15px;font-weight:600;margin-top:8px;display:flex;justify-content:space-between;align-items:baseline}
-.s-pc .pr small{font-weight:400;font-size:11.5px;color:#9a9a9a}
-.s-kit{margin-top:28px;background:#000;color:#fff;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;padding:26px 32px}
-.s-kit .dots{display:flex}
-.s-kit .dots span{width:64px;height:64px;border-radius:50%;background:#fff;border:2px solid #000;margin-left:-14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.s-kit .dots span:first-child{margin-left:0}
-.s-kit .dots img{width:78%;height:78%;object-fit:contain}
-.s-kit .kick{color:#D9A711;margin-bottom:8px}
-.s-kit b{font:600 28px/1 "Barlow Condensed";text-transform:uppercase;display:block;margin-bottom:6px}
-.s-kit p{font-size:13px;color:#bdbdbd}
-/* alto ticket */
-.s-hi{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}
-.s-hero-p{position:relative;background:#f3f3f1;min-height:560px;overflow:hidden;cursor:pointer}
-.s-hero-p img{position:absolute;left:6%;right:6%;bottom:6%;width:88%;height:72%;object-fit:contain;transition:transform 1.1s var(--ease)}
-.s-hero-p:hover img{transform:scale(1.03)}
-.s-hero-p .tx{position:absolute;left:36px;top:34px;right:36px;display:flex;justify-content:space-between;align-items:flex-start}
-.s-hero-p .br{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8a}
-.s-hero-p h3{font-size:46px;margin:8px 0 8px}
-.s-hero-p .pr{font-size:15px;font-weight:600}
-.s-hero-p .pill{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid #000;padding:6px 10px}
-.s-side{display:grid;grid-template-rows:repeat(3,1fr);gap:16px}
-.s-row{display:grid;grid-template-columns:168px 1fr 40px;gap:22px;align-items:center;background:#f3f3f1;padding:14px 24px 14px 14px;cursor:pointer;transition:background .35s}
-.s-row:hover{background:#ebeae6}
-.s-row .im{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center}
-.s-row img{width:82%;height:82%;object-fit:contain}
-.s-row .br{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8a}
-.s-row .nm{font-size:15px;margin:5px 0 8px;line-height:1.3}
-.s-row .pr{font-size:15px;font-weight:600}
-.s-row .ar{width:38px;height:38px;border-radius:50%;border:1px solid #cfcfcb;display:flex;align-items:center;justify-content:center;transition:all .35s}
-.s-row:hover .ar{background:#000;border-color:#000}
-.s-row .ar svg{width:15px;height:15px;stroke:#000;fill:none;stroke-width:1.6}
-.s-row:hover .ar svg{stroke:#fff}
-.s-adv{margin-top:16px;border:1px solid #e3e2de;display:flex;justify-content:space-between;align-items:center;padding:20px 24px 20px 28px;gap:24px}
-.s-adv div{display:flex;gap:16px;align-items:center;font-size:14.5px}
-.s-adv .av{width:44px;height:44px;border-radius:50%;background:#000;display:flex;align-items:center;justify-content:center}
-.s-adv .av svg{stroke:#D9A711}
-/* lo nuevo */
-.s-news{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.s-nw{cursor:pointer}
-.s-nw .im{aspect-ratio:16/10;overflow:hidden;background:#111}
-.s-nw .im div{width:100%;height:100%;background:center/cover no-repeat;transform:scale(1.06);transition:transform 1.2s var(--ease)}
-.s-nw:hover .im div{transform:scale(1.1)}
-.s-nw .kick{color:#8a8a8a;margin:22px 0 10px}
-.s-nw h3{font-size:34px;margin-bottom:8px}
-.s-nw p{font-size:14.5px;color:#555;margin-bottom:14px}
-/* bike fit */
-.s-fit{display:grid;grid-template-columns:1fr 1fr;background:#000;color:#fff;min-height:560px}
-.s-fit .im{background:center 30%/cover no-repeat}
-.s-fit .tx{padding:88px 80px;display:flex;flex-direction:column;justify-content:center}
-.s-fit .kick{color:#D9A711;margin-bottom:20px}
-.s-fit h2{font-size:84px;margin-bottom:22px}
-.s-fit p{font-size:16px;color:#c9c9c9;max-width:420px;margin-bottom:32px;line-height:1.6}
-.s-fit .rv{margin-top:36px;padding-top:24px;border-top:1px solid #2a2a2a;display:flex;gap:18px;align-items:baseline;font-size:13px;color:#a9a9a9}
-.s-fit .rv b{font:600 40px/1 "Barlow Condensed";color:#fff}
-/* marcas */
-.s-brands{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #ecebe8;border-left:1px solid #ecebe8}
-.s-brands span{height:112px;display:flex;align-items:center;justify-content:center;border-right:1px solid #ecebe8;border-bottom:1px solid #ecebe8;font:600 26px/1 "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;color:#a3a3a3;cursor:pointer;transition:color .35s,background .35s}
-.s-brands span:hover{color:#000;background:#faf9f7}
-.s-brands-note{font-size:11.5px;color:#9a9a9a;margin-top:14px}
-/* pie */
-.s-foot{background:#000;color:#bdbdbd;padding:80px 48px 36px;font-size:13px}
-.s-foot .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;padding-bottom:56px;border-bottom:1px solid #222}
-.s-foot h4{font:600 13px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;color:#fff;margin-bottom:18px}
-.s-foot .nl b{font:600 38px/1 "Barlow Condensed";text-transform:uppercase;color:#fff;display:block;margin-bottom:12px}
-.s-foot .in{display:flex;border-bottom:1px solid #555;margin-top:22px;max-width:380px;justify-content:space-between;padding:12px 0;color:#777}
-.s-foot .in span:last-child{color:#fff;font-weight:600}
-.s-foot ul{list-style:none;line-height:2.1}
-.s-foot .bt{display:flex;justify-content:space-between;padding-top:28px;color:#6a6a6a;font-size:12px}
-.s-foot .bt img{height:40px}
-/* marcadores de bloque */
-.pin{position:absolute;left:14px;top:14px;z-index:9;width:30px;height:30px;border-radius:50%;background:#D9A711;color:#000;font:700 15px/30px "Barlow Condensed";text-align:center;box-shadow:0 0 0 4px rgba(217,167,17,.25)}
-.clean .pin,.clean .s .ej{display:none}
-
-/* megamenú */
-.s-mm{position:relative;background:#000}
-.s-mm .s-hdr{border-bottom:1px solid #1c1c1c}
-.mm-panel{display:none;background:#fff;padding:40px 48px 0;grid-template-columns:1fr 1fr .8fr 1.55fr;gap:48px}
-.mm-panel.on{display:grid;animation:mmIn .45s var(--ease)}
-@keyframes mmIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.mm-panel h6{font:600 12px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;color:#9a9a9a;margin-bottom:16px}
-.mm-l{display:flex;align-items:center;gap:14px;padding:6px 10px;margin:0 -10px;font-size:14.5px;font-weight:500;cursor:pointer;border-radius:30px;transition:background .3s}
-.mm-l img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#f3f3f1;box-shadow:0 0 0 1px #e6e6e3;transition:box-shadow .3s}
-.mm-l:hover,.mm-l.on{background:#f5f4f0}
-.mm-l:hover img,.mm-l.on img{box-shadow:0 0 0 2px #D9A711}
-.mm-t a{display:block;font-size:14px;padding:5px 0;color:#333;cursor:pointer;transition:color .25s}
-.mm-t a:hover{color:#000;text-decoration:underline;text-underline-offset:4px}
-.mm-all{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;border-bottom:1px solid #000;padding-bottom:3px;cursor:pointer}
-.mm-f{margin-bottom:40px}
-.mm-f .im{aspect-ratio:4/3;background:#f3f3f1 center/cover no-repeat;transition:background-image .2s;position:relative;overflow:hidden}
-.mm-f .im.contain{background-size:contain;background-color:#f3f3f1}
-.mm-f .kick{color:#9a9a9a;margin:18px 0 8px}
-.mm-f b{display:block;font:600 30px/1 "Barlow Condensed";text-transform:uppercase;margin-bottom:6px}
-.mm-f p{font-size:13.5px;color:#666}
-.mm-bot{grid-column:1/-1;margin:0 -48px;border-top:1px solid #ecebe8;padding:16px 48px;display:flex;justify-content:space-between;font-size:13px;color:#555}
-.mm-bot b{color:#000}
-.mm-dim{height:300px;background:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/triatleta_en_BMC_Speedmachine_pucon.png?width=1600') center 60%/cover;position:relative}
-.mm-dim:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}
-
-/* =========================================================
-   CELULAR (prefijo m-) · 368 px
-   ========================================================= */
-.m{font-family:Inter,sans-serif;color:#0a0a0a;font-size:13px;line-height:1.45}
-.m .ej{font-size:8px;padding:2px 4px 1px;margin-left:5px}
-.m .d{font-family:"Barlow Condensed";font-weight:600;text-transform:uppercase;line-height:.94}
-.m .kick{font:600 10.5px/1 "Barlow Condensed";letter-spacing:.24em;text-transform:uppercase}
-.m-ann{background:#000;color:#bdbdbd;font-size:10.5px;text-align:center;padding:48px 10px 8px}
-.m-hdr{position:sticky;top:0;z-index:10;background:#000;color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px 16px;border-bottom:1px solid #1d1d1d}
-.m-hdr svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:1.5}
-.m-hdr .r{display:flex;justify-content:flex-end;gap:16px}
-.m-hdr img{height:36px}
-.m-hero{position:relative;height:500px;background:url('https://cdn.shopify.com/s/files/1/0696/5398/7620/files/triatleta_en_BMC_Speedmachine_pucon.png?width=1400') 21% 50%/auto 100% no-repeat;color:#fff}
-.m-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 70%)}
-.m-hero .tx{position:absolute;left:18px;right:18px;bottom:20px}
-.m-hero .kick{color:#D9A711;margin-bottom:10px}
-.m-hero h1{font-size:50px;margin-bottom:10px}
-.m-hero p{font-size:13px;color:#e8e8e8;margin-bottom:16px}
-.m-btn{display:flex;height:48px;align-items:center;justify-content:center;font-size:13.5px;font-weight:600;margin-top:8px}
-.m-btn.w{background:#fff;color:#000}.m-btn.o{border:1px solid rgba(255,255,255,.7);color:#fff}.m-btn.k{background:#000;color:#fff}.m-btn.g{background:#D9A711;color:#000}
-.m-trust{display:flex;gap:20px;overflow-x:auto;padding:13px 16px;border-bottom:1px solid #ecebe8;font-size:11px;color:#666;white-space:nowrap;scrollbar-width:none}
-.m-trust b{color:#000;font-weight:600}
-.m-search{padding:18px 16px 4px}
-.m-search .in{height:44px;border:1px solid #d9d8d4;display:flex;align-items:center;gap:10px;padding:0 14px;color:#999;font-size:13px}
-.m-search .in svg{width:17px;height:17px;stroke:#000;fill:none;stroke-width:1.6}
-.m-chips{display:flex;gap:6px;overflow-x:auto;padding:10px 16px 0;scrollbar-width:none}
-.m-chips span{flex:none;height:30px;padding:0 12px;border:1px solid #e1e0dc;border-radius:15px;display:flex;align-items:center;font-size:11.5px;color:#333}
-.m-chips span.on{background:#000;color:#fff;border-color:#000}
-.m-sec{padding:34px 0 8px;position:relative}
-.m-sec.warm{background:#f5f4f0;padding-bottom:28px;margin-top:26px}
-.m-h{display:flex;justify-content:space-between;align-items:flex-end;padding:0 16px;margin-bottom:16px}
-.m-h h2{font-size:32px}
-.m-h a{font-size:11.5px;font-weight:600;border-bottom:1px solid #000}
-.m-row{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scroll-snap-type:x mandatory;scrollbar-width:none}
-.m-row::-webkit-scrollbar,.m-trust::-webkit-scrollbar,.m-chips::-webkit-scrollbar{display:none}
-.m-sp{flex:0 0 148px;height:196px;position:relative;scroll-snap-align:start;background:#222 center/cover no-repeat;color:#fff;display:flex;align-items:flex-end;padding:12px}
-.m-sp:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 55%)}
-.m-sp b{position:relative;font:600 24px/1 "Barlow Condensed";text-transform:uppercase}
-.m-g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px}
-.m-pc .im{position:relative;aspect-ratio:4/5;background:#fff;display:flex;align-items:center;justify-content:center}
-.m-pc .im img{width:74%;height:74%;object-fit:contain;mix-blend-mode:multiply}
-.m-pc .add{position:absolute;right:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:300}
-.m-pc .use{position:absolute;left:8px;top:8px;font-size:8.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
-.m-pc .br{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a8a8a;margin-top:8px}
-.m-pc .nm{font-size:12px;line-height:1.3;margin-top:2px}
-.m-pc .pr{font-size:12.5px;font-weight:600;margin-top:4px}
-.m-kit{margin:16px 16px 0;background:#000;color:#fff;padding:16px;display:flex;gap:12px;align-items:center}
-.m-kit b{font:600 19px/1 "Barlow Condensed";text-transform:uppercase;display:block}
-.m-kit p{font-size:11px;color:#aaa;margin-top:4px}
-.m-kit .add{margin-left:auto;flex:none;height:36px;padding:0 12px;background:#D9A711;color:#000;font-size:11.5px;font-weight:600;display:flex;align-items:center}
-.m-big{margin:0 16px;background:#f3f3f1;height:290px;position:relative}
-.m-big img{position:absolute;left:5%;right:5%;bottom:6%;width:90%;height:66%;object-fit:contain}
-.m-big .tx{position:absolute;left:16px;top:16px}
-.m-big .br{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8a}
-.m-big h3{font:600 30px/1 "Barlow Condensed";text-transform:uppercase;margin:4px 0}
-.m-big .pr{font-size:12.5px;font-weight:600}
-.m-mini{flex:0 0 150px;scroll-snap-align:start}
-.m-mini .im{aspect-ratio:1/1;background:#f3f3f1;display:flex;align-items:center;justify-content:center}
-.m-mini img{width:78%;height:78%;object-fit:contain}
-.m-mini .br{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a8a8a;margin-top:8px}
-.m-mini .nm{font-size:12px;line-height:1.3}
-.m-mini .pr{font-size:12.5px;font-weight:600;margin-top:3px}
-.m-adv{margin:14px 16px 0;border:1px solid #e3e2de;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
-.m-adv span:last-child{flex:none;font-weight:600;border-bottom:1px solid #000}
-.m-nw{flex:0 0 300px;scroll-snap-align:start}
-.m-nw .im{height:190px;background:center/cover no-repeat;background-size:112%}
-.m-nw h3{font:600 24px/1 "Barlow Condensed";text-transform:uppercase;margin:12px 0 4px}
-.m-nw p{font-size:12px;color:#555}
-.m-fit{margin-top:34px;background:#000;color:#fff}
-.m-fit .im{height:230px;background:center 30%/cover no-repeat}
-.m-fit .tx{padding:24px 18px 28px}
-.m-fit .kick{color:#D9A711;margin-bottom:10px}
-.m-fit h2{font-size:44px;margin-bottom:10px}
-.m-fit p{font-size:12.5px;color:#c4c4c4}
-.m-brands{display:flex;gap:22px;overflow-x:auto;padding:0 16px 4px;scrollbar-width:none}
-.m-brands span{flex:none;font:600 20px/1 "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;color:#a3a3a3}
-.m-foot{background:#000;color:#aaa;padding:32px 18px 90px;margin-top:34px;font-size:12px}
-.m-foot b{font:600 28px/1 "Barlow Condensed";text-transform:uppercase;color:#fff;display:block;margin-bottom:8px}
-.m-foot .in{border-bottom:1px solid #555;padding:10px 0;margin-top:14px;display:flex;justify-content:space-between;color:#777}
-.m-foot .in span:last-child{color:#fff;font-weight:600}
-.m-foot ul{list-style:none;margin-top:22px;line-height:2.2;color:#ddd;border-top:1px solid #222;padding-top:12px}
-.m-wa{position:sticky;bottom:16px;margin:-62px 16px 16px auto;width:max-content;z-index:12;height:46px;padding:0 16px;border-radius:23px;background:#000;color:#fff;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-.m-wa svg{width:17px;height:17px;stroke:#D9A711;fill:none;stroke-width:1.6}
-.m .pin{width:24px;height:24px;font-size:13px;line-height:24px;left:8px;top:8px}
-
-/* =========================================================
-   RESPONSIVE DEL DOCUMENTO
-   ========================================================= */
-@media(max-width:1180px){
- .mock-grid{grid-template-columns:1fr}
- .phone-col{position:static}
- .brow{grid-template-columns:48px 1fr 1fr;}
- .brow > div:nth-child(n+3){grid-column:2/-1}
- .brow.head{display:none}
- .impl{grid-template-columns:1fr 1fr}
-}
 @media(max-width:860px){
- .wrap,.wide{padding:0 20px}
- section.sec,.stage{padding:80px 0}
- .sh,.verdict{grid-template-columns:1fr;gap:14px}
- .sh .n,.verdict .n{width:64px}
- .exec{grid-template-columns:1fr}
- .exec div+div{padding-left:0;border-left:0;border-top:1px solid #2b2b2b}
- .exec div{padding:20px 0}
- .cover-top{margin-bottom:56px}
- .kpis{grid-template-columns:1fr 1fr}
- .trends,.moves,.mm-note{grid-template-columns:1fr}
- .brow{grid-template-columns:1fr;gap:12px}
- .brow > div:nth-child(n+3){grid-column:auto}
- .impl{grid-template-columns:1fr}
- .tr dl{grid-template-columns:1fr;gap:2px}
- .tr dt{margin-top:8px}
- .phone{width:100%;max-width:392px;border-radius:44px}
- .screen{height:720px;border-radius:34px}
+ .wrap{padding:0 20px}
+ section.sec{padding:72px 0}
+ .sh{grid-template-columns:1fr;gap:14px}
+ .sh .n{width:64px}
+ .cover-top{margin-bottom:48px}
+ .aa-img{grid-template-columns:1fr}
+ .aa li{grid-template-columns:1fr;gap:2px}
+ .aa li i{display:none}
 }
-@media(max-width:560px){
- .kpis{grid-template-columns:1fr}
- .kpi .big{font-size:56px}
- .next li{font-size:16px;grid-template-columns:44px 1fr}
-}
-.prop{display:inline-block;font:600 10px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:#D9A711;color:#000;padding:4px 7px 3px;margin-left:10px;vertical-align:middle;border-radius:2px}
-.clean .prop{display:none}
-.s-ann2{height:36px;background:#000;color:rgba(255,255,255,.75);display:flex;align-items:center;justify-content:center;gap:18px;font-size:11.5px;letter-spacing:.03em;border-bottom:1px solid #D9A711}
-.s-ann2 b{color:#D9A711;font-weight:600}.s-ann2 i,.m-ann2 i{width:4px;height:4px;border-radius:50%;background:#D9A711}
-.s-hdr2{display:flex;align-items:center;gap:30px;padding:16px 40px;background:#000;color:#fff;font-size:13px;font-weight:500}
-.s-hdr2 .logo{height:46px}.s-hdr2 nav{display:flex;gap:20px;white-space:nowrap;flex:1}.s-hdr2 .ic{display:flex;gap:16px;margin-right:40px}
-.s-hdr2 svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.5}
-.s-car{height:600px}.s-car .tx{left:48px;right:auto;bottom:90px}.s-car h1{font-size:80px}
-.s-car .dots,.m-dots{position:absolute;left:0;right:0;bottom:34px;display:flex;justify-content:center;gap:8px}
-.s-car .dots i,.m-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45)}.s-car .dots i.on,.m-dots i.on{background:#fff}
-.s-trust2{display:grid;grid-template-columns:repeat(4,1fr);background:#f6f6f4}
-.s-trust2 div{display:flex;gap:12px;align-items:center;justify-content:center;padding:22px 20px;font-size:13px}
-.s-trust2 b{display:block;font-weight:600;color:#000}.s-trust2 small{display:block;font-size:11px;color:#8a8a8a;margin-top:3px}
-.s-trust2 svg{flex:none;stroke:#000;fill:none;stroke-width:1.3}
-.s-sec2{padding:72px 48px;position:relative}.s-sec2.warm2{background:#f6f6f4}
-.s-t2,.m-t2{font:600 30px/1.2 Inter,sans-serif;color:#222;margin-bottom:28px}
-.s-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.s-tile{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#222 center/cover no-repeat}
-.s-tile:before,.m-tiles div:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0) 45%)}
-.s-tile span{position:absolute;left:20px;right:20px;bottom:18px;color:#fff;font-size:20px;font-weight:600;display:flex;justify-content:space-between}
-.s-tile i,.m-tiles i{font-style:normal;font-weight:300}
-.s-photo{background:#ddd center/cover no-repeat}
-.s-com{background:#fff;padding:64px 48px 56px}
-.s-com .pod{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-bottom:64px}
-.s-com .pod .im{aspect-ratio:16/9;background:center/cover}.s-com .pod b{font-size:24px;display:block;margin-bottom:10px}.s-com .pod p{color:#555;font-size:14px;margin-bottom:12px}
-.s-com .lk,.m-com .lk{color:#000;font-weight:600;border-bottom:1px solid #000}
-.s-com .circ{display:flex;justify-content:center;gap:64px;margin-bottom:56px}
-.s-com .circ div{text-align:center;font-size:14px}.s-com .circ span{display:block;width:150px;height:150px;border-radius:50%;background:#e9e8e4 center/cover;margin:0 auto 14px}
-.s-com .ig b{display:block;text-align:center;font-size:18px;margin-bottom:16px}.s-com .ig div{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
-.s-com .ig i,.m-com .ig i{aspect-ratio:1/1;background:#ecebe8}
-.m-ann2{background:#000;color:rgba(255,255,255,.75);font-size:10.5px;padding:46px 10px 8px;display:flex;justify-content:center;align-items:center;gap:8px;border-bottom:1px solid #D9A711;position:relative}
-.m-ann2 b{color:#D9A711;font-weight:600}
-.m-hero .m-dots{position:static;margin-top:14px}
-.m-trust2{background:#f6f6f4;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
-.m-trust2 div{display:flex;gap:8px;align-items:flex-start;font-size:11px}.m-trust2 b{display:block;font-weight:600}.m-trust2 small{display:block;color:#8a8a8a;font-size:9.5px}
-.m-trust2 svg{flex:none;width:18px;height:18px;fill:none;stroke:#000;stroke-width:1.3}
-.m-t2{font-size:22px;padding:0 16px;margin-bottom:16px}
-.m-t2 .prop{font-size:8px;margin-left:6px}
-.m-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px}
-.m-tiles div{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#222 center/cover}
-.m-tiles span{position:absolute;left:10px;bottom:10px;color:#fff;font-weight:600;font-size:14px}
-.m-fit2{background:#000;color:#fff;margin-top:30px}.m-fit2 .im{aspect-ratio:4/5;background:center/cover}
-.m-fit2 .tx{padding:24px 18px 28px}.m-fit2 .kick{color:#D9A711;margin-bottom:10px}.m-fit2 h2{font-size:42px;margin-bottom:10px}.m-fit2 p{font-size:13px;color:#c9c9c9;margin-bottom:10px}
-.m-photo{margin:0 16px;aspect-ratio:4/3;background:center/cover}
-.m-com{padding:30px 16px}.m-com .im{aspect-ratio:16/9;background:center/cover;margin-bottom:10px}.m-com b{display:block;font-size:15px;margin-bottom:6px}
-.m-com .ig{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
 </style>
 </head>
 <body>
 
-<!-- ===================== PORTADA DEL INFORME ===================== -->
 <header class="cover"><div class="wrap">
  <div class="cover-top">
   <img src="https://cdn.shopify.com/s/files/1/0696/5398/7620/files/Logo_A_Rueda-39_-_baja_horizontal_01126d65-0334-4ae7-8206-62bcc8e2d363.png?width=200" alt="A Rueda">
-  <span>Propuesta de home · diciembre 2026</span>
+  <span>Home · diciembre 2026</span>
  </div>
- <div class="eyebrow">arueda.cl · home 2027</div>
- <h1>Menos bloques, mejores puertas. <em>Un home que lleve a comprar.</em></h1>
- <div class="exec">
-  <div><b>Qué pasa</b>El home trae el 22% de las compras con solo el 13,7% de las visitas. Pero 7 de cada 10 llegan por celular, y ahí compran menos de la mitad que en computador.</div>
-  <div><b>Qué significa</b>El home ya trae 1 de cada 5 compras. Falta llevar a la gente directo a lo que más se vende: nutrición (44%) y alto ticket con asesoría (26%).</div>
-  <div><b>Dónde vamos</b>El home nuevo está publicado: categorías con foto, Bike Fit, nutrición más vendida, Upgrade, Lo nuevo, comunidad y reseñas. Esenciales ya es automático en el tema de prueba; falta darle sentido y publicarlo.</div>
- </div>
- <nav class="toc">
-  <a href="#datos"><b>01</b>Tus datos</a><a href="#hecho"><b>02</b>Hecho</a><a href="#antes"><b>03</b>Antes y ahora</a><a href="#pendiente"><b>04</b>Pendiente</a><a href="#home-nuevo"><b>04b</b>Home nuevo</a><a href="#tendencias"><b>05</b>Tendencias</a><a href="#referentes"><b>06</b>Resto del sitio</a><a href="index.html">Informe general</a>
- </nav>
+ <h1>Home: antes y ahora. <em>Tendencias.</em></h1>
+ <nav class="toc"><a href="#antes"><b>01</b>Antes y ahora</a><a href="#tendencias"><b>02</b>Tendencias</a></nav>
 </div></header>
 
-
-<!-- ===================== 01 DATOS ===================== -->
-<section id="datos" class="sec"><div class="wrap">
- <div class="sh"><span class="n">01</span><div><h2>Lo que dicen tus datos</h2><p>Shopify, 9-dic-2025 a 8-dic-2026. Solo datos de Shopify. Clarity no se usa hasta tener más de 5.000 visitas.</p></div></div>
- <div class="kpis">
-  <div class="kpi"><div class="big gold">22<small>%</small></div><p>de las compras parten en el home (419 de 1.892), con solo el 13,7% de las visitas. Convierte 1,54%; el sitio, 0,95%.</p>
-   <div class="bars"><div class="bar g"><span>Home</span><i style="--w:56.6%"></i><span>1,54%</span></div><div class="bar"><span>Todo el sitio</span><i style="--w:34.9%"></i><span>0,95%</span></div></div>
-   <span class="src">Conversión · Shopify</span></div>
-  <div class="kpi"><div class="big">70<small>%</small></div><p>de las visitas al home son en celular. Ahí compra el 1,07%; en computador, el 2,72%.</p>
-   <div class="bars"><div class="bar"><span>Celular</span><i style="--w:39.3%"></i><span>1,07%</span></div><div class="bar"><span>Computador</span><i style="--w:100%"></i><span>2,72%</span></div></div>
-   <span class="src">Dispositivo · Shopify</span></div>
-  <div class="kpi"><div class="big">0,29<small>%</small></div><p>convierte Instagram al home, con 7.637 visitas. Facebook, 0%. Google, 3,24%.</p>
-   <div class="bars"><div class="bar"><span>Instagram</span><i style="--w:9%"></i><span>0,29%</span></div><div class="bar"><span>Google</span><i style="--w:100%"></i><span>3,24%</span></div></div>
-   <span class="src">Origen · Shopify</span></div>
-  <div class="kpi"><div class="big gold">44<small>%</small></div><p>de la venta es nutrición, y el 67% de lo que gastan tus clientes que vuelven. Hoy aparece recién en el bloque 8 del home.</p><span class="src">Sponser · PF 30 · RaceClean · Magnesium</span></div>
-  <div class="kpi"><div class="big">26<small>%</small></div><p>de la venta son solo 49 unidades de $500.000 o más: potenciómetros Favero, bicis BMC y Giant, ruedas Reynolds, rodillos Wahoo. Hoy no tienen vitrina propia.</p><span class="src">Alto ticket · Shopify</span></div>
-  <div class="kpi"><div class="big">Buscador</div><p>Lo más buscado en tu tienda: sponser, gel, casco, zapatillas, neversecond, gobik, 226, santa madre, rodillo, favero. Casi todo es nutrición y marcas.</p><span class="src">Shopify · búsquedas internas</span></div>
- </div>
- <div class="verdict"><span class="n"></span><p>El home es <b>una puerta, no una revista</b>. Tiene que mandar en un toque a <b>nutrición</b> (recompra), al <b>deporte de cada persona</b> y al <b>alto ticket con asesoría</b>. Y el menú tiene que ser la mejor puerta del sitio.</p></div>
-</div></section>
-
-<!-- ===================== 02 HECHO ===================== -->
-<style>
-.done{list-style:none;columns:2;column-gap:48px;border-top:1px solid var(--ink);padding-top:18px}
-.done li{break-inside:avoid;padding:7px 0 7px 28px;position:relative;font-size:15px;border-bottom:1px solid var(--line)}
-.done li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
-.aa-img{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:40px}
-.aa-img figure{margin:0}.aa-img figcaption{font:600 12px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
-.aa-img .sc{height:520px;overflow:auto;border:1px solid var(--line)}
-.aa-img .cel{display:flex;gap:16px;align-items:flex-start}
-.aa{list-style:none;border-top:1px solid var(--ink)}
-.aa li{display:grid;grid-template-columns:1fr 24px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.aa li span:first-child{color:var(--mute)}.aa li i{color:var(--gold);font-style:normal;font-weight:700}
-.chk{margin-top:36px;border-left:3px solid var(--gold);padding:4px 0 4px 20px;font-size:15px;max-width:900px}
-.chk p{margin-bottom:8px}
-.pend{border-top:1px solid var(--ink)}
-.pend .it{padding:26px 0;border-bottom:1px solid var(--line)}
-.pend h3{font-size:28px;text-transform:uppercase;margin-bottom:8px}
-.pend ol{padding-left:20px;font-size:15px}.pend li{margin-bottom:10px}
-.pend li b{display:block}
-@media(max-width:860px){.done{columns:1}.aa-img{grid-template-columns:1fr}.aa li{grid-template-columns:1fr;gap:2px}.aa li i{display:none}}
-</style>
-<section id="hecho" class="sec"><div class="wrap">
- <div class="sh"><span class="n">02</span><div><h2>Hecho en el home</h2><p>Publicado en arueda.cl.</p></div></div>
- <ul class="done">
-  <li>Carrusel se mantiene; botones con borde blanco fino, dorados al pasar el mouse</li>
-  <li>Franja de confianza bajo el carrusel</li>
-  <li>"Lo que mueve a nuestra comunidad": Nutrición, Bicicletas, Cascos, Running</li>
-  <li>Bloque Bike Fit</li>
-  <li>Nutrición "Lo más elegido por nuestra comunidad": banda con foto + productos con estrellas y oferta</li>
-  <li>Upgrade "Para ir más rápido": producto grande + 6 productos, sin estrellas; "¿Necesitas ayuda?" por WhatsApp junto a los botones</li>
-  <li>"Lo nuevo en A Rueda": 8 marcas con foto y cantidad de productos nuevos</li>
-  <li>"Ver todo lo nuevo" a /collections/lo-nuevo (etiqueta recien-llegado, sin agotados)</li>
-  <li>Flow quita la etiqueta de nuevo a los 60 días</li>
-  <li>"Somos A Rueda" con franja de Instagram y blog; muestra solo el último artículo de cada blog, incluido Reviews de producto</li>
-  <li>3 reviews nuevas en el blog: Wahoo Tickr Fit, Coros Pace 4 y BMC Speedmachine 01 THREE</li>
-  <li>Logos de Burgh y Cadex en el menú Marcas</li>
-  <li>5 colecciones automáticas para Esenciales (zapatillas de running, relojes, luces, sillines, calzas), por más vendidos y sin agotados</li>
-  <li>Reseñas: 3 tarjetas + "Mostrar más"</li>
-  <li>Menú con letra y colores nuevos</li>
-  <li>Colección Giant ordenada sola por precio, de más cara a más barata</li>
-  <li>"Ver más" de colecciones también en el buscador y en los blogs</li>
-  <li>Títulos: "Lo más elegido" y "¿Qué dicen más deportistas?"</li>
-  <li>Portadas de las 3 reviews nuevas con la misma línea del blog</li>
-  <li>Flow "Más vendidos" en Nutrición, activo (primera corrida lunes 14-dic)</li>
-  <li>Ocultos, no borrados: "¿Sabes qué comer?", "Selección A Rueda", "¿Buscas algún descuento?", podcast</li>
- </ul>
-</div></section>
-
-<!-- ===================== 03 ANTES Y AHORA ===================== -->
+<!-- ===================== 01 ANTES Y AHORA ===================== -->
 <section id="antes" class="sec soft"><div class="wrap">
- <div class="sh"><span class="n">03</span><div><h2>Antes y ahora</h2><p>Home completo, antes y ahora. Antes: última copia pública del home (Wayback Machine, 22-abr-2026); algunas fotos de productos no quedaron guardadas en el archivo. Desliza dentro de cada imagen o haz clic para verla en grande.</p></div></div>
+ <div class="sh"><span class="n">01</span><div><h2>Antes y ahora</h2><p>Haz clic en cada imagen para verla en grande.</p></div></div>
  <div class="aa-img">
   <figure><figcaption>Antes (22-abr-2026)</figcaption><a href="img/antes-ahora/home-antes-full.jpg" target="_blank"><div class="sc" style="height:760px"><img src="img/antes-ahora/home-antes-full.jpg" alt="Home antes completo" style="width:100%;display:block"></div></a></figure>
   <figure><figcaption>Ahora (11-dic-2026)</figcaption><a href="img/antes-ahora/home-ahora-full.jpg" target="_blank"><div class="sc" style="height:760px"><img src="img/antes-ahora/home-ahora-full.jpg" alt="Home ahora completo" style="width:100%;display:block"></div></a></figure>
@@ -597,279 +96,48 @@ section.sec.soft{background:var(--g1)}
   <li><span>Barra dorada con texto largo y menú de 2 líneas centrado</span><i>→</i><span>Barra negra, logo a la izquierda y menú en una línea</span></li>
   <li><span>Carrusel con botones gruesos</span><i>→</i><span>Carrusel con botones finos, dorados al pasar el mouse</span></li>
   <li><span>Sin franja de confianza</span><i>→</i><span>Reseñas 4,9, asesoría, marcas y despacho bajo el carrusel</span></li>
-  <li><span>"Lo que prefiere nuestra comunidad 😍": grilla de productos</span><i>→</i><span>4 fotos grandes por categoría</span></li>
+  <li><span>"Lo que prefiere nuestra comunidad": grilla de productos</span><i>→</i><span>4 fotos grandes por categoría</span></li>
   <li><span>Podcast "Cap2" e "¿Molestias en la bici?" con imagen</span><i>→</i><span>Bloque Bike Fit negro con Reservar y Conoce más</span></li>
   <li><span>"Selección A Rueda" y "¿Buscas algún descuento?"</span><i>→</i><span>Nutrición más vendida y Upgrade "Para ir más rápido"</span></li>
   <li><span>Sin bloque de novedades</span><i>→</i><span>"Lo nuevo en A Rueda" por marca, se actualiza solo</span></li>
   <li><span>"Una Comunidad de Deportistas..." y "¿Sabes qué comer?" en columnas</span><i>→</i><span>"Somos A Rueda" con foto y franja Instagram/blog</span></li>
   <li><span>Widgets de Instagram y reseñas de apps</span><i>→</i><span>Reseñas propias en 3 tarjetas</span></li>
  </ul>
- <div class="chk"><p><b>Check de tendencias.</b> Categorías con foto grande al inicio: navegación visual, como Rapha y Canyon.</p><p>Más vendidos y novedades que se actualizan solos: Shopify (colecciones automáticas) y Sigma Sports ponen lo que vende y lo nuevo arriba.</p><p>Confianza y reseñas a la vista antes de bajar: Baymard y NN/g muestran que la prueba social y el despacho claro bajan la duda.</p><p>Asesoría por WhatsApp en alto ticket: lo hacen tiendas de bici chilenas como Soulbike <i class="td-ej">no verificado hoy</i>.</p></div>
 </div></section>
 
-<!-- ===================== PENDIENTE ===================== -->
-<section id="pendiente" class="sec"><div class="wrap">
- <div class="sh"><span class="n">04</span><div><h2>Pendiente</h2><p>Lo que falta en el home. El resto de lo pendiente del sitio está en la sección 06.</p></div></div>
- <div class="pend">
-  <div class="it"><h3>Esenciales<span class="prop">Propuesta</span></h3>
-   <p style="color:var(--mute);margin-bottom:14px">Ya está armado en el tema de prueba con 5 colecciones automáticas (más vendidos, sin agotados, precio mínimo). Falta decidir:</p>
-   <ol>
-    <li><b>Darle sentido y orden</b>Un título que diga para qué es ("Lo básico para entrenar") y un orden fijo por pestaña: lo que más se compra primero.</li>
-    <li><b>Automatizarlo</b>Cada cuadro sale de una colección automática por tipo de producto, ordenada por más vendidos, mostrando solo los primeros 4 disponibles. Sin tocarlo a mano.</li>
-    <li><b>Definir qué productos van</b>Reglas por colección: tipo de producto + precio mínimo (para que no salgan repuestos chicos) + con stock. El mismo Flow de "Más vendidos" puede ordenarlas cada semana. Los precios mínimos los defines tú.</li>
-   </ol></div>
- </div>
-</div></section>
-
-
-<!-- ===================== HOME NUEVO ===================== -->
-<section id="home-nuevo" class="sec soft"><div class="wrap">
- <div class="sh"><span class="n">04b</span><div><h2>Home nuevo: propuesta</h2><p>Cuántos bloques, en qué orden y dónde entran Upgrade y Esenciales. Basado en las ventas de Shopify de los últimos 60 días (lo máximo que entrega la API con el permiso actual).</p></div></div>
- <div class="pend">
-  <div class="it"><h3>Lo que dicen las ventas<span class="prop">Dato</span></h3>
-   <ol>
-    <li><b>Nutrición vende por volumen</b>Geles, bebidas y gomitas suman más de 1.000 unidades en 60 días. Ahí "lo más vendido" sí ordena bien.</li>
-    <li><b>Upgrade vende de a uno</b>56 unidades repartidas en 43 productos distintos: casi todos se vendieron una sola vez. Un ranking de "más vendidos" ahí es azar, y en 90 días deja fuera lo caro que se vendió antes.</li>
-   </ol></div>
-  <div class="it"><h3>Upgrade: cambia la lógica<span class="prop">Propuesta</span></h3>
-   <ol>
-    <li><b>Sin "más vendidos"</b>Se saca Upgrade del Flow y se borra la colección "Upgrade: lo más vendido" (hoy vacía).</li>
-    <li><b>"Ver todo" a una colección Upgrade por tipo de producto</b>Ruedas, potenciómetros, cascos aero, zapatos de ciclismo, rodillos y ciclocomputadores, ordenada por precio de mayor a menor, como Giant. Se mantiene sola.</li>
-    <li><b>El bloque del home queda como está</b>Producto grande + 6 productos + botones por categoría + WhatsApp.</li>
-   </ol></div>
-  <div class="it"><h3>Orden del home: 9 bloques<span class="prop">Propuesta</span></h3>
-   <p style="color:var(--mute);margin-bottom:14px">Hoy son 10. La newsletter pasa al pie de página, donde el tema ya la trae.</p>
-   <ol>
-    <li><b>Carrusel</b>Se mantiene.</li>
-    <li><b>Franja de confianza</b>Se mantiene.</li>
-    <li><b>Lo que mueve a nuestra comunidad</b>4 categorías con foto. Se mantiene.</li>
-    <li><b>Nutrición: Lo más elegido</b>Más vendidos automático, con el Flow.</li>
-    <li><b>Lo nuevo en A Rueda</b>Sube un lugar: es lo que cambia en cada visita y le da razón para volver a quien ya compró.</li>
-    <li><b>Upgrade: Para ir más rápido</b>Con la lógica nueva de arriba.</li>
-    <li><b>Bike Fit</b>Baja junto a Upgrade: es el servicio de quien está invirtiendo en su bici.</li>
-    <li><b>¿Qué dicen más deportistas?</b>Reseñas. Se mantiene.</li>
-    <li><b>Somos A Rueda</b>Instagram y blog. Cierra el home.</li>
-   </ol></div>
-  <div class="it"><h3>Esenciales: no entra por ahora<span class="prop">Recomendación</span></h3>
-   <ol>
-    <li><b>Por qué</b>Repite lo que ya hacen Nutrición (la compra frecuente) y "Lo que mueve" (categorías). Además hay solo 3 zapatillas de running con stock: una pestaña así se ve vacía.</li>
-    <li><b>Qué se pierde</b>Una vitrina de compra chica para quien entra sin saber qué buscar. Se recupera si sube el stock de running.</li>
-    <li><b>Qué hacer</b>Queda guardado en el tema de prueba, sin publicar. Se revisa cuando haya stock.</li>
-   </ol></div>
- </div>
-</div></section>
-
-<!-- ===================== 04 TENDENCIAS ===================== -->
+<!-- ===================== 02 TENDENCIAS ===================== -->
 <section id="tendencias" class="sec"><div class="wrap">
- <div class="sh"><span class="n">05</span><div><h2>Tendencias 2027: cuáles van</h2><p>Solo las que sirven a una tienda multimarca de deporte y se pueden hacer en tu Shopify sin apps pagadas. Las que no van, también con su razón. Actualizado el 10-dic con Deporvillage (referente de ventas) y Bike24 (lo que quieres ser).</p></div></div>
- <div class="trends">
-  <div class="tr"><h3>Navegación visual</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>Menú con fotos y deportes en fotos grandes.</dd><dt>Por qué</dt><dd>Green Glass, MAAP y MET llevan por foto a cada categoría.</dd><dt>Cómo</dt><dd>Código del tema + "Lista de colecciones".</dd></dl></div>
-  <div class="tr"><h3>Portada con video corto</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>5 a 8 segundos en loop, sin sonido, con foto de respaldo.</dd><dt>Por qué</dt><dd>Muestra la bici en movimiento; es lo que hacen Rapha y On.</dd><dt>Cómo</dt><dd>Archivo liviano en Shopify; en celular, foto si la conexión es lenta.</dd></dl></div>
-  <div class="tr"><h3>Accesos por necesidad</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>Geles, Hidratación, Recuperación, Calambres, Formato Ahorro.</dd><dt>Por qué</dt><dd>Quien recompra nutrición sabe lo que necesita, no la marca.</dd><dt>Cómo</dt><dd>Botones a colecciones que ya existen.</dd></dl></div>
-  <div class="tr"><h3>Kits y bundles de nutrición</h3><span class="v no">No va</span><dl><dt>Qué</dt><dd>Kit de carrera armado, en un clic.</dd><dt>Por qué no</dt><dd>Solo 7 de 332 pedidos traen gel, gel con cafeína y magnesio juntos.</dd></dl></div>
-  <div class="tr"><h3>Agregar desde el home</h3><span class="v no">No va</span><dl><dt>Qué</dt><dd>Botón "Agregar" o "Seleccionar opciones" en la tarjeta.</dd><dt>Por qué</dt><dd>Decisión tomada: sin botón en las tarjetas de todo el sitio. La tarjeta lleva a la ficha, que es donde se elige talla y sabor.</dd><dt>Estado</dt><dd>Hecho: quitado en home y colecciones.</dd></dl></div>
-  <div class="tr"><h3>Buscador a la vista en celular</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>Campo abierto bajo la portada, con lo más buscado en botones.</dd><dt>Por qué</dt><dd>Tus clientes buscan por marca: sponser, gel, casco, neversecond.</dd><dt>Cómo</dt><dd>Búsqueda predictiva del tema + botones a búsquedas.</dd></dl></div>
-  <div class="tr"><h3>Prueba social en un número</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>"[N] reseñas verificadas" en la franja y en Bike Fit.</dd><dt>Por qué</dt><dd>Un número limpio se lee más que un carrusel de reseñas.</dd><dt>Cómo</dt><dd>Dato de tu app de reseñas.</dd></dl></div>
-  <div class="tr"><h3>Recompra en un toque</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>"Volver a comprar" en la cuenta y un correo de reposición.</dd><dt>Por qué</dt><dd>La nutrición se acaba: el cliente vuelve si se lo recuerdas.</dd><dt>Cómo</dt><dd>Cuentas de cliente nuevas + Shopify Email (gratis hasta 10.000 correos al mes).</dd></dl></div>
-  <div class="tr"><h3>Shop the look por deporte</h3><span class="v parcial">Solo en nutrición</span><dl><dt>Qué</dt><dd>Equipo completo armado (casco, zapatos, tricota).</dd><dt>Por qué</dt><dd>En equipo, tallas y compatibilidad lo hacen difícil; en nutrición sí funciona (kit).</dd><dt>Cómo</dt><dd>Se prueba después, en las colecciones de cada deporte.</dd></dl></div>
-  <div class="tr off"><h3>Carrusel que rota solo</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Cinco temas compiten y casi nadie ve el quinto. Ningún referente premium lo usa.</dd></dl></div>
-  <div class="tr off"><h3>Pop-up al entrar</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Tapa la portada en celular (70% de las visitas) y baja la marca. El correo se pide en el pie.</dd></dl></div>
-  <div class="tr off"><h3>Feed de Instagram en el home</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Saca gente del sitio. Instagram convierte 0,29%: el camino es al revés, del post al producto.</dd></dl></div>
-  <div class="tr off"><h3>Chat de IA en el home</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>La asesoría ya va por WhatsApp, que es lo que tus clientes usan. Otro canal divide.</dd></dl></div>
-  <div class="tr"><h3>Estrellas en las tarjetas</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>Nota y cantidad de opiniones bajo el precio, como Bike24.</dd><dt>Por qué</dt><dd>Prueba social justo donde se elige. Sumar las opiniones de todas las versiones de un modelo, como Deporvillage.</dd><dt>Cómo</dt><dd>Con Revie, la app de reseñas que ya usas.</dd></dl></div>
-  <div class="tr"><h3>Regalos por tramo de precio</h3><span class="v si">Va en Navidad</span><dl><dt>Qué</dt><dd>Bloque temporal "Regalos de menos de $25.000 / $50.000 / $100.000", como Deporvillage en diciembre.</dd><dt>Por qué</dt><dd>En diciembre quien compra no siempre sabe qué regalar; el precio es su filtro.</dd><dt>Cómo</dt><dd>3 colecciones automáticas por precio + pestañas en el home. Se saca en enero.</dd></dl></div>
-  <div class="tr"><h3>Más vendidos</h3><span class="v si">Va</span><dl><dt>Qué</dt><dd>Carrusel "Lo más vendido", siempre con al menos una bici.</dd><dt>Por qué</dt><dd>Deporvillage y Bike24 lo ponen arriba en el home. Es lo que ya probó que vende.</dd><dt>Cómo</dt><dd>Colección ordenada por más vendidos + "Colección destacada".</dd></dl></div>
-  <div class="tr off"><h3>Patrocinados y precio tachado en todo</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Deporvillage vende espacio a las marcas y tacha precios en casi todas las tarjetas. Necesita mucho tráfico y le quita lo boutique. El precio tachado queda solo en Ofertas.</dd></dl></div>
-  <div class="tr off"><h3>Plazo de entrega en tarjetas</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Bike24 y Deporvillage lo muestran. En A Rueda el plazo cambia por producto: no se promete.</dd></dl></div>
-  <div class="tr off"><h3>3D y realidad aumentada</h3><span class="v no">No va</span><dl><dt>Por qué</dt><dd>Las marcas no entregan modelos 3D y hace más lenta la página en celular.</dd></dl></div>
+ <div class="sh"><span class="n">02</span><div><h2>Tendencias</h2></div></div>
+
+ <div class="tg">
+  <h3>Por hacer <span class="si">Va</span></h3>
+  <ul class="tl">
+   <li><b>Portada con video corto:</b> 5 a 8 segundos en loop, sin sonido. <small>Rapha, On</small></li>
+   <li><b>Accesos por necesidad en nutrición:</b> Geles, Hidratación, Recuperación, Calambres, Formato Ahorro.</li>
+   <li><b>Buscador a la vista en celular:</b> campo abierto bajo la portada, con lo más buscado en botones.</li>
+   <li><b>Recompra de nutrición:</b> correo de reposición a los 45 días y "Volver a comprar" en la cuenta.</li>
+   <li><b>Productos que se llevan juntos en la ficha:</b> gel con electrolitos, casco con anteojos. <small>Deporvillage, Bike24</small></li>
+   <li><b>Unidad y caja como opciones de una misma ficha.</b> <small>Bike24</small></li>
+   <li><b>Código de barras en los productos para aparecer en Google:</b> hoy falta en el 70%. <small>Google, 2026</small></li>
+   <li><b>Regalos por tramo de precio en Navidad:</b> menos de $25.000 / $50.000 / $100.000. <small>Deporvillage</small></li>
+  </ul>
+ </div>
+
+ <div class="tg">
+  <h3>Ya en A Rueda <span class="ya">Hecho</span></h3>
+  <ul class="tl">
+   <li><b>Navegación visual:</b> categorías con foto grande al inicio del home. <small>Rapha, Canyon, MAAP, Green Glass, MET</small></li>
+   <li><b>Más vendidos automáticos:</b> Nutrición "Lo más elegido". <small>Deporvillage, Bike24, Sigma Sports</small></li>
+   <li><b>Novedades que se actualizan solas:</b> "Lo nuevo en A Rueda". <small>Sigma Sports</small></li>
+   <li><b>Confianza y reseñas a la vista:</b> franja bajo el carrusel. <small>Baymard, NN/g</small></li>
+   <li><b>Estrellas en la tarjeta y en la ficha.</b> <small>Bike24, Deporvillage</small></li>
+   <li><b>Buscador que sugiere mientras escribes.</b> <small>Deporvillage, Bike24</small></li>
+   <li><b>"¿Dudas? Escríbenos" por WhatsApp junto al botón de compra.</b> <small>Deporvillage, Bike24</small></li>
+   <li><b>Tabla nutricional por porción en la ficha:</b> 77 fichas. <small>Bike24</small></li>
+   <li><b>Fichas que la IA pueda recomendar.</b></li>
+  </ul>
  </div>
 </div></section>
 
-
-<!-- ===================== 07 DEPORVILLAGE Y BIKE24 ===================== -->
-<section id="referentes" class="sec soft"><div class="wrap">
- <div class="sh"><span class="n">06</span><div><h2>Qué haría en el resto del sitio</h2><p>Actualizado 10-dic-2026 con Deporvillage y Bike24. Tendencias con respaldo publicado en 2025 o 2026 por Shopify, Baymard, Klaviyo, Adobe, Forrester, eMarketer, McKinsey, Google y Meta. Cada una aterrizada en tu tienda: qué pasa, qué haría, quién lo hace y qué se gana. Los datos son de EE.UU. o globales: no hay estudios de Chile en esas fuentes.</p></div></div>
-<style>
-.td-section h2.td-sec{font-size:34px;text-transform:uppercase;margin-bottom:6px}
-.td-sub{color:var(--mute);margin-bottom:26px}
-.td-t{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-top:1px solid #d9d9d9}
-.td-t:first-of-type{border-top:2px solid var(--ink)}
-.td-n{font-family:"Barlow Condensed";font-weight:700;font-size:44px;line-height:1;color:var(--gold)}
-.td-t h3{font-size:26px;text-transform:uppercase;margin-bottom:6px}
-.td-t .td-que{margin-bottom:10px}
-.td-g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.td-g div{border-top:3px solid var(--ink);padding-top:8px;font-size:14.5px}
-.td-g div.td-gold{border-top-color:var(--gold)}
-.td-g b{display:block;font-family:"Barlow Condensed";font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
-.td-no .td-t{grid-template-columns:1fr;padding:14px 0}
-.td-no h3{font-size:21px;margin-bottom:2px}
-.td-no p{font-size:14.5px;color:#333}
-.td-src{font-size:13px;color:var(--mute)}
-.td-src li{margin:0 0 6px 18px}
-@media(max-width:720px){.td-top h1{font-size:36px}.td-g{grid-template-columns:1fr}.td-t{grid-template-columns:44px 1fr}.td-n{font-size:34px}}
-
-.td-section{padding:44px 0;border-bottom:1px solid var(--line)}
-.td-section.td-gray{background:#f4f4f4;padding:44px 28px}
-.td-section h3{font-family:"Barlow Condensed",sans-serif;font-weight:600}
-</style>
-<style>
-.td-k{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;margin-top:8px}
-.td-k > div{border-top:3px solid var(--ink);padding-top:10px;font-size:15px}
-.td-k > div.td-gold{border-top-color:var(--gold)}
-.td-k b.td-l{display:block;font-family:"Barlow Condensed";font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
-.td-k ol{padding-left:18px}.td-k li{margin-bottom:5px}
-.td-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:14px}
-.td-meta span{background:var(--gray);padding:6px 12px}
-.td-meta span b{font-weight:600}
-.td-tr{font-size:13px;color:var(--mute);margin-top:10px}
-.td-ej{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:#fff6dc;color:#8a6a00;padding:2px 7px;margin-left:4px}
-@media(max-width:720px){.td-k{grid-template-columns:1fr}}
-</style>
-<div class="td-section"><div class="td-wrap">
-<h2 class="td-sec">Qué haría, en orden</h2>
-<p class="td-sub">Cada punto: qué pasa hoy en tu tienda, qué haría paso a paso, quién lo hace y qué se gana. Datos de A Rueda: Shopify, últimos 12 meses, al 9-dic-2026.</p>
-
-<div class="td-t"><div class="td-n">1</div><div>
-<h3>Recordatorio de recompra de nutrición</h3>
-<div class="td-k">
-<div><b class="td-l">Pasa esto</b>893 clientes compraron nutrición en 12 meses y solo el 26% volvió a comprar. Los que vuelven lo hacen a los 51 días (la mitad entre 26 y 119 días). El pedido típico de nutrición es de $40.395. Nadie les recuerda que se les está acabando.</div>
-<div class="td-gold"><b class="td-l">Qué haría</b><ol>
-<li>Una automatización gratis de Shopify (Shopify Messaging, que viene con tu plan): cuando alguien compra nutrición y pasan 45 días sin una nueva compra, le llega un correo.</li>
-<li>El correo muestra el mismo producto que compró, con foto y botón "Comprar de nuevo" que lo deja en el carro.</li>
-<li>Solo a clientes que aceptaron recibir correos.</li>
-<li>A los 60 días mido cuántos volvieron, contra el 26% de hoy.</li>
-</ol></div></div>
-<div class="td-meta"><span><b>Quién:</b> yo lo armo; tú apruebas el texto del correo</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 1 día</span><span><b>Se gana:</b> si vuelve 1 de cada 10 de los 663 que compraron una vez, ~66 pedidos y ~$2,7M al año <i class="td-ej">estimación mía</i></span></div>
-<p class="td-tr">Tendencia: la venta a clientes que repiten es la que más crece en 2026 (estudio de comercio online Q1-2026).</p>
-</div></div>
-
-
-<div class="td-t"><div class="td-n">2</div><div>
-<h3>Códigos de barras para aparecer en Google</h3>
-<div class="td-k">
-<div><b class="td-l">Pasa esto</b>1.868 de tus 1.873 productos están publicados en Google, pero 1.314 (70%) no tienen código de barras. Sin ese código, Google no puede reconocer el producto, lo muestra menos en Google Shopping y en sus respuestas con IA, y no te pone al lado de otras tiendas que venden lo mismo.</div>
-<div class="td-gold"><b class="td-l">Qué haría</b><ol>
-<li>Partir por los 100 productos que más venden.</li>
-<li>Sacar el código de barras de las listas de precios de cada proveedor y cargarlo en cada variante.</li>
-<li>Revisar en Merchant Center los productos rechazados y corregirlos.</li>
-</ol></div></div>
-<div class="td-meta"><span><b>Quién:</b> tú me pasas las listas de proveedores con código de barras; yo los cargo. Merchant Center lo revisas tú o me das acceso</span><span><b>Costo:</b> $0</span><span><b>Tiempo:</b> 2 días los primeros 100</span><span><b>Se gana:</b> más visitas gratis desde Google sin pagar anuncios</span></div>
-<p class="td-tr">Tendencia: Google arma sus respuestas de compra con IA usando los datos de Merchant Center (Google, 2026).</p>
-</div></div>
-
-<div class="td-t"><div class="td-n">3</div><div>
-<h3>Fichas que la IA pueda recomendar</h3>
-<p style="color:#D9A711;font-weight:600">✔ Hecho</p>
-</div></div>
-
-
-</div></div>
-
-<div class="td-section td-gray"><div class="td-wrap">
-<h2 class="td-sec">Deporvillage y Bike24: qué copiar y qué no</h2>
-<p class="td-sub">Revisados el 10-dic-2026 en computador y celular. Deporvillage es referente de ventas; Bike24 es lo que A Rueda quiere ser: de todo, bien exhibido y al día.</p>
-
-<div class="td-t"><div class="td-n">A</div><div>
-<h3>Tabla nutricional por porción en la ficha</h3>
-<div class="td-k">
-<div><b class="td-l">Qué hacen</b>Bike24 muestra en cada gel una tabla con carbohidratos, sodio, cafeína y calorías por sobre, y vende 1, 6 o 24 unidades como opciones de la misma ficha, cada una con su precio. Deporvillage lo deja en el texto y se lee peor.</div>
-<div class="td-gold"><b class="td-l">En A Rueda</b><ol><li>Hecho: 77 fichas de nutrición con su tabla en texto, sacada de la etiqueta o de la web oficial de la marca. Sin tabla por falta de dato oficial: Recovery nocturno 226ERS y Santa Madre Unusual Fuel.</li><li>Unidad y caja como opciones de una misma ficha, donde la marca lo vende así.</li></ol></div></div>
-<div class="td-meta"><span><b>Tabla: hecha · Unidad y caja: pendiente</b></span><span><b>Costo:</b> $0</span></div>
-</div></div>
-
-<div class="td-t"><div class="td-n">B</div><div>
-<h3>Estrellas en la tarjeta y en la ficha</h3>
-<p style="color:#D9A711;font-weight:600">✔ Ya existe</p>
-</div></div>
-
-<div class="td-t"><div class="td-n">C</div><div>
-<h3>Buscador que sugiere mientras escribes</h3>
-<p style="color:#D9A711;font-weight:600">✔ Ya existe</p>
-</div></div>
-
-<div class="td-t"><div class="td-n">D</div><div>
-<h3>Productos que se llevan juntos</h3>
-<div class="td-k">
-<div><b class="td-l">Qué hacen</b>Deporvillage muestra "otros también compraron" en la ficha. Bike24 muestra la misma marca y la misma línea.</div>
-<div class="td-gold"><b class="td-l">En A Rueda</b><ol><li>Gel con electrolitos, casco con anteojos: sube el ticket.</li><li>Se eligen a mano en Search &amp; Discovery y el tema los muestra en la ficha.</li></ol></div></div>
-<div class="td-meta"><span><b>Va</b></span><span><b>Costo:</b> $0</span></div>
-</div></div>
-
-<div class="td-t"><div class="td-n">E</div><div>
-<h3>"¿Dudas? Escríbenos" junto al botón de compra</h3>
-<p style="color:#D9A711;font-weight:600">✔ Ya existe</p>
-</div></div>
-
-
-</div></div>
-
-<div class="td-section"><div class="td-wrap">
-<h2 class="td-sec">Fuentes</h2>
-<ul class="td-src">
-<li>Shopify, "AI search insights", 2026 · "Online shopping trends", 2026</li>
-<li>Baymard Institute: checkout (2025), abandono de carro (act. 2026), ficha de producto (2025-2026), buscador (2026), IA en ecommerce (oct-2026)</li>
-<li>Klaviyo, "Q1 commerce trends", 2026</li>
-<li>Adobe, temporada de fiestas 2025 (ene-2026)</li>
-<li>Forrester, "Predictions 2026: digital commerce" (2025) · pago en cuotas (2025)</li>
-<li>eMarketer: IA en compras 2026 · comercio en redes 2026</li>
-<li>Google, soporte de Merchant Center, 2026 · Yotpo, 2025</li>
-<li>McKinsey, "State of the consumer", 2025 · Deloitte 2026 citado por Shopify</li>
-<li>PowerReviews, 2025 · PwC, fiestas 2025 · Kantar, 2026 · eBay, 2025</li>
-<li>Meta / WhatsApp Business: Conversations 2025 y Meta Business Agent, 2026</li>
-</ul>
-</div></div>
-
-</div></section>
-
-<section class="next"><div class="wrap">
- <h2>Para avanzar</h2>
- <ol>
-  <li>¿Aplicamos el orden de 9 bloques del home nuevo?</li>
-  <li>¿Cambiamos Upgrade a la colección por tipo de producto ordenada por precio, sin más vendidos?</li>
-  <li>Esenciales queda en el tema de prueba hasta que haya stock de running.</li>
- </ol>
- <details><summary>Fuentes</summary><ul>
-  <li>Ventas, sesiones, conversión por página de entrada, dispositivo y origen, búsquedas internas: Shopify Analytics y Admin API, 9-dic-2025 a 8-dic-2026.</li>
-  <li>Antes: captura del 8-dic y respaldo de secciones del tema. Ahora: capturas de arueda.cl, 11-dic-2026.</li>
-  <li>Referentes: rapha.cc, canyon.com, sigmasports.com, greenglass.cl, maap.cc; Baymard Institute y Nielsen Norman Group (NN/g).</li>
- </ul></details>
-</div></section>
-
-<script>
-(function(){
- // Escala las maquetas de 1280 px al ancho disponible
- var boxes=[].slice.call(document.querySelectorAll('.scale-box'));
- function fit(){boxes.forEach(function(b){var i=b.firstElementChild;var s=b.clientWidth/1280;i.style.transform='scale('+s+')';b.style.height=Math.ceil(i.offsetHeight*s)+'px';});}
- window.addEventListener('resize',fit);window.addEventListener('load',fit);
- if(window.ResizeObserver){var ro=new ResizeObserver(fit);boxes.forEach(function(b){ro.observe(b.firstElementChild);ro.observe(b);});}
- if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
- fit();
- // Vista limpia
- var t=document.getElementById('cleanToggle');
- if(t)t.addEventListener('change',function(){document.getElementById('mockArea').classList.toggle('clean',t.checked);});
- // Megamenú: cambiar panel por deporte
- var nav=document.getElementById('mmNav');
- if(nav)nav.querySelectorAll('a[data-p]').forEach(function(a){
-  a.addEventListener('mouseenter',function(){
-   nav.querySelectorAll('a[data-p]').forEach(function(x){x.classList.toggle('on',x===a);});
-   document.querySelectorAll('.mm-panel').forEach(function(p){p.classList.toggle('on',p.dataset.panel===a.dataset.p);});
-  });
- });
- // Megamenú: la tarjeta cambia según el link
- document.querySelectorAll('.mm-panel').forEach(function(p){
-  var f=p.querySelector('.mm-f');var im=f.querySelector('.im');
-  p.querySelectorAll('.mm-l').forEach(function(l){
-   new Image().src=l.dataset.i;
-   l.addEventListener('mouseenter',function(){
-    p.querySelectorAll('.mm-l').forEach(function(x){x.classList.toggle('on',x===l);});
-    im.style.backgroundImage="url('"+l.dataset.i+"')";
-    im.classList.toggle('contain',!!l.dataset.c);
-    f.querySelector('b').textContent=l.dataset.t;
-    f.querySelector('p').textContent=l.dataset.s;
-   });
-  });
- });
-})();
-</script>
 </body>
 </html>
