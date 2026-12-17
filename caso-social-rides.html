@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plataforma de social rides · Caso de negocio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14161A;--mut:#5C6370;--line:#E6E8EC;--bg:#F7F7F5;--card:#fff;--acc:#E4572E;--acc2:#1F7A5A;--warn:#B54708}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+.w{max-width:880px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:56px 0 44px}
+.kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#F4A28A;font-weight:600}
+h1{font-size:40px;line-height:1.1;font-weight:800;margin:10px 0 14px;letter-spacing:-.02em}
+header p{color:#C9CDD4;font-size:17px;max-width:640px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-top:12px;padding-bottom:12px}
+nav a{font-size:13px;font-weight:600;color:var(--mut);text-decoration:none}
+nav a:hover{color:var(--acc)}
+section{padding:44px 0 8px}
+h2{font-size:26px;font-weight:800;letter-spacing:-.01em;margin-bottom:6px}
+h2 small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-bottom:6px}
+.lead{color:var(--mut);margin-bottom:20px;max-width:700px}
+h3{font-size:17px;font-weight:700;margin:22px 0 8px}
+p+p{margin-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px}
+.verdict{background:#fff;border-left:5px solid var(--acc);border-radius:12px;padding:22px 24px;margin-top:-26px;position:relative;box-shadow:0 8px 28px rgba(20,22,26,.08)}
+.verdict b.t{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.verdict p{font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat .n{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.stat .l{font-size:14px;color:var(--mut);margin-top:4px}
+.stat .s{font-size:11px;color:#8A919C;margin-top:8px}
+ul.clean{list-style:none}
+ul.clean li{padding:9px 0 9px 22px;position:relative;border-bottom:1px solid var(--line)}
+ul.clean li:last-child{border-bottom:0}
+ul.clean li:before{content:"";position:absolute;left:4px;top:18px;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+ol.num{padding-left:22px}
+ol.num li{margin:8px 0;padding-left:4px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#FDECE6;color:var(--acc);margin-bottom:8px}
+.tag.g{background:#E3F2EC;color:var(--acc2)}
+.tag.y{background:#FEF0E1;color:var(--warn)}
+.est{font-size:12px;color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{background:#F1F2F4;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+tr.tot td{font-weight:800;background:#FAFAF8}
+tr.res td{font-weight:800}
+.pos{color:var(--acc2)}.neg{color:#B42318}
+.tw{overflow-x:auto;margin:8px 0 6px}
+.comp{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.comp:last-child{border-bottom:0}
+.comp b{font-size:15px}
+.comp span{color:var(--mut);font-size:15px}
+.money{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.money:last-child{border-bottom:0}
+.money .i{width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.money b{display:block;font-size:16px}
+.money span{color:var(--mut);font-size:15px}
+.money em{font-style:normal;font-weight:700;color:var(--acc2);font-size:14px}
+.names{display:flex;flex-wrap:wrap;gap:10px}
+.names div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.names b{font-size:18px;display:block}
+.names span{font-size:13px;color:var(--mut)}
+.src{font-size:13px;color:var(--mut)}
+.src a{color:var(--mut)}
+.src li{margin:5px 0}
+footer{padding:40px 0 60px;color:#8A919C;font-size:13px}
+@media(max-width:700px){
+ h1{font-size:30px}
+ h2{font-size:22px}
+ .grid,.grid3{grid-template-columns:1fr}
+ .comp{grid-template-columns:1fr}
+ header{padding:40px 0 40px}
+ .stat .n{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+<div class="kick">Caso de negocio · 16 de diciembre de 2026</div>
+<h1>Una plataforma para encontrar, organizar y cobrar social rides</h1>
+<p>Un solo lugar donde el ciclista encuentra salidas y carreras cerca, y donde marcas, clubes, tiendas e influencers inscriben, ordenan y cobran.</p>
+</div></header>
+
+<div class="w">
+<div class="verdict">
+<b class="t">Mi veredicto en corto</b>
+<p>Vale la pena probarla, pero no como “calendario de social rides”: un calendario es fácil de copiar y Strava lanzó uno gratis en julio de 2026. El negocio está en ser <b>la herramienta con la que el organizador inscribe, ordena y cobra</b>, y en lo que las <b>marcas</b> pagan por llegar a esa comunidad. Solo con ciclismo en Chile es un negocio chico pero rentable. Para que crezca tiene que sumar running, trail y triatlón, o salir a Latinoamérica. <b>No partiría con una app</b>: primero 30 días de validación casi sin costo.</p>
+</div>
+</div>
+
+<nav><div class="w">
+<a href="#datos">Datos</a><a href="#mercado">Mercado</a><a href="#competencia">Competencia</a><a href="#producto">Producto</a><a href="#plata">Cómo gana plata</a><a href="#caso">Números</a><a href="#marketing">Marketing</a><a href="#opinion">Mi opinión</a><a href="#nombres">Nombres</a><a href="#pasos">Próximos pasos</a>
+</div></nav>
+
+<div class="w">
+
+<section id="datos">
+<h2><small>1 · Lo que dicen los datos</small>La tendencia es real</h2>
+<p class="lead">La gente entrena cada vez más en grupo, y eso se ve en Strava, en las ventas y en las calles de Santiago.</p>
+<div class="grid3">
+<div class="stat"><div class="n">2,8×</div><div class="l">crecieron los clubes de ciclismo en Strava en un año</div><div class="s">Strava Year in Sport 2025</div></div>
+<div class="stat"><div class="n">1,5×</div><div class="l">crecieron los eventos organizados por clubes</div><div class="s">Strava Year in Sport 2025</div></div>
+<div class="stat"><div class="n">+63%</div><div class="l">ventas de ciclismo de ruta en Decathlon Chile, que por primera vez superó al MTB</div><div class="s">Emol, junio 2025</div></div>
+<div class="stat"><div class="n">12 mil</div><div class="l">ciclistas en el Desafío Gran Santiago (abril 2026)</div><div class="s">The Clinic</div></div>
+<div class="stat"><div class="n">19%</div><div class="l">de quienes hacen deporte en Chile practican ciclismo; es la 3ª disciplina</div><div class="s">24horas (no identifica la encuesta)</div></div>
+<div class="stat"><div class="n">187</div><div class="l">clubes de running registrados en Easy Run, en beta y solo en Chile</div><div class="s">easyrun.lat, revisado hoy</div></div>
+</div>
+
+<h3>Dos modelos que ya existen y sirven de referencia</h3>
+<div class="card">
+<span class="tag">Running · Chile</span>
+<p><b>Easy Run</b> es un directorio de clubes y calendario de eventos de running, gratis para corredores y clubes. Tiene 63 eventos próximos y 476 realizados. Muchos dicen “agregado por el equipo”: <b>resolvieron el arranque cargando ellos mismos los eventos</b>, no esperando que los organizadores llegaran solos. Hoy no se ve cómo gana plata.</p>
+</div>
+<div class="card">
+<span class="tag g">Ciclismo · Europa</span>
+<p><b>grouprides.cc</b> (Alemania) es esta misma idea en ciclismo. Tiene perfiles verificados de marcas como Specialized, Canyon, Rapha, SRAM y Orbea. Cada salida muestra formato, ritmo en km/h, distancia, nivel y cupos. Usa un deslinde estándar en que la plataforma se declara intermediaria y no organizadora, y vende avisos de marcas. <b>Prueba que el modelo con marcas funciona.</b></p>
+</div>
+</section>
+
+<section id="mercado">
+<h2><small>2 · Tamaño del mercado</small>¿Cuánta gente y cuánta plata hay?</h2>
+<p class="lead">No hay una cifra oficial de cuántos ciclistas deportivos hay en Chile. Esta es una estimación por capas. Lo que <span class="est">me estimé yo</span> va marcado.</p>
+
+<h3>Capa 1 · Personas</h3>
+<ul class="clean">
+<li>Chile tiene unos 20 millones de habitantes. Si el 58% de los adultos hace ejercicio (24horas), son cerca de 9 millones.</li>
+<li>Con un 19% que practica ciclismo, son <b>unos 1,7 millones que andan en bici como deporte</b>, en sentido amplio.</li>
+<li>El núcleo que sale en grupo a hacer ruta, gravel o MTB lo estimo entre <b>150 y 300 mil personas</b>. <span class="est">Estimación mía</span>; la encuesta Deportímetro (2026) da 7% de popularidad al ciclismo de ruta.</li>
+</ul>
+
+<h3>Capa 2 · Organizadores, los que usan la herramienta</h3>
+<ul class="clean">
+<li>Son tiendas, marcas e importadores, clubes, cafés, entrenadores e influencers.</li>
+<li>Estimo entre <b>300 y 600 organizadores activos</b> en ciclismo y triatlón en Chile. <span class="est">Estimación mía</span>; como referencia, Easy Run tiene 187 clubes solo de running, y está en beta.</li>
+</ul>
+
+<h3>Capa 3 · Plata en juego al año, en Chile (ciclismo + triatlón)</h3>
+<ul class="clean">
+<li><b>Inscripciones pagadas.</b> Calculo 150 a 250 eventos pagados al año (gravel, MTB, fondos, desafíos), con 300 inscritos promedio a $35.000. Eso da <b>$1.600 a $2.600 millones en inscripciones</b>. Con una comisión de 6%, el pozo total es de $95 a $160 millones. <span class="est">Estimación mía</span></li>
+<li><b>Marcas.</b> Calculo 15 a 25 marcas e importadores, cada uno con $3 a $6 millones al año para comunidad y eventos. Eso da <b>$45 a $150 millones</b>. <span class="est">Estimación mía</span></li>
+<li><b>Herramienta para organizadores.</b> Si el 30% de 300 organizadores paga $15.000 al mes, son unos <b>$16 millones</b>.</li>
+<li><b>Servicios</b> (fotógrafos, catering, autos de apoyo, seguro): la plataforma se queda con un 10 a 15% de lo que se contrata a través de ella.</li>
+</ul>
+<div class="card" style="margin-top:14px">
+<b>Conclusión del mercado.</b> El techo realista en Chile, solo ciclismo y triatlón, es de <b>$150 a $300 millones de ingresos al año</b>, unos US$160 a 320 mil. Es un buen negocio propio, pero no alcanza para levantar capital. Para que sea grande hay dos caminos: sumar running y trail (más gente, pero ahí ya está Easy Run, gratis) o salir a Colombia, México y Argentina. Para esos países no encontré cifras confiables; habría que estudiarlos aparte.
+</div>
+</section>
+
+<section id="competencia">
+<h2><small>3 · Competencia</small>¿Quién resuelve esto hoy?</h2>
+<p class="lead">El competidor más fuerte no es una app: es la combinación gratis que todos ya usan.</p>
+<div class="card">
+<div class="comp"><b>Instagram + WhatsApp + Google Forms + transferencia</b><span>Es el verdadero competidor: gratis y conocido. Su costo es la lista a mano, el deslinde que nadie firma, los cupos que no se respetan, revisar comprobantes de transferencia y el caos el día de la salida. <b>Ese dolor es la oportunidad.</b></span></div>
+<div class="comp"><b>Strava (clubes y pestaña Eventos)</b><span>Es gratis y permite ruta, ritmos y tope de inscritos. Desde julio de 2026 muestra salidas y carreras cerca de cada usuario. No cobra, no hace firmar deslinde y no guarda los datos del inscrito, como el RUT o el contacto de emergencia. Es la mayor amenaza para el calendario.</span></div>
+<div class="comp"><b>Welcu, Ticketplus y similares</b><span>Ya cobran inscripciones de carreras de ciclismo en Chile (Saga Gravel Race, Femme Challenge y hasta un “anti social ride”). El cargo visto en un caso es de un 9% sobre el precio base. No ayudan a descubrir eventos ni están hechos para deporte.</span></div>
+<div class="comp"><b>Easy Run</b><span>Es lo mismo en running, gratis. Puede sumar ciclismo cuando quiera: es un riesgo y a la vez la prueba de que hay demanda.</span></div>
+<div class="comp"><b>grouprides.cc</b><span>Opera en Europa. Es la referencia de producto y del modelo con marcas; hoy no compite en Chile.</span></div>
+<div class="comp"><b>Luma</b><span>Sirve para eventos gratis con inscripción y algunos social runs de Santiago ya la usan. Es genérica y no tiene nada de deporte.</span></div>
+</div>
+<p><b>El espacio libre:</b> nadie junta en un solo lugar descubrir, inscribir con deslinde, poner cupos y cobrar, en español, con RUT, contacto de emergencia, Webpay o Mercado Pago y recordatorios por WhatsApp, y además muestra el estándar de cada salida.</p>
+</section>
+
+<section id="producto">
+<h2><small>4 · Producto</small>Qué tendría la plataforma</h2>
+<div class="grid">
+<div class="card">
+<span class="tag">Para el ciclista</span>
+<ul class="clean">
+<li>Mapa y calendario de salidas cerca, filtrados por día, nivel y disciplina.</li>
+<li>Una ficha por salida con el organizador, la distancia y el desnivel. También muestra el ritmo en km/h y si la salida espera o no a los que se quedan.</li>
+<li>Indica el nivel (A, B o C) y la disciplina: ruta, gravel o MTB.</li>
+<li><b>Estándar de la salida:</b> auto de apoyo, hidratación y nutrición, control de tránsito, mecánico, seguro y fotógrafo.</li>
+<li>Inscripción en un minuto con perfil guardado (RUT, contacto de emergencia).</li>
+<li>Recordatorio por WhatsApp y fotos después de la salida.</li>
+</ul>
+</div>
+<div class="card">
+<span class="tag g">Para el organizador</span>
+<ul class="clean">
+<li>Página del evento lista para compartir por Instagram.</li>
+<li>Inscripción con deslinde aceptado digitalmente, con fecha y hora.</li>
+<li>Cupos y lista de espera automática.</li>
+<li>Cobro con Webpay o Mercado Pago; la plata va directo a su cuenta.</li>
+<li>Lista de inscritos descargable y check-in el día de la salida.</li>
+<li>Mensajes a los inscritos e historial de quiénes vuelven.</li>
+<li>Estadísticas para mostrarle a sus sponsors.</li>
+</ul>
+</div>
+</div>
+<div class="card">
+<b>¿App o web?</b> Recomiendo <b>web primero</b>, que se pueda guardar en el celular como si fuera app.
+<ul class="clean" style="margin-top:8px">
+<li>Las salidas se comparten por link en Instagram y WhatsApp, y nadie baja una app para inscribirse a una salida.</li>
+<li>Google trae gente que busca “social ride sábado Santiago”.</li>
+<li>Es más barata y más rápida de hacer.</li>
+</ul>
+<p>La app viene después, cuando haya uso semanal (check-in, notificaciones). Easy Run y grouprides.cc partieron como web.</p>
+</div>
+<div class="card">
+<b>Ojo con el “estándar”.</b> Si la plataforma certifica que una salida tiene control de tránsito y no lo tiene, el problema cae sobre la plataforma. Por eso tiene que mostrarse como <b>“declarado por el organizador”</b>, y el sello “verificado” solo después de revisar.
+</div>
+</section>
+
+<section id="plata">
+<h2><small>5 · Cómo gana plata</small>Nueve fuentes, en el orden en que llegan</h2>
+<div class="card">
+<div class="money"><div class="i">1</div><div><b>Marcas: perfil verificado y salidas destacadas</b><span>Incluye aparecer en el “panorama del finde”, la newsletter semanal y un reporte de asistentes. Es la plata más rápida, porque las marcas ya gastan en social rides.</span> <em>$250.000 a $500.000 al mes por marca</em></div></div>
+<div class="money"><div class="i">2</div><div><b>Comisión por inscripción pagada</b><span>La paga el inscrito, igual que en Welcu, y solo en eventos pagados.</span> <em>5 a 7% de cada inscripción</em></div></div>
+<div class="money"><div class="i">3</div><div><b>Plan Pro para organizadores</b><span>El plan básico es gratis siempre. El Pro suma lista de espera, mensajes masivos, check-in, estadísticas y página con su marca.</span> <em>$14.990 a $24.990 al mes</em></div></div>
+<div class="money"><div class="i">4</div><div><b>Red de proveedores</b><span>Fotógrafos, catering e hidratación, autos de apoyo y mecánicos, productoras, permisos y control de tránsito, y ambulancia.</span> <em>10 a 15% de lo contratado, o una cuota mensual por aparecer</em></div></div>
+<div class="money"><div class="i">5</div><div><b>Seguro por salida</b><span>Seguro de accidentes que se agrega al inscribirse, en alianza con una aseguradora. Mutual de Seguros ya regala este seguro en algunas corridas, así que hay interés del rubro.</span> <em>Comisión por cada seguro de $1.000 a $2.000</em></div></div>
+<div class="money"><div class="i">6</div><div><b>Venta de fotos</b><span>El inscrito compra sus fotos de la salida, y se reparte con el fotógrafo.</span></div></div>
+<div class="money"><div class="i">7</div><div><b>Sampling y kits</b><span>Marcas de nutrición y equipamiento pagan por entregar producto en las salidas.</span></div></div>
+<div class="money"><div class="i">8</div><div><b>Datos para marcas, sin datos personales</b><span>Qué rutas, qué niveles, qué días y qué comunas.</span></div></div>
+<div class="money"><div class="i">9</div><div><b>Afiliación con tiendas</b><span>Comisión por ventas que salen desde una salida o una ficha.</span></div></div>
+</div>
+</section>
+
+<section id="caso">
+<h2><small>6 · Números</small>Caso de negocio a 3 años (Chile)</h2>
+<p class="lead">El escenario base es solo ciclismo y triatlón los primeros dos años, y en el año 3 se suma running y trail, o un segundo país. Todo en pesos chilenos. <span class="est">Supuestos míos, para ajustar con conversaciones reales.</span></p>
+<div class="tw"><table>
+<tr><th></th><th>Año 1 (2027)</th><th>Año 2</th><th>Año 3</th></tr>
+<tr><td>Organizadores activos</td><td>120</td><td>300</td><td>600</td></tr>
+<tr><td>Inscripciones totales</td><td>30.000</td><td>100.000</td><td>220.000</td></tr>
+<tr><td>Inscripciones pagadas</td><td>4.500</td><td>15.000</td><td>35.000</td></tr>
+<tr><td>Comisión 6%</td><td>$8,1 M</td><td>$31,5 M</td><td>$73 M</td></tr>
+<tr><td>Marcas</td><td>$10,8 M</td><td>$42 M</td><td>$80 M</td></tr>
+<tr><td>Plan Pro</td><td>$2,4 M</td><td>$16,8 M</td><td>$36 M</td></tr>
+<tr><td>Proveedores, seguro, fotos</td><td>$2 M</td><td>$10 M</td><td>$25 M</td></tr>
+<tr class="tot"><td>Ingresos</td><td>$23 M</td><td>$100 M</td><td>$214 M</td></tr>
+<tr><td>Construcción (una vez)</td><td>$12 M</td><td>–</td><td>–</td></tr>
+<tr><td>Equipo</td><td>$9,6 M</td><td>$36 M</td><td>$72 M</td></tr>
+<tr><td>Tecnología y pasarela de pago</td><td>$2,4 M</td><td>$6 M</td><td>$12 M</td></tr>
+<tr><td>Marketing y contenido</td><td>$6 M</td><td>$12 M</td><td>$24 M</td></tr>
+<tr class="tot"><td>Costos</td><td>$30 M</td><td>$54 M</td><td>$108 M</td></tr>
+<tr class="res"><td>Resultado</td><td class="neg">–$7 M</td><td class="pos">+$46 M</td><td class="pos">+$106 M</td></tr>
+</table></div>
+<p class="src">Detalle de los supuestos:</p>
+<ul class="src">
+<li>Inscripción pagada promedio de $30.000 el año 1 y $35.000 desde el año 2.</li>
+<li>Marcas: 4 pagando 9 meses a $300.000 el año 1; desde el año 2, a $350.000 al mes (10 marcas el año 2 y unas 19 el año 3).</li>
+<li>Plan Pro a $19.990 al mes.</li>
+<li>Equipo: el año 1, una persona a medio tiempo; el año 2, dos personas; el año 3, cuatro.</li>
+</ul>
+<div class="card" style="margin-top:14px">
+<b>Escenario conservador</b>, con la mitad de los ingresos y los mismos costos: el año 1 pierde unos $18 millones y el año 2 queda cerca de cero (–$4 millones). <b>Lo que define el resultado son las marcas:</b> con 10 marcas pagando, el negocio se paga solo, aunque las inscripciones pagadas crezcan lento.
+</div>
+</section>
+
+<section id="marketing">
+<h2><small>7 · Marketing</small>Cómo arrancar sin salidas y sin usuarios</h2>
+<p class="lead">El problema clásico es el huevo y la gallina: sin salidas no llegan ciclistas, y sin ciclistas nadie publica. Se resuelve con trabajo, igual que Easy Run: cargando las salidas a mano al principio.</p>
+<div class="card">
+<span class="tag">Fase 0 · 30 días · casi gratis</span>
+<ol class="num">
+<li>Hacer una página simple y una cuenta de Instagram.</li>
+<li>Cargar a mano todas las salidas de Santiago de enero.</li>
+<li>Usar un formulario de inscripción con deslinde (Tally o Google).</li>
+<li>Conversar con 20 organizadores y 10 marcas: ¿qué les duele hoy y cuánto pagarían?</li>
+</ol>
+</div>
+<div class="card">
+<span class="tag g">Fase 1 · meses 2 a 4</span>
+<ol class="num">
+<li>Lanzar la web con inscripción, deslinde, cupos y lista.</li>
+<li>Sumar 10 organizadores ancla (tiendas, marcas, clubes y cafés), gratis para ellos.</li>
+</ol>
+</div>
+<div class="card">
+<span class="tag y">Fase 2 · meses 4 a 8</span>
+<ol class="num">
+<li>Activar el cobro de inscripciones.</li>
+<li>Tener las primeras 3 a 5 marcas pagando.</li>
+<li>Armar la red de fotógrafos.</li>
+</ol>
+</div>
+<h3>Canales</h3>
+<ul class="clean">
+<li><b>“El panorama del finde”</b>: una lista semanal en Instagram de todas las salidas, que la gente comparte sola.</li>
+<li><b>Un fotógrafo de la plataforma en las salidas grandes</b>: la gente se etiqueta y ese contenido es gratis.</li>
+<li>Alianzas con cafés como punto de partida y llegada.</li>
+<li>Influencers de ciclismo como organizadores, no como avisos pagados.</li>
+<li>Un club propio en Strava, para estar donde ya están los ciclistas.</li>
+<li>Google local, con búsquedas tipo “salida en grupo sábado Santiago”.</li>
+</ul>
+<p><b>Métricas que importan:</b> inscripciones por semana, y el porcentaje de organizadores que vuelven a publicar.</p>
+</section>
+
+<section id="opinion">
+<h2><small>8 · Mi opinión, siendo crítico</small>Lo que me preocupa y lo que haría</h2>
+<div class="card">
+<span class="tag y">Lo que me preocupa</span>
+<ol class="num">
+<li><b>El calendario no es negocio.</b> Strava lo da gratis desde julio y Easy Run también. Si el valor es solo “encontrar salidas”, nadie paga.</li>
+<li><b>Las social rides son gratis por definición.</b> Sin cobro no hay comisión. La plata está en las carreras pagadas, donde ya está Welcu, y en las marcas.</li>
+<li><b>El deslinde no protege de todo.</b> En Chile no vale eximirse por adelantado de responsabilidad por dolo o culpa grave (Código Civil), y la Ley del Consumidor limita las cláusulas que liberan al proveedor. El deslinde sirve como consentimiento informado y para ordenar la salida, no como escudo. Hay que revisarlo con un abogado, igual que el rol de la plataforma como intermediaria.</li>
+<li><b>Es un mercado chico si es solo ciclismo en Chile.</b> El techo es de $150 a $300 millones al año.</li>
+<li><b>Hay conflicto de marca con A Rueda.</b> Si la plataforma se ve como “de A Rueda”, otras tiendas y marcas no van a publicar sus salidas. Tiene que ser una marca separada y neutral.</li>
+<li><b>Es operación, no tecnología.</b> Hay que cargar eventos, venderles a las marcas y mover la comunidad. Sin una persona dedicada, se muere aunque la web esté perfecta.</li>
+</ol>
+</div>
+<div class="card">
+<span class="tag g">Lo que haría que funcione</span>
+<ol class="num" start="7">
+<li><b>Ser la herramienta del organizador.</b> Inscripción, deslinde, cupos, cobro y lista le ahorran trabajo real, y por eso vuelve.</li>
+<li><b>Cobrarles a las marcas desde temprano.</b> Ya gastan en esto y es lo que paga los costos.</li>
+<li><b>Sumar running, trail y triatlón desde el año 2.</b> Contra Easy Run, la diferencia sería que aquí se inscribe y se cobra.</li>
+<li><b>Aprovechar los contactos con marcas e importadores.</b> Es la ventaja más difícil de copiar.</li>
+</ol>
+</div>
+<div class="verdict" style="margin-top:6px">
+<b class="t">Recomendación</b>
+<p>No construir una app todavía. Primero 30 días con calendario cargado a mano e inscripción simple. Si <b>10 organizadores la usan</b> y <b>3 marcas dicen que pagarían</b>, se construye la web.</p>
+</div>
+</section>
+
+<section id="nombres">
+<h2><small>9 · Nombres</small>Para partir la conversación</h2>
+<p class="lead">No revisé la disponibilidad de dominio ni de marca. Si la idea es sumar running después, conviene un nombre que no sea solo de bici.</p>
+<h3>Solo ciclismo</h3>
+<div class="names">
+<div><b>Grupeta</b><span>Así se le dice a la salida en grupo</span></div>
+<div><b>Rodada</b><span>Simple, se entiende en toda Latinoamérica</span></div>
+<div><b>Social Pedal</b><span>Dice exactamente lo que es</span></div>
+<div><b>Cadencia</b><span>Término de ciclista, suena a marca</span></div>
+</div>
+<h3>Sirven también para running y triatlón</h3>
+<div class="names">
+<div><b>Salimos</b><span>Invita, funciona como pregunta</span></div>
+<div><b>Punto de Encuentro</b><span>El lugar donde parte toda salida</span></div>
+<div><b>Partida</b><span>Sirve para salidas y carreras</span></div>
+<div><b>Juntada</b><span>Cercano, muy chileno</span></div>
+<div><b>Endorfina</b><span>Lo que todos van a buscar</span></div>
+</div>
+</section>
+
+<section id="pasos">
+<h2><small>10 · Próximos pasos</small>Qué haría la próxima semana</h2>
+<div class="card">
+<ol class="num">
+<li>Hablar con 10 organizadores y 5 marcas o importadores: qué les duele, qué usan hoy y si pagarían $300.000 al mes por aparecer.</li>
+<li>Cargar a mano las salidas de enero en Santiago y publicarlas como “el panorama del finde”, para medir si la gente lo comparte.</li>
+<li>Pedirle a un abogado un deslinde tipo y el texto de la plataforma como intermediaria.</li>
+<li>Decidir si es solo ciclismo o multideporte, porque eso define el nombre.</li>
+</ol>
+</div>
+</section>
+
+<section>
+<h2><small>Fuentes</small>De dónde salen los datos</h2>
+<ul class="src">
+<li><a href="https://www.bikeradar.com/news/strava-year-in-sport-2025" target="_blank" rel="noopener">BikeRadar: Strava Year in Sport 2025</a>, sobre el crecimiento de clubes y eventos.</li>
+<li><a href="https://9to5mac.com/2026/07/09/strava-gets-an-events-tab-with-upcoming-races-group-runs-more/" target="_blank" rel="noopener">9to5Mac: Strava lanza la pestaña Eventos (julio 2026)</a></li>
+<li><a href="https://support.strava.com/hc/en-us/articles/216918607-Group-Events-for-Clubs" target="_blank" rel="noopener">Strava: eventos de club y tope de inscritos</a></li>
+<li><a href="https://www.emol.com/noticias/Economia/2025/06/08/1168563/ciclismo-en-ruta.html" target="_blank" rel="noopener">Emol: el ciclismo de ruta supera al MTB en Decathlon (junio 2025)</a></li>
+<li><a href="https://www.theclinic.cl/2026/04/19/orrego-tras-jornada-que-reunio-a-mas-de-12-mil-ciclistas-en-santiago-el-ciclismo-no-es-capricho-ni-lujo-es-una-necesidad/" target="_blank" rel="noopener">The Clinic: Desafío Gran Santiago con 12 mil ciclistas</a></li>
+<li><a href="https://www.24horas.cl/tendencias/bienestar/radiografia-del-deporte-en-chile-58-hace-ejercicio" target="_blank" rel="noopener">24horas: radiografía del deporte en Chile</a></li>
+<li><a href="https://easyrun.lat/" target="_blank" rel="noopener">Easy Run</a>, revisado el 16 de diciembre de 2026.</li>
+<li><a href="https://www.grouprides.cc/" target="_blank" rel="noopener">grouprides.cc</a></li>
+<li><a href="https://welcu.com/acrossandes/saga-gravel-race-2026" target="_blank" rel="noopener">Welcu: Saga Gravel Race 2026</a>, como ejemplo de inscripción pagada.</li>
+<li><a href="https://techcrunch.com/2019/11/14/backed-by-serena-williams-and-usain-bolt-lets-do-this-raises-15m-from-eqt" target="_blank" rel="noopener">TechCrunch: Let’s Do This</a>, un marketplace de carreras que cobra por inscripción y levantó US$60 millones en 2022.</li>
+<li><a href="https://www.corridamesdelmar.cl/BASES_CORRIDA_MES_DEL_MAR_2026.pdf" target="_blank" rel="noopener">Bases de la Corrida Mes del Mar 2026</a>, donde Mutual de Seguros regala el seguro de accidentes.</li>
+</ul>
+</section>
+
+</div>
+<footer><div class="w">Documento de trabajo. Las cifras marcadas como estimación son supuestos para validar, no datos.</div></footer>
+</body>
+</html>
