@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Maqueta · Plataforma de social rides</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14161A;--mut:#6B7280;--line:#E7E8EB;--bg:#EEF0F2;--acc:#E4572E;--acc2:#1F7A5A;--soft:#FFF1EC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:36px 24px 60px}
+.top{max-width:1500px;margin:0 auto 26px}
+.top h1{font-size:26px;font-weight:800}.top p{color:var(--mut);margin-top:4px;font-size:14px}
+.row{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;max-width:1500px;margin:0 auto 34px}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 8px 6px}
+.phone{width:340px;height:720px;background:#fff;border-radius:34px;border:9px solid #1d1f24;overflow:hidden;position:relative;box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.scr{height:100%;overflow:hidden;font-size:13px}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:17px;letter-spacing:-.02em}.logo span{color:var(--acc)}
+.btn{display:block;text-align:center;background:var(--acc);color:#fff;font-weight:700;border-radius:12px;padding:13px;font-size:14px}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.wa{background:#25D366}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 11px;font-size:12px;font-weight:600;margin:0 5px 6px 0;background:#fff}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pad{padding:14px 16px}
+h2{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+h3{font-size:15px;font-weight:800;margin:14px 0 8px}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:10px;background:#fff}
+.cimg{height:74px;background:linear-gradient(135deg,#2b2f36,#4b5563);position:relative}
+.cimg.b{background:linear-gradient(135deg,#1F7A5A,#5bb08e)}.cimg.c{background:linear-gradient(135deg,#E4572E,#f2a27f)}
+.tag{position:absolute;top:8px;left:8px;background:#fff;border-radius:999px;font-size:10.5px;font-weight:800;padding:3px 8px}
+.price{position:absolute;top:8px;right:8px;background:var(--ink);color:#fff;border-radius:999px;font-size:10.5px;font-weight:800;padding:3px 8px}
+.cb{padding:9px 11px}.cb b{display:block;font-size:13.5px}.cb small{color:var(--mut);font-size:11.5px}
+.meta{display:flex;gap:10px;margin-top:5px;font-size:11.5px;color:var(--ink);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.steps div{background:#F6F7F8;border-radius:12px;padding:10px 8px;font-size:11.5px;text-align:center}
+.steps b{display:block;font-size:18px;color:var(--acc)}
+.cta{background:var(--ink);color:#fff;border-radius:14px;padding:14px;margin-top:12px}
+.cta b{font-size:14px}.cta p{font-size:12px;color:#C9CDD4;margin:4px 0 10px}
+.map{height:190px;background:#E9EEF1;position:relative;overflow:hidden}
+.map:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(35deg,transparent 0 38px,#dfe5e9 38px 40px),repeating-linear-gradient(-55deg,transparent 0 52px,#dfe5e9 52px 55px)}
+.pin{position:absolute;width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--acc);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
+.grid4 div{background:#F6F7F8;border-radius:10px;padding:8px 4px;text-align:center}
+.grid4 b{display:block;font-size:14px}.grid4 small{font-size:10px;color:var(--mut)}
+.ok{display:flex;gap:6px;flex-wrap:wrap}
+.ok span{font-size:11px;font-weight:600;background:#E3F2EC;color:var(--acc2);border-radius:999px;padding:4px 9px}
+.ok span.no{background:#F3F4F6;color:#9CA3AF;text-decoration:line-through}
+.prog{height:7px;background:#EEF0F2;border-radius:9px;overflow:hidden;margin:6px 0 4px}.prog i{display:block;height:100%;width:60%;background:var(--acc)}
+.av{display:flex;align-items:center}.av i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;margin-right:-8px;background:#cbd2d9}
+.av i:nth-child(2){background:#a7b3bd}.av i:nth-child(3){background:#8d99a5}.av i:nth-child(4){background:#e8b4a2}
+.foot{position:absolute;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:12px}
+.foot .p b{font-size:16px;display:block}.foot .p small{color:var(--mut);font-size:11px}.foot .btn{flex:1}
+.f{margin-bottom:10px}.f label{display:block;font-size:11.5px;font-weight:700;margin-bottom:4px}
+.f div{border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;color:var(--mut);font-size:13px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:12px;background:#F6F7F8;border-radius:10px;padding:10px;margin:6px 0 10px}
+.chk i{flex:0 0 18px;height:18px;border-radius:5px;background:var(--acc);color:#fff;font-style:normal;font-size:12px;text-align:center;line-height:18px}
+.sum{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:12.5px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}.sum .t{font-weight:800;border-top:1px solid var(--line);margin-top:4px;padding-top:7px}
+.big{width:70px;height:70px;border-radius:50%;background:#E3F2EC;color:var(--acc2);font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:26px auto 14px}
+.tog{display:flex;justify-content:space-between;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;margin-bottom:10px;font-size:13px;font-weight:600}
+.sw{width:38px;height:22px;border-radius:20px;background:var(--acc2);position:relative}.sw:after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 12px}
+.kpi div{background:#F6F7F8;border-radius:10px;padding:9px 6px;text-align:center}.kpi b{display:block;font-size:18px}.kpi small{font-size:10px;color:var(--mut)}
+.li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.li .a{width:32px;height:32px;border-radius:50%;background:#cbd2d9;flex:0 0 32px}
+.li .n{flex:1}.li .n b{display:block;font-size:13px}.li .n small{color:var(--mut);font-size:11px}
+.ck{width:26px;height:26px;border-radius:8px;border:2px solid var(--line)}.ck.on{background:var(--acc2);border-color:var(--acc2)}
+.panor{background:var(--ink);color:#fff;padding:16px}
+.panor small{color:#F4A28A;font-weight:800;letter-spacing:.12em;font-size:10.5px}
+.day{font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:12px 0 6px}
+.mini{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.mini .h{font-weight:800;font-size:13px;width:44px}.mini .x{flex:1}.mini .x b{display:block;font-size:12.5px}.mini .x small{color:var(--mut);font-size:11px}
+.note{max-width:1500px;margin:0 auto;color:var(--mut);font-size:12.5px}
+.sec{max-width:1500px;margin:10px auto 14px;font-size:20px;font-weight:800}
+.desk{max-width:1240px;margin:0 auto 34px}
+.win{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.12);border:1px solid #d6d9de}
+.wbar{height:34px;background:#E6E8EB;display:flex;align-items:center;gap:7px;padding:0 14px}
+.wbar i{width:11px;height:11px;border-radius:50%;background:#c4c8ce}.wbar span{margin-left:14px;background:#fff;border-radius:7px;font-size:11.5px;color:var(--mut);padding:4px 14px;width:360px}
+.dnav{display:flex;align-items:center;justify-content:space-between;padding:16px 36px;border-bottom:1px solid var(--line)}
+.dnav nav{display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--mut)}
+.dhero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:44px 36px;align-items:center}
+.dhero h2{font-size:46px;line-height:1.05}
+.search{display:flex;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;margin-top:20px}
+.search div{flex:1;padding:12px 16px;border-right:1px solid var(--line);font-size:13px}.search div small{display:block;font-size:11px;color:var(--mut);font-weight:700}
+.search .btn{border-radius:0;padding:0 26px;display:flex;align-items:center}
+.dcards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:0 36px 36px}
+.dcards .cimg{height:110px}
+.dside{display:grid;grid-template-columns:220px 1fr}
+.dside aside{background:#F6F7F8;border-right:1px solid var(--line);padding:22px 16px;min-height:560px}
+.dside aside div{padding:9px 12px;border-radius:9px;font-size:13.5px;font-weight:600;color:var(--mut);margin-bottom:3px}
+.dside aside div.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.dmain{padding:26px 32px}
+.dkpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 22px}
+.dkpi div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}.dkpi b{display:block;font-size:26px}.dkpi small{color:var(--mut);font-size:12px}
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+table.t th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:9px 10px;border-bottom:1px solid var(--line);background:#FAFAFA}
+table.t td{padding:11px 10px;border-bottom:1px solid var(--line)}
+.pill{display:inline-block;border-radius:999px;font-size:11px;font-weight:700;padding:3px 9px}.pill.g{background:#E3F2EC;color:var(--acc2)}.pill.y{background:#FEF0E1;color:#B54708}.pill.d{background:#F3F4F6;color:var(--mut)}
+.mk{padding:50px 56px;background:var(--ink);color:#fff}
+.mk h2{font-size:42px;line-height:1.08;max-width:700px}.mk p{color:#C9CDD4;max-width:620px;margin-top:12px;font-size:16px}
+.mstats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.mstats div{background:rgba(255,255,255,.06);border-radius:12px;padding:16px}.mstats b{font-size:28px;display:block}.mstats small{color:#C9CDD4;font-size:12px}
+.fmt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:34px 56px}
+.fmt div{border:1px solid var(--line);border-radius:14px;padding:20px}.fmt b{font-size:16px;display:block;margin-bottom:6px}.fmt p{color:var(--mut);font-size:13.5px;line-height:1.5}
+.form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;padding:0 56px 40px;align-items:end}
+</style></head><body>
+
+<div class="top"><h1>Maqueta de la primera versión</h1><p>Ocho pantallas en celular y tres en computador. El nombre y los datos son de ejemplo.</p></div>
+<div class="sec">Celular · el ciclista</div>
+
+<div class="row">
+
+<div><div class="lbl">1 · Inicio</div><div class="phone"><div class="scr">
+<div class="bar"><div class="logo">Salimos<span>.</span></div><div class="chip" style="margin:0">Organizo salidas</div></div>
+<div class="pad">
+<h2>¿Salimos este finde?</h2><p style="color:var(--mut);margin:6px 0 12px">Todas las salidas en grupo de Santiago, en un solo lugar.</p>
+<div><span class="chip on">Este finde</span><span class="chip">Ruta</span><span class="chip">Gravel</span><span class="chip">MTB</span><span class="chip">Nivel B</span></div>
+<h3>Este finde</h3>
+<div class="card"><div class="cimg"><span class="tag">RUTA · NIVEL B</span><span class="price">GRATIS</span></div><div class="cb"><b>Salida de los sábados</b><small>Ciclo Club Santiago · Sáb 8:00</small><div class="meta"><span>62 km</span><span>800 m</span><span>28 km/h</span></div></div></div>
+<div class="card"><div class="cimg b"><span class="tag">GRAVEL · NIVEL A</span><span class="price">$15.000</span></div><div class="cb"><b>Gravel a Farellones</b><small>DeCero · Dom 7:30</small><div class="meta"><span>48 km</span><span>1.400 m</span><span>18 km/h</span></div></div></div>
+<h3>Cómo funciona</h3>
+<div class="steps"><div><b>1</b>Elige tu salida</div><div><b>2</b>Inscríbete en 1 minuto</div><div><b>3</b>Llega y pedalea</div></div>
+<div class="cta"><b>¿Organizas salidas?</b><p>Publica, inscribe y ordena tu salida en 5 minutos. Gratis.</p><span class="btn">Publicar mi salida</span></div>
+</div></div></div></div>
+
+<div><div class="lbl">2 · Explorar</div><div class="phone"><div class="scr">
+<div class="bar"><div class="logo">Explorar</div><div class="chip" style="margin:0">Lista ▾</div></div>
+<div style="padding:10px 16px 4px"><span class="chip on">Sáb 20</span><span class="chip">Dom 21</span><span class="chip">Ruta</span><span class="chip">Gratis</span><span class="chip">Las Condes</span></div>
+<div class="map"><i class="pin" style="top:40px;left:70px"></i><i class="pin" style="top:90px;left:190px;background:var(--acc2)"></i><i class="pin" style="top:120px;left:110px"></i><i class="pin" style="top:55px;left:260px;background:var(--ink)"></i></div>
+<div class="pad">
+<div style="font-weight:800;margin-bottom:8px">8 salidas este sábado</div>
+<div class="mini"><div class="h">7:00</div><div class="x"><b>Cookie Ride · San Cristóbal</b><small>The Good · Ruta · Nivel C · 25 km</small></div><span class="chip" style="margin:0">Gratis</span></div>
+<div class="mini"><div class="h">8:00</div><div class="x"><b>Salida de los sábados</b><small>Ciclo Club · Ruta · Nivel B · 62 km</small></div><span class="chip" style="margin:0">Gratis</span></div>
+<div class="mini"><div class="h">8:30</div><div class="x"><b>Fondo a Lo Barnechea</b><small>Bortec · Ruta · Nivel A · 90 km</small></div><span class="chip" style="margin:0">$10.000</span></div>
+<div class="mini"><div class="h">9:00</div><div class="x"><b>MTB Parque Mahuida</b><small>CyclingWolf · MTB · Nivel B · 22 km</small></div><span class="chip" style="margin:0">Gratis</span></div>
+</div></div></div></div>
+
+<div><div class="lbl">3 · Ficha de la salida</div><div class="phone"><div class="scr">
+<div class="cimg c" style="height:130px"><span class="tag">GRAVEL · NIVEL A</span></div>
+<div class="pad" style="padding-bottom:80px">
+<h2 style="font-size:19px">Gravel a Farellones</h2>
+<p style="color:var(--mut);margin-top:3px">Domingo 21 · 7:30 · DeCero</p>
+<div class="grid4"><div><b>48</b><small>km</small></div><div><b>1.400</b><small>m desnivel</small></div><div><b>18</b><small>km/h</small></div><div><b>No</b><small>espera</small></div></div>
+<div style="font-size:11.5px;font-weight:700;margin-bottom:6px">Incluye (lo declara el organizador)</div>
+<div class="ok"><span>Auto de apoyo</span><span>Hidratación</span><span>Fotógrafo</span><span class="no">Mecánico</span></div>
+<h3>Punto de encuentro</h3>
+<div class="map" style="height:84px;border-radius:12px"><i class="pin" style="top:22px;left:140px"></i></div>
+<p style="font-size:12px;margin-top:6px">Café en Av. Las Condes, con estacionamiento</p>
+<h3>Quiénes van</h3>
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="av"><i></i><i></i><i></i><i></i></div><small style="color:var(--mut)">18 de 30 cupos</small></div>
+<div class="prog"><i></i></div>
+<div style="display:flex;gap:6px;margin-top:10px"><span class="chip">Ruta en Strava</span><span class="chip">GPX</span><span class="chip">Compartir</span></div>
+</div>
+<div class="foot"><div class="p"><b>$15.000</b><small>+ cargo</small></div><span class="btn">Inscribirme</span></div>
+</div></div></div>
+
+<div><div class="lbl">4 · Inscripción</div><div class="phone"><div class="scr">
+<div class="bar"><div class="logo" style="font-size:15px">← Inscripción</div><small style="color:var(--mut)">1 de 2</small></div>
+<div class="pad">
+<p style="font-size:12px;color:var(--mut);margin-bottom:10px">Tus datos quedan guardados para la próxima.</p>
+<div class="f"><label>Nombre</label><div>Camila Rojas</div></div>
+<div class="f"><label>RUT</label><div>12.345.678-9</div></div>
+<div class="f"><label>Celular (para el recordatorio)</label><div>+56 9 ···· ····</div></div>
+<div class="f"><label>Contacto de emergencia</label><div>Nombre y teléfono</div></div>
+<div class="chk"><i>✓</i><span>Leí y acepto el <b>deslinde de responsabilidad</b> de esta salida.</span></div>
+<div class="sum"><div><span>Salida</span><span>$15.000</span></div><div><span>Cargo por servicio</span><span>$1.200</span></div><div class="t"><span>Total</span><span>$16.200</span></div></div>
+<span class="btn">Pagar con Mercado Pago</span>
+</div></div></div></div>
+
+<div><div class="lbl">5 · Confirmación</div><div class="phone"><div class="scr">
+<div class="pad" style="text-align:center">
+<div class="big">✓</div>
+<h2>¡Estás dentro!</h2>
+<p style="color:var(--mut);margin:6px 0 18px">Gravel a Farellones · Dom 21 · 7:30</p>
+<div class="sum" style="text-align:left"><div><span>Punto de encuentro</span><b>Av. Las Condes</b></div><div><span>Tu cupo</span><b>19 de 30</b></div><div><span>Recordatorio</span><b>Sáb 20, 20:00</b></div></div>
+<span class="btn wa" style="margin-bottom:8px">Recibir recordatorio por WhatsApp</span>
+<span class="btn ghost" style="margin-bottom:8px">Agregar al calendario</span>
+<span class="btn ghost">Invitar a un amigo</span>
+<p style="font-size:11.5px;color:var(--mut);margin-top:16px">Después de la salida te llegan las fotos.</p>
+</div></div></div></div>
+
+<div><div class="lbl">6 · Panorama del finde</div><div class="phone"><div class="scr">
+<div class="panor"><small>PANORAMA DEL FINDE · 20 Y 21 DIC</small><h2 style="margin-top:6px">14 salidas en Santiago</h2><p style="color:#C9CDD4;font-size:12px;margin-top:4px">Para compartir en Instagram y WhatsApp.</p></div>
+<div class="pad">
+<div class="day">Sábado 20</div>
+<div class="mini"><div class="h">7:00</div><div class="x"><b>Cookie Ride</b><small>The Good · Ruta · C</small></div></div>
+<div class="mini"><div class="h">8:00</div><div class="x"><b>Salida de los sábados</b><small>Ciclo Club · Ruta · B</small></div></div>
+<div class="mini"><div class="h">9:00</div><div class="x"><b>MTB Parque Mahuida</b><small>CyclingWolf · MTB · B</small></div></div>
+<div class="day">Domingo 21</div>
+<div class="mini"><div class="h">7:30</div><div class="x"><b>Gravel a Farellones</b><small>DeCero · Gravel · A</small></div></div>
+<div class="mini"><div class="h">8:00</div><div class="x"><b>Fondo de domingo</b><small>Copenhague · Ruta · B</small></div></div>
+<span class="btn" style="margin-top:14px">Compartir el panorama</span>
+</div></div></div></div>
+
+<div><div class="lbl">7 · Organizador: crear salida</div><div class="phone"><div class="scr">
+<div class="bar"><div class="logo" style="font-size:15px">Nueva salida</div><small style="color:var(--acc);font-weight:700">Publicar</small></div>
+<div class="pad">
+<div class="f"><label>Nombre</label><div>Salida de los sábados</div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="f"><label>Día y hora</label><div>Sáb · 8:00</div></div><div class="f"><label>Cupos</label><div>30</div></div></div>
+<div class="f"><label>Disciplina y nivel</label><div><span class="chip on" style="margin:0 4px 0 0">Ruta</span><span class="chip" style="margin:0">Nivel B</span></div></div>
+<div class="f"><label>Ruta</label><div>Pegar link de Strava o subir GPX</div></div>
+<div class="f"><label>Precio</label><div>Gratis</div></div>
+<div class="tog">Repetir cada semana <span class="sw"></span></div>
+<div class="tog">Pedir deslinde <span class="sw"></span></div>
+<div style="font-size:11.5px;font-weight:700;margin:4px 0 6px">Incluye</div>
+<div><span class="chip on">Auto de apoyo</span><span class="chip">Hidratación</span><span class="chip">Mecánico</span><span class="chip">Fotógrafo</span></div>
+</div></div></div></div>
+
+<div><div class="lbl">8 · Organizador: inscritos</div><div class="phone"><div class="scr">
+<div class="bar"><div class="logo" style="font-size:15px">Salida de los sábados</div><small style="color:var(--mut)">Sáb 20</small></div>
+<div class="pad">
+<div class="kpi"><div><b>24</b><small>inscritos</small></div><div><b>6</b><small>cupos libres</small></div><div><b>11</b><small>vuelven</small></div></div>
+<div style="display:flex;gap:6px;margin-bottom:6px"><span class="chip on">Check-in</span><span class="chip">Mensaje a todos</span><span class="chip">Descargar</span></div>
+<div class="li"><i class="a"></i><div class="n"><b>Camila Rojas</b><small>Nivel B · 4.ª salida</small></div><i class="ck on"></i></div>
+<div class="li"><i class="a" style="background:#a7b3bd"></i><div class="n"><b>Diego Muñoz</b><small>Nivel B · nuevo</small></div><i class="ck on"></i></div>
+<div class="li"><i class="a" style="background:#e8b4a2"></i><div class="n"><b>Sofía Pérez</b><small>Nivel A · 12.ª salida</small></div><i class="ck"></i></div>
+<div class="li"><i class="a" style="background:#8d99a5"></i><div class="n"><b>Tomás Vidal</b><small>Nivel C · 2.ª salida</small></div><i class="ck"></i></div>
+<div class="li"><i class="a"></i><div class="n"><b>Javiera Soto</b><small>Nivel B · nueva</small></div><i class="ck"></i></div>
+<p style="font-size:11.5px;color:var(--mut);margin-top:10px">Todos aceptaron el deslinde. Contactos de emergencia en la lista descargable.</p>
+</div></div></div></div>
+
+</div>
+<div class="sec">Computador · inicio, organizador y marcas</div>
+
+<div class="desk"><div class="lbl">9 · Inicio</div><div class="win"><div class="wbar"><i></i><i></i><i></i><span>salimos.cl</span></div>
+<div class="dnav"><div class="logo" style="font-size:20px">Salimos<span>.</span></div><nav><span>Explorar</span><span>Panorama del finde</span><span>Para organizadores</span><span>Para marcas</span></nav><span class="btn" style="padding:10px 18px">Publicar mi salida</span></div>
+<div class="dhero"><div><h2>¿Salimos<br>este finde?</h2><p style="color:var(--mut);font-size:17px;margin-top:12px">Todas las salidas en grupo de Santiago en un solo lugar. Elige, inscríbete en un minuto y llega a pedalear.</p>
+<div class="search"><div><small>CUÁNDO</small>Este finde</div><div><small>DISCIPLINA</small>Ruta, gravel o MTB</div><div><small>NIVEL</small>Todos</div><span class="btn">Buscar</span></div></div>
+<div class="map" style="height:300px;border-radius:18px"><i class="pin" style="top:60px;left:90px"></i><i class="pin" style="top:150px;left:240px;background:var(--acc2)"></i><i class="pin" style="top:200px;left:130px"></i><i class="pin" style="top:90px;left:360px;background:var(--ink)"></i><i class="pin" style="top:230px;left:400px"></i></div></div>
+<div style="padding:0 36px 12px;font-weight:800;font-size:18px">Este finde · 14 salidas</div>
+<div class="dcards">
+<div class="card"><div class="cimg"><span class="tag">RUTA · B</span><span class="price">GRATIS</span></div><div class="cb"><b>Salida de los sábados</b><small>Ciclo Club Santiago · Sáb 8:00</small><div class="meta"><span>62 km</span><span>28 km/h</span></div></div></div>
+<div class="card"><div class="cimg b"><span class="tag">GRAVEL · A</span><span class="price">$15.000</span></div><div class="cb"><b>Gravel a Farellones</b><small>DeCero · Dom 7:30</small><div class="meta"><span>48 km</span><span>18 km/h</span></div></div></div>
+<div class="card"><div class="cimg c"><span class="tag">RUTA · C</span><span class="price">GRATIS</span></div><div class="cb"><b>Cookie Ride</b><small>The Good · Sáb 7:00</small><div class="meta"><span>25 km</span><span>22 km/h</span></div></div></div>
+<div class="card"><div class="cimg"><span class="tag">MTB · B</span><span class="price">GRATIS</span></div><div class="cb"><b>MTB Parque Mahuida</b><small>CyclingWolf · Sáb 9:00</small><div class="meta"><span>22 km</span><span>12 km/h</span></div></div></div>
+</div></div></div>
+
+<div class="desk"><div class="lbl">10 · Panel del organizador</div><div class="win"><div class="wbar"><i></i><i></i><i></i><span>salimos.cl/panel</span></div>
+<div class="dside"><aside><div class="logo" style="font-size:18px;padding:0 12px 18px">Salimos<span>.</span></div><div class="on">Mis salidas</div><div>Inscritos</div><div>Cobros</div><div>Estadísticas <span class="pill y">Pro</span></div><div>Mi perfil</div></aside>
+<div class="dmain"><div style="display:flex;justify-content:space-between;align-items:center"><div><h2 style="font-size:24px">Ciclo Club Santiago</h2><small style="color:var(--mut)">Diciembre</small></div><span class="btn" style="padding:11px 20px">+ Nueva salida</span></div>
+<div class="dkpi"><div><b>12</b><small>salidas este mes</small></div><div><b>286</b><small>inscritos</small></div><div><b>46%</b><small>vuelven a salir</small></div><div><b>$540.000</b><small>recaudado</small></div></div>
+<table class="t"><tr><th>Salida</th><th>Fecha</th><th>Inscritos</th><th>Precio</th><th>Estado</th><th></th></tr>
+<tr><td><b>Salida de los sábados</b></td><td>Sáb 20 · 8:00</td><td>24 / 30</td><td>Gratis</td><td><span class="pill g">Publicada</span></td><td style="color:var(--acc);font-weight:700">Ver inscritos →</td></tr>
+<tr><td><b>Fondo largo a Melipilla</b></td><td>Dom 21 · 7:00</td><td>30 / 30</td><td>$18.000</td><td><span class="pill y">Llena · 6 en espera</span></td><td style="color:var(--acc);font-weight:700">Ver inscritos →</td></tr>
+<tr><td><b>Salida de los sábados</b></td><td>Sáb 27 · 8:00</td><td>9 / 30</td><td>Gratis</td><td><span class="pill g">Publicada</span></td><td style="color:var(--acc);font-weight:700">Ver inscritos →</td></tr>
+<tr><td><b>Salida de los sábados</b></td><td>Sáb 13 · 8:00</td><td>27 / 30</td><td>Gratis</td><td><span class="pill d">Realizada</span></td><td style="color:var(--acc);font-weight:700">Ver reporte →</td></tr>
+</table></div></div></div></div>
+
+<div class="desk"><div class="lbl">11 · Para marcas</div><div class="win"><div class="wbar"><i></i><i></i><i></i><span>salimos.cl/marcas</span></div>
+<div class="mk"><small style="color:#F4A28A;font-weight:800;letter-spacing:.14em;font-size:12px">PARA MARCAS</small><h2>Llega a los ciclistas que salen a pedalear todos los fines de semana</h2><p>No son seguidores: son ciclistas que se inscriben, llegan y pedalean. Sabemos qué disciplina hacen, en qué nivel y en qué comuna.</p>
+<div class="mstats"><div><b>2.400</b><small>ciclistas activos al mes</small></div><div><b>85</b><small>organizadores</small></div><div><b>320</b><small>salidas al mes</small></div><div><b>62%</b><small>hace ruta</small></div></div></div>
+<div class="fmt"><div><b>Perfil verificado</b><p>Página de la marca con sus salidas, sus productos y un sello de marca verificada.</p></div><div><b>Salidas destacadas</b><p>Tus salidas y las que auspicias aparecen primero, en el inicio y en el panorama del finde.</p></div><div><b>Reporte de comunidad</b><p>Cuántos ciclistas llegaste a ver, de qué nivel y de qué comunas. Sin datos personales.</p></div></div>
+<div class="form"><div class="f" style="margin:0"><label>Marca</label><div>Nombre de la marca</div></div><div class="f" style="margin:0"><label>Contacto</label><div>Nombre y correo</div></div><div class="f" style="margin:0"><label>Qué te interesa</label><div>Perfil, salidas o reporte</div></div><span class="btn" style="padding:11px 22px">Conversemos</span></div>
+</div></div>
+
+<p class="note">Primera versión: sin cuenta para el ciclista (sus datos quedan guardados en su celular), con cuenta solo para el organizador. El plan Pro, el perfil del ciclista y la página para marcas van en la fase 2.</p>
+</body></html>
