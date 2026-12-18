@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Social Ticket · Propuesta</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Socialized · Propuesta</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%2220%2025%20560%20215%22%3E%3Cpath%20d%3D%22M55%20225%20C35%20225%2023%20205%2036%20188%20L139%2062%20C166%2029%20212%2028%20242%2057%20L300%20113%20L243%20177%20L209%20143%20C198%20132%20182%20132%20172%20144%20L112%20218%20C98%20231%2072%20235%2055%20225Z%22%20fill%3D%22%2379BDA6%22%2F%3E%3Cpath%20d%3D%22M112%20218%20L209%20143%20C224%20131%20243%20133%20256%20145%20L300%20186%20L256%20231%20L112%20231%20C98%20231%20101%20226%20112%20218Z%22%20fill%3D%22%2317665D%22%2F%3E%3Cpath%20d%3D%22M242%2057%20C270%2027%20316%2028%20344%2058%20L564%20190%20C585%20204%20573%20232%20547%20232%20L480%20232%20C459%20232%20442%20224%20426%20210%20L300%20113Z%22%20fill%3D%22%23F4775B%22%2F%3E%3Cpath%20d%3D%22M300%20113%20L344%2058%20C360%2042%20384%2033%20406%2042%20L564%20190%20C579%20205%20567%20231%20547%20232%20L480%20232%20C459%20232%20442%20224%20426%20210Z%22%20fill%3D%22%23ED674B%22%20opacity%3D%22.35%22%2F%3E%3C%2Fsvg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#14161A;--mut:#6B7280;--line:#E7E8EB;--bg:#F7F7F5;--acc:#E4572E;--acc2:#1F7A5A;--soft:#FFF1EC}
+:root{--ink:#123F3B;--mut:#58716C;--line:#D8E1DA;--bg:#FAF7F1;--acc:#F4775B;--acc2:#17665D;--soft:#FDEBE5;--sal:#79BDA6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45}
 a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.demo{background:var(--ink);color:#F4A28A;font-size:12px;font-weight:700;text-align:center;padding:6px 10px;letter-spacing:.04em}
+.demo{background:var(--ink);color:#F8A893;font-size:12px;font-weight:700;text-align:center;padding:6px 10px;letter-spacing:.04em}
 header.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
-.logo{font-weight:800;font-size:20px;letter-spacing:-.03em}.logo span{color:var(--acc)}
+.logo{display:inline-flex;align-items:center;gap:8px;font-family:Nunito,"Arial Rounded MT Bold",Inter,sans-serif;font-weight:900;font-size:22px;letter-spacing:-.04em;color:var(--ink);line-height:1}.logo .iso{height:1.15em;width:auto;flex:0 0 auto}.tagl{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--mut);margin-top:6px}
 .links{display:flex;gap:22px;font-size:14px;font-weight:600;color:var(--mut)}.links a:hover,.links a.on{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--acc);color:#fff;font-weight:700;border-radius:12px;padding:12px 18px;font-size:14px}
 .btn:hover{filter:brightness(.95)}.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}.btn.dark{background:var(--ink)}.btn.wa{background:#25D366}.btn.full{width:100%}
@@ -30,8 +30,8 @@ h3{font-size:17px;font-weight:800;margin:18px 0 10px}
 .search label{flex:1;padding:10px 14px;border-right:1px solid var(--line);font-size:11px;font-weight:800;color:var(--mut);letter-spacing:.04em}
 .search select{display:block;width:100%;border:0;font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:none;margin-top:2px;outline:none}
 .search .btn{border-radius:0;padding:0 26px}
-.map{background:#E9EEF1;border-radius:18px;position:relative;overflow:hidden;min-height:300px}
-.map:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(35deg,transparent 0 38px,#dfe5e9 38px 40px),repeating-linear-gradient(-55deg,transparent 0 52px,#d9e0e5 52px 55px)}
+.map{background:#E4EDE7;border-radius:18px;position:relative;overflow:hidden;min-height:300px}
+.map:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(35deg,transparent 0 38px,#D8E4DC 38px 40px),repeating-linear-gradient(-55deg,transparent 0 52px,#D2DFD6 52px 55px)}
 .pin{position:absolute;width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:.15s}
 .pin:hover{transform:rotate(-45deg) scale(1.2)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -45,7 +45,7 @@ h3{font-size:17px;font-weight:800;margin:18px 0 10px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .steps div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.steps b{display:block;font-size:26px;color:var(--acc)}
 .cta{background:var(--ink);color:#fff;border-radius:20px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.cta p{color:#C9CDD4;margin-top:6px}
+.cta p{color:#D8E1DA;margin-top:6px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .list .row{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
 .row .h{font-weight:800;width:52px;font-size:15px}.row .x{flex:1}.row .x b{display:block}.row .x small{color:var(--mut);font-size:12.5px}
@@ -53,10 +53,10 @@ h3{font-size:17px;font-weight:800;margin:18px 0 10px}
 .cover{height:220px;border-radius:20px;position:relative}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
 .stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}.stats b{display:block;font-size:20px}.stats small{color:var(--mut);font-size:12px}
-.inc{display:flex;flex-wrap:wrap;gap:8px}.inc span{font-size:12.5px;font-weight:700;background:#E3F2EC;color:var(--acc2);border-radius:999px;padding:5px 11px}.inc span.no{background:#F1F2F4;color:#9CA3AF;text-decoration:line-through}
+.inc{display:flex;flex-wrap:wrap;gap:8px}.inc span{font-size:12.5px;font-weight:700;background:#DCEBE3;color:var(--acc2);border-radius:999px;padding:5px 11px}.inc span.no{background:#EEF3EE;color:#8FA39E;text-decoration:line-through}
 .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;position:sticky;top:80px}
-.prog{height:8px;background:#EEF0F2;border-radius:9px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--acc)}
-.av{display:flex}.av i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-right:-9px;background:#cbd2d9}
+.prog{height:8px;background:#E6ECE7;border-radius:9px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--acc)}
+.av{display:flex}.av i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-right:-9px;background:#79BDA6}
 .form{max-width:520px}
 .f{margin-bottom:14px}.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
 .f input,.f select,.f textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:12px 13px;font:inherit;background:#fff;outline:none}
@@ -65,31 +65,31 @@ h3{font-size:17px;font-weight:800;margin:18px 0 10px}
 .chk input{margin-top:3px;width:17px;height:17px;accent-color:var(--acc)}
 .sum{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
 .sum div{display:flex;justify-content:space-between;padding:4px 0}.sum .t{font-weight:800;border-top:1px solid var(--line);margin-top:6px;padding-top:9px}
-.ok{width:84px;height:84px;border-radius:50%;background:#E3F2EC;color:var(--acc2);font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:30px auto 16px}
+.ok{width:84px;height:84px;border-radius:50%;background:#DCEBE3;color:var(--acc2);font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:30px auto 16px}
 .center{text-align:center;max-width:480px;margin:0 auto}
 .panor{background:var(--ink);color:#fff;border-radius:20px;padding:30px}
-.panor small{color:#F4A28A;font-weight:800;letter-spacing:.14em;font-size:12px}
+.panor small{color:#F8A893;font-weight:800;letter-spacing:.14em;font-size:12px}
 .day{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:22px 0 8px}
 .side{display:grid;grid-template-columns:230px 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:28px 0}
-.side aside{background:#F6F7F8;border-right:1px solid var(--line);padding:20px 14px}
+.side aside{background:#F3EFE6;border-right:1px solid var(--line);padding:20px 14px}
 .side aside a{display:block;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;color:var(--mut);margin-bottom:3px}
 .side aside a.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .pm{padding:24px 28px}
 .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 24px}
 .kpi div{border:1px solid var(--line);border-radius:14px;padding:14px 16px}.kpi b{display:block;font-size:26px}.kpi small{color:var(--mut);font-size:12.5px}
 table.t{width:100%;border-collapse:collapse;font-size:14px}
-table.t th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:10px;border-bottom:1px solid var(--line);background:#FAFAFA}
+table.t th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:10px;border-bottom:1px solid var(--line);background:#F7F4EC}
 table.t td{padding:12px 10px;border-bottom:1px solid var(--line)}
-.pill{display:inline-block;border-radius:999px;font-size:11.5px;font-weight:700;padding:3px 10px}.pill.g{background:#E3F2EC;color:var(--acc2)}.pill.y{background:#FEF0E1;color:#B54708}.pill.d{background:#F1F2F4;color:var(--mut)}
+.pill{display:inline-block;border-radius:999px;font-size:11.5px;font-weight:700;padding:3px 10px}.pill.g{background:#DCEBE3;color:var(--acc2)}.pill.y{background:#FDEBE5;color:#C4502F}.pill.d{background:#EEF3EE;color:var(--mut)}
 .ins{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
-.ins .a{width:36px;height:36px;border-radius:50%;background:#cbd2d9;flex:0 0 36px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff}
+.ins .a{width:36px;height:36px;border-radius:50%;background:#79BDA6;flex:0 0 36px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff}
 .ins .n{flex:1}.ins .n b{display:block}.ins .n small{color:var(--mut);font-size:12.5px}
 .ck{width:30px;height:30px;border-radius:9px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
 .ck.on{background:var(--acc2);border-color:var(--acc2)}
 .mk{background:var(--ink);color:#fff;border-radius:22px;padding:46px}
-.mk p{color:#C9CDD4;max-width:620px;margin-top:12px;font-size:17px}
+.mk p{color:#D8E1DA;max-width:620px;margin-top:12px;font-size:17px}
 .mst{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.mst div{background:rgba(255,255,255,.07);border-radius:14px;padding:18px}.mst b{font-size:30px;display:block}.mst small{color:#C9CDD4}
+.mst div{background:rgba(255,255,255,.07);border-radius:14px;padding:18px}.mst b{font-size:30px;display:block}.mst small{color:#D8E1DA}
 .fmt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}
 .fmt div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.fmt b{display:block;font-size:17px;margin-bottom:6px}.fmt p{color:var(--mut);font-size:14px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;color:var(--mut);font-size:13px}
@@ -121,18 +121,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </style></head><body>
 <div class="demo">PROPUESTA · los datos y organizadores son de ejemplo</div>
 <header class="nav"><div class="wrap">
-<a href="#/" class="logo">social<span>·</span>ticket</a>
+<a href="#/" class="logo"><svg class="iso" viewBox="20 25 560 215" aria-hidden="true"><path d="M55 225 C35 225 23 205 36 188 L139 62 C166 29 212 28 242 57 L300 113 L243 177 L209 143 C198 132 182 132 172 144 L112 218 C98 231 72 235 55 225Z" fill="#79BDA6"/><path d="M112 218 L209 143 C224 131 243 133 256 145 L300 186 L256 231 L112 231 C98 231 101 226 112 218Z" fill="#17665D"/><path d="M242 57 C270 27 316 28 344 58 L564 190 C585 204 573 232 547 232 L480 232 C459 232 442 224 426 210 L300 113Z" fill="#F4775B"/><path d="M300 113 L344 58 C360 42 384 33 406 42 L564 190 C579 205 567 231 547 232 L480 232 C459 232 442 224 426 210Z" fill="#ED674B" opacity=".35"/></svg>socialized</a>
 <nav class="links"><a href="#/explorar" data-r="explorar">Explorar</a><a href="#/panorama" data-r="panorama">Panorama del finde</a><a href="#/organizadores" data-r="organizadores">Para organizadores</a><a href="#/marcas" data-r="marcas">Para marcas</a></nav>
 <a href="#/panel" class="btn">Organizo<span class="lg">&nbsp;salidas</span></a>
 </div></header>
 <main id="app"></main>
-<footer><div class="wrap"><div><span class="logo" style="font-size:16px">social<span>·</span>ticket</span><br>Todas las salidas en grupo, en un solo lugar.</div><div>Términos · Deslinde · Preguntas frecuentes · Contacto</div></div></footer>
+<footer><div class="wrap"><div><span class="logo" style="font-size:16px"><svg class="iso" viewBox="20 25 560 215" aria-hidden="true"><path d="M55 225 C35 225 23 205 36 188 L139 62 C166 29 212 28 242 57 L300 113 L243 177 L209 143 C198 132 182 132 172 144 L112 218 C98 231 72 235 55 225Z" fill="#79BDA6"/><path d="M112 218 L209 143 C224 131 243 133 256 145 L300 186 L256 231 L112 231 C98 231 101 226 112 218Z" fill="#17665D"/><path d="M242 57 C270 27 316 28 344 58 L564 190 C585 204 573 232 547 232 L480 232 C459 232 442 224 426 210 L300 113Z" fill="#F4775B"/><path d="M300 113 L344 58 C360 42 384 33 406 42 L564 190 C579 205 567 231 547 232 L480 232 C459 232 442 224 426 210Z" fill="#ED674B" opacity=".35"/></svg>socialized</span><span class="tagl">TU COMUNIDAD · TUS SALIDAS</span>Todas las salidas en grupo, en un solo lugar.</div><div>Términos · Deslinde · Preguntas frecuentes · Contacto</div></div></footer>
 <nav class="mobnav"><a href="#/" data-r=""><i>⌂</i>Inicio</a><a href="#/explorar" data-r="explorar"><i>⌕</i>Explorar</a><a href="#/panorama" data-r="panorama"><i>★</i>Finde</a><a href="#/panel" data-r="panel"><i>☰</i>Organizo</a></nav>
 <div class="toast" id="toast"></div>
 
 <script>
-const COL={ruta:'linear-gradient(135deg,#2b2f36,#4b5563)',gravel:'linear-gradient(135deg,#1F7A5A,#5bb08e)',mtb:'linear-gradient(135deg,#E4572E,#f2a27f)'};
-const PIN={ruta:'#14161A',gravel:'#1F7A5A',mtb:'#E4572E'};
+const COL={ruta:'linear-gradient(135deg,#123F3B,#17665D)',gravel:'linear-gradient(135deg,#17665D,#79BDA6)',mtb:'linear-gradient(135deg,#F4775B,#F8A893)'};
+const PIN={ruta:'#123F3B',gravel:'#17665D',mtb:'#F4775B'};
 const BASE=[
  {id:1,t:'Salida de los sábados',org:'Club Pedal Oriente',disc:'ruta',niv:'B',dia:'sab',fecha:'Sábado 20 dic',hora:'8:00',km:62,des:800,rit:28,esp:true,precio:0,cupos:30,ins:24,punto:'Café en Av. Las Condes 12.000, Las Condes',inc:['Auto de apoyo','Hidratación'],x:58,y:30},
  {id:2,t:'Gravel a Farellones',org:'Gravel Andino',disc:'gravel',niv:'A',dia:'dom',fecha:'Domingo 21 dic',hora:'7:30',km:48,des:1400,rit:18,esp:false,precio:15000,cupos:30,ins:18,punto:'Plaza San Enrique, Lo Barnechea',inc:['Auto de apoyo','Hidratación','Fotógrafo'],x:78,y:22},
@@ -186,7 +186,7 @@ V['salida']=(q,id)=>{const s=get(id);if(!s)return V[''](q);const llena=s.ins>=s.
 <h3>Punto de encuentro</h3><div class="map" style="min-height:150px">${`<span class="pin" style="left:48%;top:40%;background:var(--acc)"></span>`}</div><p style="margin-top:8px">${s.punto}</p>
 <h3>Ruta</h3><div style="display:flex;gap:8px"><span class="chip">Ver en Strava</span><span class="chip">Descargar GPX</span></div></div>
 <div><div class="box"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:26px">${precio(s)}</b>${s.precio?'<small class="mut">+ cargo por servicio</small>':''}</div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><div class="av"><i></i><i style="background:#a7b3bd"></i><i style="background:#8d99a5"></i><i style="background:#e8b4a2"></i></div><small class="mut">${s.ins} de ${s.cupos} cupos</small></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><div class="av"><i></i><i style="background:#58716C"></i><i style="background:#17665D"></i><i style="background:#F8A893"></i></div><small class="mut">${s.ins} de ${s.cupos} cupos</small></div>
 <div class="prog"><i style="width:${Math.min(100,s.ins/s.cupos*100)}%"></i></div>
 ${llena?'<a class="btn dark full" href="javascript:toast(\'Te avisamos si se libera un cupo\')">Salida llena · Lista de espera</a>':`<a class="btn full" href="#/inscripcion/${s.id}">Inscribirme</a>`}
 <button class="btn ghost full" style="margin-top:10px" onclick="compartir('${s.t}')">Compartir por WhatsApp</button>
@@ -212,7 +212,7 @@ V['listo']=(q,id)=>{const s=get(id);if(!s)return V[''](q);return `<div class="wr
 <a class="back" href="#/explorar">Ver más salidas →</a></section></div>`;};
 
 V['panorama']=()=>{const g=d=>all().filter(s=>s.dia===d).sort((a,b)=>a.hora.localeCompare(b.hora,undefined,{numeric:true}));const n=all().filter(s=>s.dia!=='sem').length;return `<div class="wrap"><section style="max-width:760px;margin:0 auto">
-<div class="panor"><small>PANORAMA DEL FINDE · 20 Y 21 DE DICIEMBRE</small><h1 style="font-size:40px;margin-top:8px">${n} salidas en Santiago</h1><p style="color:#C9CDD4;margin-top:8px">La lista de todas las salidas del fin de semana. Hecha para compartir.</p>
+<div class="panor"><small>PANORAMA DEL FINDE · 20 Y 21 DE DICIEMBRE</small><h1 style="font-size:40px;margin-top:8px">${n} salidas en Santiago</h1><p style="color:#D8E1DA;margin-top:8px">La lista de todas las salidas del fin de semana. Hecha para compartir.</p>
 <button class="btn" style="margin-top:18px" onclick="compartir('Panorama del finde')">Compartir el panorama</button></div>
 <div class="day">Sábado 20</div><div class="list">${g('sab').map(row).join('')}</div>
 <div class="day">Domingo 21</div><div class="list">${g('dom').map(row).join('')}</div></section></div>`;};
@@ -241,7 +241,7 @@ V['panel']=(q,sub,id)=>{
   return `<div class="wrap"><div class="side">${side('s')}<div class="pm"><a class="back" style="margin:0 0 10px" href="#/panel">← Mis salidas</a><h2>${s.t}</h2><p class="mut">${s.fecha} · ${s.hora}</p>
   <div class="kpi"><div><b>${s.ins}</b><small>inscritos</small></div><div><b>${Math.max(0,s.cupos-s.ins)}</b><small>cupos libres</small></div><div><b id="nck">${ck.length}</b><small>llegaron (check-in)</small></div><div><b>${s.precio?money(s.precio*s.ins):'—'}</b><small>recaudado</small></div></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="chip" onclick="toast('Mensaje enviado a ${s.ins} inscritos por WhatsApp')">Mensaje a todos</button><button class="chip" onclick="csv(${s.id})">Descargar lista (CSV)</button></div>
-  ${L.map((p,i)=>`<div class="ins"><div class="a" style="background:${['#cbd2d9','#a7b3bd','#e8b4a2','#8d99a5'][i%4]}">${p.n.split(' ').map(w=>w[0]).join('')}</div><div class="n"><b>${p.n}</b><small>${p.d} · deslinde aceptado</small></div><button class="ck ${ck.includes(i)?'on':''}" onclick="checkin(${s.id},${i},this)">${ck.includes(i)?'✓':''}</button></div>`).join('')}</div></div></div>`;}
+  ${L.map((p,i)=>`<div class="ins"><div class="a" style="background:${['#79BDA6','#58716C','#F8A893','#17665D'][i%4]}">${p.n.split(' ').map(w=>w[0]).join('')}</div><div class="n"><b>${p.n}</b><small>${p.d} · deslinde aceptado</small></div><button class="ck ${ck.includes(i)?'on':''}" onclick="checkin(${s.id},${i},this)">${ck.includes(i)?'✓':''}</button></div>`).join('')}</div></div></div>`;}
  const l=mis();const tot=l.reduce((a,s)=>a+s.ins,0);
  return `<div class="wrap"><div class="side">${side('s')}<div class="pm"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><h2>Mis salidas</h2><small class="mut">Diciembre</small></div><a href="#/panel/nueva" class="btn">+ Nueva salida</a></div>
  <div class="kpi"><div><b>${l.length}</b><small>salidas publicadas</small></div><div><b>${tot}</b><small>inscritos</small></div><div><b>46%</b><small>vuelven a salir</small></div><div><b>${money(l.reduce((a,s)=>a+s.precio*s.ins,0))}</b><small>recaudado</small></div></div>
@@ -249,7 +249,7 @@ V['panel']=(q,sub,id)=>{
  ${l.map(s=>`<tr style="cursor:pointer" onclick="location.hash='#/panel/inscritos/${s.id}'"><td><b>${s.t}</b></td><td class="hm">${s.fecha.split(' ').slice(0,2).join(' ')} · ${s.hora}</td><td>${s.ins} / ${s.cupos}</td><td class="hm">${precio(s)}</td><td>${s.ins>=s.cupos?'<span class="pill y">Llena</span>':'<span class="pill g">Publicada</span>'}</td></tr>`).join('')}</table>
  <p class="mut" style="font-size:12.5px;margin-top:10px">Toca una salida para ver los inscritos y hacer el check-in.</p></div></div></div>`;};
 
-V['marcas']=()=>`<div class="wrap"><section><div class="mk"><small style="color:#F4A28A;font-weight:800;letter-spacing:.14em;font-size:12px">PARA MARCAS</small><h1 style="font-size:44px;margin-top:10px;max-width:760px">Llega a los ciclistas que salen a pedalear todos los fines de semana.</h1>
+V['marcas']=()=>`<div class="wrap"><section><div class="mk"><small style="color:#F8A893;font-weight:800;letter-spacing:.14em;font-size:12px">PARA MARCAS</small><h1 style="font-size:44px;margin-top:10px;max-width:760px">Llega a los ciclistas que salen a pedalear todos los fines de semana.</h1>
 <p>No son seguidores: son ciclistas que se inscriben, llegan y pedalean. Sabemos qué disciplina hacen, en qué nivel y en qué comuna.</p>
 <div class="mst"><div><b>—</b><small>ciclistas activos al mes</small></div><div><b>—</b><small>organizadores</small></div><div><b>—</b><small>salidas al mes</small></div><div><b>—</b><small>hace ruta</small></div></div><p style="font-size:13px">Las cifras se publican con datos reales desde el lanzamiento.</p></div>
 <div class="fmt"><div><b>Perfil verificado</b><p>Página de la marca con sus salidas, sus productos y el sello de marca verificada.</p></div><div><b>Salidas destacadas</b><p>Tus salidas y las que auspicias aparecen primero, en el inicio y en el panorama del finde.</p></div><div><b>Reporte de comunidad</b><p>Cuántos ciclistas llegaste a ver, de qué nivel y de qué comunas. Sin datos personales.</p></div></div>
