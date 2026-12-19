@@ -118,17 +118,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  body{padding-bottom:64px}
 }
 @media(max-width:520px){.grid{grid-template-columns:1fr}}
-header.nav{background:var(--ink);border-bottom:0}.nav .wrap{height:96px}.nav .links{color:#CFC6E6}.nav .links a:hover,.nav .links a.on{color:#fff}.nav .logo img{width:180px;height:auto;display:block}.demo{border-bottom:1px solid rgba(255,255,255,.08)}.box{top:114px}footer{background:var(--ink);color:#CFC6E6;border-top:0;margin-top:40px}footer .flogo{width:220px;height:auto;display:block;margin-bottom:14px}
+header.nav{background:var(--ink);border-bottom:0}.nav .wrap{height:96px}.nav .links{color:#CFC6E6}.nav .links a:hover,.nav .links a.on{color:#fff}.nav .logo img{width:180px;height:auto;display:block}.demo{border-bottom:1px solid rgba(255,255,255,.08)}.box{top:114px}footer{background:var(--ink);color:#CFC6E6;border-top:0;margin-top:40px}footer .flogo{width:220px;height:auto;display:block}
 h1,h2,h3,.steps b,.kpi b,.stats b,.ok{font-family:"Nunito Sans",Inter,system-ui,sans-serif}h1{font-size:48px;letter-spacing:-.02em}
+.brand{display:inline-flex;flex-direction:column;align-items:center;gap:0}.brand .tagl{display:block;color:#fff;font-family:Inter,sans-serif;font-weight:600;letter-spacing:.34em;padding-left:.34em;white-space:nowrap;margin-top:4px;line-height:1}.nav .brand .tagl{font-size:6.8px}.fbrand{margin-bottom:16px}.fbrand .tagl{font-size:8.4px;margin-top:5px}
 </style></head><body>
 <div class="demo">PROPUESTA · los datos y organizadores son de ejemplo</div>
 <header class="nav"><div class="wrap">
-<a href="#/" class="logo"><img src="logo.png" alt="Socialanding · Find your community"></a>
+<a href="#/" class="logo brand"><img src="logo.png" alt="Socialanding · Tu comunidad · Tus salidas"><span class="tagl">TU COMUNIDAD · TUS SALIDAS</span></a>
 <nav class="links"><a href="#/explorar" data-r="explorar">Explorar</a><a href="#/panorama" data-r="panorama">Panorama del finde</a><a href="#/organizadores" data-r="organizadores">Para organizadores</a><a href="#/marcas" data-r="marcas">Para marcas</a></nav>
 <a href="#/panel" class="btn">Organizo<span class="lg">&nbsp;salidas</span></a>
 </div></header>
 <main id="app"></main>
-<footer><div class="wrap"><div><img class="flogo" src="logo.png" alt="Socialanding · Find your community"><br>Todas las salidas en grupo, en un solo lugar.</div><div>Términos · Deslinde · Preguntas frecuentes · Contacto</div></div></footer>
+<footer><div class="wrap"><div><span class="brand fbrand"><img class="flogo" src="logo.png" alt="Socialanding · Tu comunidad · Tus salidas"><span class="tagl">TU COMUNIDAD · TUS SALIDAS</span></span><br>Todas las salidas en grupo, en un solo lugar.</div><div>Términos · Deslinde · Preguntas frecuentes · Contacto</div></div></footer>
 <nav class="mobnav"><a href="#/" data-r=""><i>⌂</i>Inicio</a><a href="#/explorar" data-r="explorar"><i>⌕</i>Explorar</a><a href="#/panorama" data-r="panorama"><i>★</i>Finde</a><a href="#/panel" data-r="panel"><i>☰</i>Organizo</a></nav>
 <div class="toast" id="toast"></div>
 
