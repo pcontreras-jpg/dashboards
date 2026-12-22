@@ -13,6 +13,7 @@ html,body{background:var(--plum);color:var(--cream);font-family:'Space Grotesk',
 .deck{height:100svh;overflow-y:auto;scroll-snap-type:y mandatory}
 .s{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:48px 28px calc(48px + env(safe-area-inset-bottom))}
 .s:nth-child(even){background:var(--bar)}
+.s.cover{background:var(--bar)}
 .k{font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:16px}
 h1{font-size:clamp(36px,9vw,60px);line-height:1.08;font-weight:700;margin-bottom:32px}
 h1 em{font-style:normal;background:linear-gradient(90deg,#9B5CFF,var(--mag),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -28,35 +29,29 @@ li b{color:var(--orange);font-weight:700}
 <body>
 <div class="deck">
 
-<section class="s cover">
-  <img src="socialanding/logo.png" alt="Socialanding · Tu comunidad · Tus salidas">
-  <p>Diciembre 2026</p>
-  <p class="hint">Desliza hacia arriba ↑</p>
-</section>
-
 <section class="s">
   <div class="k">Qué es</div>
-  <h1>Todas las <em>salidas en bici</em> en un solo lugar</h1>
+  <h1>Todas las <em>salidas deportivas</em> en un solo lugar</h1>
   <ul>
     <li>Clubes y tiendas publican su salida en 5 minutos</li>
     <li>Inscripción, cupos y deslinde digital</li>
-    <li>Parte con bici, después running</li>
+    <li>Parte con bici, después running y otros deportes que impliquen comunidad</li>
   </ul>
 </section>
 
 <section class="s">
   <div class="k">Para quién</div>
-  <h1>Una <em>comunidad</em> que sale a rodar</h1>
+  <h1>Tres públicos, <em>una comunidad</em></h1>
   <ul>
-    <li><b>Organizadores:</b> gratis</li>
-    <li><b>Ciclistas:</b> gratis</li>
-    <li><b>Marcas:</b> pagan por llegar a ellos</li>
+    <li><b>Deportistas</b> que buscan con quién entrenar: ciclistas, runners y más. Usan gratis</li>
+    <li><b>Organizadores:</b> clubes, tiendas, teams y entrenadores. Publican gratis</li>
+    <li><b>Marcas:</b> bicis, nutrición, ropa e importadores. Pagan por llegar a deportistas activos cada semana</li>
   </ul>
 </section>
 
 <section class="s">
   <div class="k">Cómo gana plata</div>
-  <h1>Pagan las <em>marcas</em>, no el ciclista</h1>
+  <h1>Pagan las <em>marcas</em>, no el deportista</h1>
   <ul>
     <li><b>Marcas:</b> $250–500 mil al mes</li>
     <li><b>Plan Pro</b> para organizadores</li>
@@ -65,13 +60,20 @@ li b{color:var(--orange);font-weight:700}
 </section>
 
 <section class="s">
-  <div class="k">Quién hace qué</div>
-  <h1>Dos socios, <em>roles claros</em></h1>
+  <div class="k">Funciones del equipo</div>
+  <h1>Lo que hay que <em>hacer</em></h1>
   <ul>
-    <li><b>Pablo:</b> producto, sitio y marcas</li>
-    <li><b>Socia:</b> operación, organizadores y venta</li>
-    <li><b>Socia:</b> presente en las salidas del finde</li>
+    <li>Sumar clubes, tiendas y organizadores</li>
+    <li>Cargar y revisar las salidas</li>
+    <li>Vender a marcas</li>
+    <li>Redes: el "panorama del finde"</li>
+    <li>Estar en las salidas del finde</li>
+    <li>Producto y sitio</li>
   </ul>
+</section>
+
+<section class="s cover">
+  <img src="socialanding/logo.png" alt="Socialanding · Tu comunidad · Tus salidas">
 </section>
 
 </div>
