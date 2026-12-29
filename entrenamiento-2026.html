@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrenamiento 2026</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121316);--ink:light-dark(#121316,#f3f1ec);--mut:light-dark(#5c5f66,#a9abb2);--line:light-dark(#dcdcd8,#33353b);--old:light-dark(#b3b4b8,#5d6068);--acc:light-dark(#e23d12,#ff6a42);--soft:light-dark(#fdeee9,#2b1c18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+header{background:#e23d12;color:#fff}header>div,main{max-width:980px;margin:auto;padding:40px 20px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 14px;font-weight:700;text-wrap:balance}
+header p{font-size:19px;margin:0;max-width:60ch}
+section{margin:0 0 60px}h2{font-size:29px;line-height:1.15;margin:0 0 8px;text-wrap:balance}h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 16px;max-width:66ch}.m{color:var(--mut);font-size:15px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;margin:22px 0}.k b{display:block;font-size:36px;line-height:1.1;font-variant-numeric:tabular-nums}
+.r{display:grid;grid-template-columns:110px 1fr 64px;gap:4px 14px;align-items:center;margin:0 0 18px}.r>strong:first-child{grid-row:span 2}.r>em{grid-row:span 2;font-style:normal;font-weight:700;font-size:20px;text-align:right}
+.r>strong:first-child{grid-column:1;grid-row:1/3}.r>em{grid-column:3;grid-row:1/3}.r>div{grid-column:2;display:flex;align-items:center;gap:8px;font-size:15px;white-space:nowrap}
+.r i{height:16px;border-radius:0 4px 4px 0;background:var(--old)}.r .n i{background:var(--acc)}.r .n{font-weight:700}
+.c{display:flex;align-items:flex-end;gap:6px;height:230px;margin:26px 0 6px}.c div{flex:1;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}.c i{display:block;background:var(--old);border-radius:4px 4px 0 0;margin:4px 0}.c .t i{background:var(--acc)}.c .t{font-weight:700}
+svg{width:100%;height:270px;display:block;margin-top:16px}svg text{fill:var(--ink);font-size:14px;text-anchor:middle}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:14px;color:var(--mut);font-weight:600}
+.scroll{overflow-x:auto}.w{background:var(--soft);padding:20px 22px;border-radius:8px}
+@media(max-width:600px){.r{grid-template-columns:78px 1fr 54px}.c div{font-size:13px}.c{gap:3px}th,td{padding:9px 5px}table{font-size:15px}.scroll .name{position:sticky;left:0;background:var(--bg)}}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
+<header><div><h1>Doblaste los kilómetros y mejoraste el umbral de trote</h1><p>En bici sumaste volumen, pero los watts quedaron casi iguales a los de 2025. Datos de Strava y Garmin al 29 de diciembre de 2026.</p></div></header>
+<main>
+<section><h2>Volumen: 6.408 km contra 3.215</h2><p class="m">En gris 2025, en naranjo 2026. Sin fuerza.</p><div id="v"></div>
+<div class="k"><div><b>321</b>sesiones (261 en 2025)</div><div><b>381 h</b>entrenando (223 en 2025)</div><div><b>250</b>días activos (204 en 2025)</div></div></section>
+<section><h2>Umbral de trote: de 4:12 a 3:51 en noviembre</h2><p>Hoy está en 4:03/km, con pulso umbral de 173. La baja de diciembre viene después del Ironman.</p><svg id="u" role="img" aria-label="Ritmo umbral de trote por mes, de 4:12 en enero a 3:51 en noviembre y 4:03 en diciembre"></svg><p class="m">Ritmo umbral por km, estimado por Garmin; más arriba es más rápido. Sin dato en febrero y abril. Los meses anteriores a diciembre están leídos del gráfico, con 1 o 2 segundos de margen.</p></section>
+<section><h2>Pulso: el de reposo no se movió</h2><div class="k"><div><b>45</b>en reposo hoy. Entre 42 y 48 casi todo el año</div><div><b>173</b>en el umbral hoy. Era 167 a 169 hasta julio</div><div><b>62 a 64</b>VO2max en noviembre. Era 54 a 57 en mayo y junio</div></div><p class="m">En agosto y septiembre Garmin marcó un pulso umbral de 180 a 185. No es creíble: el máximo de esos meses fue 187.</p></section>
+<section><h2>FTP: 236 W en octubre, el mejor del año</h2><p>Son 3,4 W/kg con 69 kg. En noviembre de 2025 la misma cuenta daba 240 W, así que no hubo mejora.</p><div class="c" id="f"></div><p class="m">95% de los mejores 20 minutos de cada mes. Es un piso: sale de entrenamientos, no de un test. Marzo es una sola salida. Abril no tiene watts y diciembre no tiene un esfuerzo útil.</p>
+<div class="k"><div><b>1,5</b>watts por latido, plano todo el año</div><div><b>189 W</b>normalizados en el Ironman (178 promedio, pulso 144)</div></div></section>
+<section><h2>Trote: bajo 15 km y sobre 15 km</h2><table><thead><tr><th>2026, sin trail</th><th>Menos de 15 km</th><th>15 km o más</th></tr></thead><tbody id="q"></tbody></table>
+<h3>La diferencia es por el ritmo, no por la distancia</h3><p>Comparando solo trotes planos entre 4:40 y 5:15/km, la zancada es igual (1,19 y 1,18 m). En los largos rebotas un poco menos: 9,1 contra 9,3 cm.</p></section>
+<section><h2>Tu técnica en los largos cambió: más corto, más rápido, menos rebote</h2><table><thead><tr><th>Largos planos, 4:40 a 5:15/km</th><th>Enero a abril</th><th>Agosto a diciembre</th></tr></thead><tbody id="t"></tbody></table><p class="m" style="margin-top:12px">Son 6 largos contra 12, y cambiaste de reloj en marzo: parte de la diferencia puede ser del reloj.</p></section>
+<section><h2>Trote mes a mes</h2><div class="scroll"><table><thead><tr><th class="name">Mes</th><th>Km</th><th>Ritmo</th><th>Pulso</th><th>Cadencia</th><th>Zancada (m)</th><th>Oscilación (cm)</th><th>Metros por latido</th></tr></thead><tbody id="m"></tbody></table></div><p class="m" style="margin-top:12px">Sin trail. Garmin, trotes de más de 1,5 km. Mayo tiene solo 3 sesiones y diciembre 4.</p></section>
+<section class="w"><h2>Dos cosas a tener en cuenta</h2><p><strong>El FTP de Garmin está en 206 W.</strong> Eso infla la carga y las zonas de bici. Lo razonable es subirlo a unos 235, idealmente después de un test.</p><p style="margin:0"><strong>El pulso no se compara con 2025.</strong> Ese año marca unos 14 latidos menos al mismo ritmo y salta de golpe en enero. Parece un cambio de sensor.</p></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),tr=a=>a.map(r=>'<tr>'+r.map((x,i)=>`<td${i?'':' class="name"'}>${x}</td>`).join('')+'</tr>').join('');
+$('v').innerHTML=[['Bici',2050,4545,'km','+122%'],['Trote',975,1620,'km','+66%'],['Natación',190,243,'km','+28%'],['Altimetría',43888,61491,'m','+40%']].map(([n,a,b,u,p])=>{const f=x=>x.toString().replace(/\B(?=(\d{3})+$)/g,'.')+' '+u;return `<div class="r"><strong>${n}</strong><div title="2025"><i style="width:${a/b*70}%"></i>${f(a)}</div><div class="n" title="2026"><i style="width:70%"></i>${f(b)}</div><em>${p}</em></div>`}).join('');
+$('f').innerHTML=[['Ene',223],['Feb',200],['Mar',211],['May',198],['Jun',194],['Jul',222],['Ago',225],['Sep',224],['Oct',236],['Nov',199]].map(([m,w])=>`<div class="${m=='Oct'?'t':''}" title="${m}: ${w} W">${w}<i style="height:${w/236*165}px"></i>${m}</div>`).join('');
+$('q').innerHTML=tr([['Sesiones',109,28],['Ritmo','5:23/km','5:00/km'],['Pulso',137,147],['Oscilación vertical','8,9 cm','9,1 cm'],['Zancada','1,13 m','1,18 m'],['Cadencia (pasos/min)',162,167]]);
+$('t').innerHTML=tr([['Ritmo','4:52/km','4:58/km'],['Pulso',152,143],['Oscilación vertical','9,5 cm','8,9 cm'],['Zancada','1,22 m','1,17 m'],['Cadencia (pasos/min)',168,171],['Contacto con el suelo','243 ms','237 ms'],['Metros por latido','1,36','1,41']]);
+$('m').innerHTML=tr([['Ene',117,'5:15',148,151,'1,19','9,5','1,29'],['Feb',109,'4:53',146,169,'1,21','9,5','1,41'],['Mar',184,'4:54',146,167,'1,21','9,4','1,40'],['Abr',177,'4:58',145,166,'1,21','9,3','1,39'],['May',20,'5:59',127,159,'1,00','8,3','1,32'],['Jun',68,'6:00',129,150,'1,14','8,8','1,41'],['Jul',79,'5:27',140,161,'1,13','8,8','1,32'],['Ago',116,'5:16',141,166,'1,14','8,9','1,34'],['Sep',213,'5:10',139,167,'1,15','8,9','1,39'],['Oct',225,'5:22',136,163,'1,13','8,8','1,37'],['Nov',179,'5:25',138,169,'1,08','8,6','1,34'],['Dic',29,'5:20',141,170,'1,09','8,8','1,34']]);
+const P=[[0,252],[2,257],[4,249],[5,250],[6,252],[7,255],[8,239],[9,233],[10,231],[11,243]],M='Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic'.split(' '),s=$('u');
+const draw=()=>{const w=s.clientWidth,x=i=>28+i*(w-56)/11,y=v=>40+(v-229)*6,f=v=>Math.floor(v/60)+':'+String(v%60).padStart(2,'0');s.innerHTML=`<path d="M${P.map(p=>x(p[0])+' '+y(p[1])).join('L')}" fill="none" stroke="var(--acc)" stroke-width="2"/>`+P.map(p=>`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="5" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"><title>${M[p[0]]}: ${f(p[1])}/km</title></circle><text x="${x(p[0])}" y="${y(p[1])+([2,7].includes(p[0])?24:-12)}"${p[0]>9?' font-weight="700"':''}>${f(p[1])}</text>`).join('')+M.map((m,i)=>`<text x="${x(i)}" y="258" style="fill:var(--mut);font-size:13px">${w<480?m[0]:m}</text>`).join('')};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}</script></body></html>
